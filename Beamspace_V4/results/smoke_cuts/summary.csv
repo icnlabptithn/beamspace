@@ -1,0 +1,7 @@
+case_id,seed,M,Nt,U,channel,sinr_db,sensing_fraction,eta,delta_lb,delta_ub,mode,lb,ub,full_state,status,energy_top,unknown,evaluated,new_calls,seconds
+0000-1000,1000,2,2,2,half,0,0.4,0.39931684892465946,1,1,comm,2,2,F,numerically_closed,3,0,0,6,0.09178516599968134
+0000-1000,1000,2,2,2,half,0,0.4,0.39931684892465946,1,1,sense,2,2,F,numerically_closed,3,0,0,6,0.022248274999583373
+0000-1000,1000,2,2,2,half,0,0.4,0.39931684892465946,1,1,joint,3,3,F,numerically_closed,4,0,0,7,0.20400824300031672
+0001-1000,1000,2,2,1,grid,0,0.3,0.2994972476126145,0,0,comm,1,1,F,numerically_closed,1,0,0,3,0.008150998999553849
+0001-1000,1000,2,2,1,grid,0,0.3,0.2994972476126145,0,0,sense,2,2,F,numerically_closed,2,0,0,4,0.015125799000088591
+0001-1000,1000,2,2,1,grid,0,0.3,0.2994972476126145,0,0,joint,2,2,F,numerically_closed,2,0,0,4,0.04542468500039831

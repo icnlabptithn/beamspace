@@ -1,0 +1,40 @@
+{
+  "stage": "pilot",
+  "backend": "scipy",
+  "method": "cuts",
+  "configs": [
+    [
+      2,
+      2,
+      2,
+      "half",
+      0,
+      0.4
+    ],
+    [
+      2,
+      2,
+      1,
+      "grid",
+      0,
+      0.3
+    ]
+  ],
+  "seeds": 1,
+  "seed_offset": 1000,
+  "limit": 30,
+  "tol": 2e-07,
+  "guard": 2e-06,
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "python": "3.13.5",
+  "hashes": {
+    "analytic_v2.py": "7019a6e6b88eebed993275d61356057dd659a4aee221854b85faffa8daea9ead",
+    "audit.py": "8bc0729603b397678c93917dc25fa1edf16d0bab5931816c014123144cde4375",
+    "export.py": "2d360a395dbe07ac8ec77a38410f1433a4344e830db827a7026a0841306d4ec9",
+    "export_extended.py": "61072047411eafb91696e301f065f4375582c3496a1c055224d6ac9c838a6179",
+    "extended.py": "512846faf0db94cdb6375076d9c9b6bfd33f57de93f220e713ea0092397f9565",
+    "run.py": "5471552c8ca7466691d08d1373880c588e3a2c6e98dfc5c3911393c8a958682d"
+  },
+  "signature": "7bffb0f221be81578dc14393cd22ac6bbc60dcf6aead542a1074059546861992"
+}

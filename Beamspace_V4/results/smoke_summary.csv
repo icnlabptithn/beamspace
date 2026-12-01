@@ -1,0 +1,13 @@
+method,case_id,mode,lb,ub,energy_top,full_state,status,new_calls,seconds
+smoke_cuts,0000-1000,comm,2,2,3,F,numerically_closed,6,0.09178516599968134
+smoke_cuts,0000-1000,sense,2,2,3,F,numerically_closed,6,0.022248274999583373
+smoke_cuts,0000-1000,joint,3,3,4,F,numerically_closed,7,0.20400824300031672
+smoke_cuts,0001-1000,comm,1,1,1,F,numerically_closed,3,0.008150998999553849
+smoke_cuts,0001-1000,sense,2,2,2,F,numerically_closed,4,0.015125799000088591
+smoke_cuts,0001-1000,joint,2,2,2,F,numerically_closed,4,0.04542468500039831
+smoke_enum,0000-1000,comm,2,2,3,F,numerically_closed,8,0.11155714500000613
+smoke_enum,0000-1000,sense,2,2,3,F,numerically_closed,8,0.02176056600001175
+smoke_enum,0000-1000,joint,3,3,4,F,numerically_closed,14,0.4629822710003282
+smoke_enum,0001-1000,comm,1,1,1,F,numerically_closed,3,0.0068718859993168735
+smoke_enum,0001-1000,sense,2,2,2,F,numerically_closed,6,0.01579046700044273
+smoke_enum,0001-1000,joint,2,2,2,F,numerically_closed,6,0.4338167969999631

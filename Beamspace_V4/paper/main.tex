@@ -1,0 +1,110 @@
+\documentclass[journal,10pt]{IEEEtran}
+\usepackage{amsmath,amssymb,booktabs,cite,graphicx}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Rea}{\operatorname{Re}}
+\newcommand{\Ima}{\operatorname{Im}}
+\begin{document}
+\title{Beamspace Dimension Requirements for Joint Communication and Sensing in Cell-Free MIMO Systems}
+\author{Van-Kien Bui and Trong-Minh Hoang\thanks{Provisional authorship retained from the original project. Author order, affiliations, and funding require confirmation before submission.}}
+\maketitle
+\begin{abstract}
+Beamspace reduction in cell-free integrated sensing and communication (ISAC) must preserve the feasibility of both tasks under shared transmit-power constraints. This study characterizes the minimum number of active discrete Fourier transform coordinates required for joint communication and sensing. For a dedicated sensing stream and one coherent target steering vector, feasibility on a prescribed support admits an exact second-order cone formulation. We show that the minimum joint support can contain all available coordinates even when each task separately requires only one. For a single on-grid user and an arbitrary target steering vector, we derive the exact sensing gain on a prescribed support and an optimal sorting rule. For distributed multiuser systems, we construct conic separation inequalities and linear cuts that bound the minimum support size. Preliminary tests on 144 deterministic uniform linear array configurations exhibit a positive joint dimension penalty in 129 configurations. Two small distributed instances confirm agreement between enumeration and cut-based search. Larger-scale validation is required to assess the prevalence of the penalty and the computational benefit of the cuts.
+\end{abstract}
+\begin{IEEEkeywords}
+Beamspace, cell-free MIMO, integrated sensing and communication, feasibility, mixed-integer optimization.
+\end{IEEEkeywords}
+\section{Introduction}
+Integrated sensing and communication (ISAC) shares spatial and power resources between sensing and communication \cite{liu2022jsac}. Distributed access points (APs) in cell-free multiple-input multiple-output (MIMO) systems provide spatial diversity \cite{ngo2017cellfree}. Beamspace processing can restrict the design to a subset of angular coordinates. A support that preserves the communication channels or the sensing steering vector individually may not preserve joint feasibility because both tasks draw from the same power resources and the sensing stream interferes with the users.
+
+The relevant resource is the number of active coordinates in a fixed distributed discrete Fourier transform (DFT) basis. It is distinct from the number of transmitted streams, the rank of a transmit covariance, and the number of active APs. We ask whether separate communication and sensing dimension requirements predict the dimension required for their simultaneous operation under identical AP power budgets. The contributions are as follows.
+\begin{itemize}
+\item We define the joint dimension penalty relative to the larger of the two task-specific minimum dimensions. An analytical construction shows that the penalty can reach $N-1$ with only one communication stream and one sensing stream. For a single on-grid user, we derive the exact support-dependent sensing gain and a minimum-cardinality sorting rule.
+\item For distributed multiuser transmission with one dedicated sensing stream and one coherent illumination constraint, we use exact fixed-support conic feasibility and derive interference-aware separation inequalities. These inequalities yield global linear support cuts and lower bounds on the minimum dimension. Verified beamforming vectors provide upper bounds.
+\item We validate the analytical results through exhaustive enumeration and check the distributed search on small instances. The numerical results are preliminary and do not establish a large-network runtime advantage.
+\end{itemize}
+\section{Related Work}
+Joint transmit design in cell-free ISAC has been investigated through sensing and communication beamforming \cite{demirhan2025cfisac} and the characterization of communication--sensing performance regions \cite{mao2024csr}, including separate and joint task configurations and variation of AP count. These studies address the allocation of spatial and power resources to competing performance requirements. AP activation and power allocation have also been jointly optimized under ISAC constraints \cite{tung2025ap}. AP activation changes the set of transmitting nodes, whereas the present problem selects coordinates within a fixed set of candidate APs. An AP may use no coordinates in a particular solution, but AP count is not the objective. The dimension required to attain a prescribed operating point is a different quantity from the performance achievable with a given transmit architecture.
+
+Angular representations of MIMO channels \cite{sayeed2002vcr,brady2013beamspace} motivate coordinate selection for reduced-dimensional precoding. Interference-aware beam selection for multiuser millimeter-wave systems already accounts for the limitations of energy ranking \cite{gao2016beam}. Shin et al. extend greedy RF-chain selection to beamspace ISAC using a mutual-information criterion \cite{shin2025rf}. Zhang et al. address beam selection in cell-free ISAC with digital-twin-assisted reinforcement learning and target-detection considerations \cite{zhang2026dt}. These works establish that beam selection, interference awareness, and low-complexity ISAC search are not themselves new research problems. In contrast, we compare the minimum support sizes for communication alone, sensing alone, and their simultaneous operation at the same power limits. This comparison isolates a dimension cost that is not measured by a utility value at a prescribed beam count.
+
+The number of transmitted beamformers must also be distinguished from the dimension of a fixed angular support. Attiah and Yu derive bounds on the number of simultaneous beamformers needed for SINR-constrained ISAC with estimation criteria \cite{attiah2025number}. Their bounds concern the number of vectors in a transmit design, not the number of nonzero DFT coordinates shared by those vectors. Zhao et al. develop adaptive transmit subspaces and primal--dual objective-gap certificates for Bayesian angle estimation \cite{zhao2026subspace}. Their formulation permits a constructed subspace and certifies objective loss against full-space optimization. Here the basis is fixed, selection is discrete, and the certificate bounds support cardinality at prescribed service thresholds. In particular, a low-rank covariance need not have a small DFT support. The analytical construction in Section IV illustrates this distinction even with only two transmitted streams.
+
+Conic reformulations of SINR-constrained precoding are established \cite{wiesel2006conic}. Exact joint antenna selection and beamforming via branch-and-bound are also known \cite{shrestha2023optimal}. Under a fixed unitary transform, coordinate selection is mathematically related to antenna selection. We thus do not claim novelty for the use of SOCP, a binary master, or branch-and-bound in isolation. The research question is whether the two separate minimum dimensions can predict joint dimension requirements and how to certify those requirements when sensing interference and distributed power budgets are included. The reviewed formulations do not provide the particular comparison and extremal construction developed here for a dedicated sensing stream and a single coherent illumination constraint. This scope excludes arbitrary covariance-based sensing, general adaptive subspaces, and RF hardware optimization.
+
+A related manuscript by the authors studies accuracy and rank-one recovery of semidefinite relaxation for cell-free ISAC beamforming \cite{buiIJCS}. The present work addresses minimum support cardinality directly in the beamforming-vector domain and uses independently generated numerical instances. It neither requires covariance recovery nor adopts the solver-comparison results of that manuscript.
+\section{System Model and Problem Formulation}
+Let $M$ APs each have $N_t$ antennas. Set $N=MN_t$ and let $\mathcal V_m$ denote the coordinates of AP $m$. Each AP uses a unitary DFT basis. All vectors below are represented in this basis. For $U$ single-antenna users and one dedicated sensing stream, let $W=[w_1,\ldots,w_U,w_s]\in\C^{N\times(U+1)}$. The independent unit-power symbols yield
+\begin{align}
+\mathrm{SINR}_u&=\frac{|h_u^Hw_u|^2}{\sum_{j\ne u}|h_u^Hw_j|^2+\sigma_u^2},\\
+G_s&=|a^Hw_s|^2,\quad \|W_{\mathcal V_m,:}\|_F^2\le P_m.
+\end{align}
+Here $a$ represents one coherent transmit steering vector. Perfect CSI, coherent AP transmission, positive noise and positive task thresholds are assumed. The sensing gain is illumination, not a detection probability or a position error bound. A support $S$ restricts every stream to zero outside $S$. Define $d_C,d_S,d_J$ as minimum support sizes for communication only (no sensing stream), sensing only (no communication streams), and joint operation, respectively. Each uses the same AP power limits. An infeasible task has dimension $+\infty$. When all tasks are feasible, define
+\begin{equation}
+\Delta=d_J-\max(d_C,d_S)\ge0.
+\end{equation}
+This follows by deleting the sensing or communication streams from a joint witness. The count concerns DFT coordinates, not necessarily RF chains or active APs.
+\section{Dimension Bounds and Certified Support Search}
+\subsection{Exact fixed-support feasibility}
+Independent stream phase rotations preserve all magnitudes and power. Following the conic precoding formulation in \cite{wiesel2006conic}, for a fixed support, communication constraints become
+\begin{align}
+\Ima(h_u^Hw_u)&=0,\\
+\left\|[(h_u^Hw_j)_{j\ne u},\sigma_u]\right\|_2
+&\le \Rea(h_u^Hw_u)/\sqrt{\gamma_u}.
+\end{align}
+Sensing is equivalent to $\Rea(a^Hw_s)\ge\sqrt{\eta}$ after an independent phase rotation of $w_s$. The AP power constraints are Frobenius norm bounds. The resulting second-order cone program (SOCP) is exact for this model. Multiple independent sensing targets and general covariance-based sensing metrics need not admit this formulation.
+\subsection{Dimension penalty}
+\begin{theorem}
+For any integer $r\ge2$, there exists a one-AP, one-user instance with $N=r+1$ for which $d_C=d_S=1$ and $d_J=N$.
+\end{theorem}
+\begin{IEEEproof}
+Let $P=1$, $h=e_1$, $a=[0,1,\ldots,1]^T/\sqrt r$, $q=\gamma\sigma^2=1-1/r$, and $\eta=1/r$. Each separate task needs one coordinate. In joint operation the communication stream requires at least $q$ power and coordinate 1. A sensing support with $k$ coordinates from $\{2,\ldots,N\}$ achieves gain at most $(1-q)k/r=k/r^2$ by Cauchy--Schwarz. Thus $k\ge r$. Allocating $q$ to $e_1$ and $1/r$ to the normalized sensing vector attains the constraints. Hence $d_J=N$ and $\Delta=N-1$.
+\end{IEEEproof}
+The construction uses an arbitrary beamspace steering vector and does not assert a physical ULA realization of the flat vector.
+\begin{proposition}
+For one AP, $h=e_1$, $q=\gamma\sigma^2<P$, and $1\in S$, the exact maximum dedicated sensing gain is
+\begin{equation}
+G_J(S)=(P-q)\left(\sum_{i\in S}|a_i|^2-\frac{\gamma}{1+\gamma}|a_1|^2\right).
+\end{equation}
+\end{proposition}
+\begin{IEEEproof}
+For sensing coefficients $x$, the minimum communication power is $q+\gamma|x_1|^2$. The remaining constraint is $(1+\gamma)|x_1|^2+\sum_{i\ne1}|x_i|^2\le P-q$. Weighted Cauchy--Schwarz gives the stated bound with equality at the corresponding weighted steering direction. The communication stream uses only coordinate 1.
+\end{IEEEproof}
+Thus sorting the remaining $|a_i|^2$ in descending order yields a minimum joint support. For sensing alone, sorting all $|a_i|^2$ is exact. If $P=q$, positive dedicated sensing is impossible in this single-user setting.
+\subsection{Conic separation and global cuts}
+For each user choose $\lambda_u\ge0$, $\beta_u\ge0$ and complex $v_{uj}$ satisfying
+\begin{equation}
+\beta_u^2+\sum_{j\ne u}|v_{uj}|^2\le\lambda_u^2.
+\end{equation}
+Choose $\lambda_s\ge0$. Multiplying the SOC constraints and applying Cauchy--Schwarz yields $\Rea\operatorname{tr}(C^HW)\ge b$, where
+\begin{align}
+C_{:,j}&=\lambda_jh_j/\sqrt{\gamma_j}-\sum_{u\ne j}h_uv_{uj},\quad j\le U,\\
+C_{:,s}&=\lambda_sa-\sum_u h_uv_{us},\\
+b&=\sum_u\beta_u\sigma_u+\lambda_s\sqrt\eta.
+\end{align}
+Terms for absent streams are omitted. By the AP power constraints, every feasible support obeys
+\begin{equation}
+b\le\sum_m\sqrt{P_m}\|C_{S\cap\mathcal V_m,:}\|_F.
+\label{eq:cert}
+\end{equation}
+A strict violation excludes the support and every subset. With $c_i=\|C_{i,:}\|_2^2$, $z_i=\mathbf1\{i\in S\}$ and any $\tau_m>0$, the inequality $2\sqrt{Px}\le\tau P+x/\tau$ implies a globally valid linear cut
+\begin{equation}
+\sum_m\sum_{i\in\mathcal V_m} c_i z_i/\tau_m\ge 2b-\sum_m\tau_mP_m.
+\end{equation}
+The binary master minimizes $\sum_i z_i$ subject to accumulated cuts. A feasible vector witness supplies an upper bound; a solved master supplies a lower bound. Unknown subproblem outcomes are not excluded. The search reports $[L_X,U_X]$ for each feasible task $X$. The penalty lies in
+\begin{equation}
+[\max(0,L_J-\max(U_C,U_S)),\ U_J-\max(L_C,L_S)].
+\end{equation}
+The inequalities are exact in real arithmetic. Implementation uses floating-point tolerances and a positive separation guard; it is not a formal interval-arithmetic certificate.
+\section{Numerical Results and Discussion}
+The deterministic one-AP experiments use $N\in\{4,8,12\}$, four target offsets in DFT-bin units, $q\in\{0.2,0.5,0.8,0.9\}$, $P=1$, $\gamma=1$, and sensing requirements equal to 30, 70 or 95 percent of the joint full-support ceiling. Exhaustive enumeration gives a positive penalty in 129 of 144 configurations, with a maximum of seven coordinates. This is a deterministic grid count, not an estimated population probability. Six additional constructed instances agree with Theorem 1.
+\begin{table}[!t]\centering\caption{Preliminary distributed support dimensions}\label{tab:smoke}\begin{tabular}{lrrrr}\toprule Instance & $d_C$ & $d_S$ & $d_J$ & $\Delta$\\\midrule Two APs, two users &2&2&3&1\\Two APs, one user &1&2&2&0\\\bottomrule\end{tabular}\end{table}
+Two smoke-test instances with two APs and two antennas per AP use normalized geometric ULA channels, total power one, noise variance 0.025, and a 0-dB SINR requirement. The sensing target is normalized, and the threshold is a fraction of the sensing-only ceiling. Enumeration and the cut-based master give the same numerical cardinalities (Table~\ref{tab:smoke}). The primal and conic separation witnesses have been rechecked. These tests establish implementation consistency only. They do not establish a runtime advantage or statistical performance.
+
+The planned evaluation varies AP count, array size, user count, grid mismatch, SINR and sensing load. It reports full-support infeasibility, unresolved outcomes, dimension intervals, energy-ranked support sizes and the number of oracle calls. Independent held-out seeds and a separate conic solver are required. The deterministic sensing thresholds used above differ from the sensing-only-ceiling normalization in the distributed experiment. A common fixed threshold sweep will be added before drawing scaling conclusions. The model assumes coherent transmission and a dedicated sensing stream. Results need not extend to arbitrary target detection models, imperfect CSI or multiple targets.
+\section{Conclusion}
+The minimum beamspace dimension for joint ISAC can exceed the dimensions required for either task alone. Exact fixed-support SOCP feasibility and support-dependent conic separation provide a route to quantifying this penalty without rank-one recovery. Preliminary results support further investigation. Future work will validate the dimension bounds in larger distributed networks and examine alternative sensing models.
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+\end{document}
