@@ -1,0 +1,275 @@
+[
+  {
+    "case_id": "0000-1000",
+    "seed": 1000,
+    "M": 2,
+    "Nt": 2,
+    "U": 2,
+    "channel": "half",
+    "sinr_db": 0,
+    "sensing_fraction": 0.4,
+    "threshold_profile": "relative",
+    "eta": 0.39931684892465946,
+    "geometry": {
+      "users": [
+        [
+          1.924716417755647,
+          55.61121682594651
+        ],
+        [
+          9.345766230569666,
+          38.21111626540412
+        ]
+      ],
+      "target": [
+        2.5883123058047346,
+        37.41735820525127
+      ],
+      "aps": [
+        [
+          -40.0,
+          0.0
+        ],
+        [
+          40.0,
+          0.0
+        ]
+      ],
+      "ceiling": 0.9982921223116485
+    },
+    "elapsed": 0.6537731939999958,
+    "results": {
+      "comm": {
+        "full_state": "F",
+        "N": 4,
+        "backend": "scipy",
+        "method": "enumerate",
+        "full_margin_lb": 0.7435876504744257,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 3,
+        "support": [
+          1,
+          3
+        ],
+        "unknown": 0,
+        "evaluated": 4,
+        "new_calls": 8,
+        "seconds": 0.10964616299997942
+      },
+      "sense": {
+        "full_state": "F",
+        "N": 4,
+        "backend": "scipy",
+        "method": "enumerate",
+        "full_margin_lb": 0.39960472918822243,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 3,
+        "support": [
+          1,
+          2
+        ],
+        "unknown": 0,
+        "evaluated": 4,
+        "new_calls": 8,
+        "seconds": 0.02011005499997509
+      },
+      "joint": {
+        "full_state": "F",
+        "N": 4,
+        "backend": "scipy",
+        "method": "enumerate",
+        "full_margin_lb": 0.08804640235110917,
+        "lb": 3,
+        "ub": 3,
+        "status": "numerically_closed",
+        "energy_top": 4,
+        "support": [
+          0,
+          1,
+          2
+        ],
+        "unknown": 0,
+        "evaluated": 10,
+        "new_calls": 14,
+        "seconds": 0.45303371700003936
+      }
+    },
+    "penalty_interval": [
+      1,
+      1
+    ],
+    "union": {
+      "support": [
+        1,
+        2,
+        3
+      ],
+      "size": 3,
+      "state": "I",
+      "both_task_sizes_closed": true
+    },
+    "all_unions": {
+      "count": 9,
+      "F": 3,
+      "I": 6,
+      "unknown": 0,
+      "task_unknown": 0
+    },
+    "baselines": {
+      "per_ap_topk": {
+        "size": 4,
+        "support": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "logdet": {
+        "size": 4,
+        "support": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    "shared": null
+  },
+  {
+    "case_id": "0001-1000",
+    "seed": 1000,
+    "M": 2,
+    "Nt": 2,
+    "U": 1,
+    "channel": "grid",
+    "sinr_db": 0,
+    "sensing_fraction": 0.3,
+    "threshold_profile": "relative",
+    "eta": 0.2994972476126145,
+    "geometry": {
+      "users": [
+        [
+          1.924716417755647,
+          64.24972005541142
+        ]
+      ],
+      "target": [
+        -2.6152382409971437,
+        38.21111626540412
+      ],
+      "aps": [
+        [
+          -40.0,
+          0.0
+        ],
+        [
+          40.0,
+          0.0
+        ]
+      ],
+      "ceiling": 0.998324158708715
+    },
+    "elapsed": 0.44634928300001775,
+    "results": {
+      "comm": {
+        "full_state": "F",
+        "N": 4,
+        "backend": "scipy",
+        "method": "enumerate",
+        "full_margin_lb": 0.8498258995389225,
+        "lb": 1,
+        "ub": 1,
+        "status": "numerically_closed",
+        "energy_top": 1,
+        "support": [
+          3
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 3,
+        "seconds": 0.007782668000004378
+      },
+      "sense": {
+        "full_state": "F",
+        "N": 4,
+        "backend": "scipy",
+        "method": "enumerate",
+        "full_margin_lb": 0.4990492612497991,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 2,
+        "support": [
+          1,
+          3
+        ],
+        "unknown": 0,
+        "evaluated": 4,
+        "new_calls": 6,
+        "seconds": 0.015626460000021325
+      },
+      "joint": {
+        "full_state": "F",
+        "N": 4,
+        "backend": "scipy",
+        "method": "enumerate",
+        "full_margin_lb": 0.12805785977106177,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 2,
+        "support": [
+          1,
+          3
+        ],
+        "unknown": 0,
+        "evaluated": 4,
+        "new_calls": 6,
+        "seconds": 0.4035747539999761
+      }
+    },
+    "penalty_interval": [
+      0,
+      0
+    ],
+    "union": {
+      "support": [
+        1,
+        3
+      ],
+      "size": 2,
+      "state": "F",
+      "both_task_sizes_closed": true
+    },
+    "all_unions": {
+      "count": 1,
+      "F": 1,
+      "I": 0,
+      "unknown": 0,
+      "task_unknown": 0
+    },
+    "baselines": {
+      "per_ap_topk": {
+        "size": 2,
+        "support": [
+          1,
+          3
+        ]
+      },
+      "logdet": {
+        "size": 2,
+        "support": [
+          1,
+          3
+        ]
+      }
+    },
+    "shared": null
+  }
+]

@@ -1,4 +1,4 @@
-.venv/
+.venv
 __pycache__/
 *.py[cod]
 *.egg-info/
@@ -6,14 +6,14 @@ __pycache__/
 .mypy_cache/
 .ruff_cache/
 
-# New experiment outputs; historical Beamspace_V4/results remains versioned.
-Beamspace_V4/runs/
+# New experiment outputs; historical results remain versioned.
+/v4/Beamspace_V4/runs/
 
 # LaTeX build artifacts (keep the delivered PDF and bibliography files).
-Beamspace_V4/paper/*.aux
-Beamspace_V4/paper/*.blg
-Beamspace_V4/paper/*.fls
-Beamspace_V4/paper/*.fdb_latexmk
-Beamspace_V4/paper/*.log
-Beamspace_V4/paper/*.out
-Beamspace_V4/paper/*.synctex.gz
+/v4/Beamspace_V4/paper/*.aux
+/v4/Beamspace_V4/paper/*.blg
+/v4/Beamspace_V4/paper/*.fls
+/v4/Beamspace_V4/paper/*.fdb_latexmk
+/v4/Beamspace_V4/paper/*.log
+/v4/Beamspace_V4/paper/*.out
+/v4/Beamspace_V4/paper/*.synctex.gz

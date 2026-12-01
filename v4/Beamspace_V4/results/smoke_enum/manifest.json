@@ -1,0 +1,32 @@
+{
+  "stage": "smoke",
+  "backend": "scipy",
+  "method": "enumerate",
+  "configs": [
+    [
+      2,
+      2,
+      2,
+      "half",
+      0,
+      0.4
+    ],
+    [
+      2,
+      2,
+      1,
+      "grid",
+      0,
+      0.3
+    ]
+  ],
+  "seeds": 1,
+  "seed_offset": 1000,
+  "limit": 100,
+  "tol": 2e-07,
+  "guard": 2e-06,
+  "code_sha256": "238c04d5097836d8ecf76b5d3a07f1ac97e294daa2bef106eb73e801de3f61d5",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "signature": "d5f8819795d0abb7a54e2e11c8c993a1a8f7d8ac628e2f377e1e11293d813f99"
+}

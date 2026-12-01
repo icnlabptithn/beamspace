@@ -1,0 +1,337 @@
+{
+  "all": {
+    "n": 252,
+    "joint_states": {
+      "F": 202,
+      "I": 50
+    },
+    "separate_F_joint_I": 50,
+    "closed_penalty": 202,
+    "positive_closed": 145,
+    "mean_closed": 0.9851485148514851,
+    "distribution": {
+      "1": 107,
+      "0": 57,
+      "2": 25,
+      "3": 10,
+      "4": 3
+    },
+    "complete_union_cases": 202,
+    "all_unions_fail": 33,
+    "margin_bins": {
+      "0.01": {
+        "n": 0,
+        "positive_certified": 0,
+        "zero_certified": 0
+      },
+      "0.05": {
+        "n": 0,
+        "positive_certified": 0,
+        "zero_certified": 0
+      },
+      "0.1": {
+        "n": 0,
+        "positive_certified": 0,
+        "zero_certified": 0
+      },
+      "0.2": {
+        "n": 0,
+        "positive_certified": 0,
+        "zero_certified": 0
+      }
+    }
+  },
+  "by_users": {
+    "1": {
+      "n": 200,
+      "joint_states": {
+        "F": 158,
+        "I": 42
+      },
+      "separate_F_joint_I": 42,
+      "closed_penalty": 158,
+      "positive_closed": 112,
+      "mean_closed": 0.9746835443037974,
+      "distribution": {
+        "1": 85,
+        "0": 46,
+        "2": 15,
+        "3": 9,
+        "4": 3
+      },
+      "complete_union_cases": 158,
+      "all_unions_fail": 31,
+      "margin_bins": {
+        "0.01": {
+          "n": 0,
+          "positive_certified": 0,
+          "zero_certified": 0
+        },
+        "0.05": {
+          "n": 0,
+          "positive_certified": 0,
+          "zero_certified": 0
+        },
+        "0.1": {
+          "n": 0,
+          "positive_certified": 0,
+          "zero_certified": 0
+        },
+        "0.2": {
+          "n": 0,
+          "positive_certified": 0,
+          "zero_certified": 0
+        }
+      }
+    },
+    "2": {
+      "n": 52,
+      "joint_states": {
+        "F": 44,
+        "I": 8
+      },
+      "separate_F_joint_I": 8,
+      "closed_penalty": 44,
+      "positive_closed": 33,
+      "mean_closed": 1.0227272727272727,
+      "distribution": {
+        "0": 11,
+        "1": 22,
+        "2": 10,
+        "3": 1
+      },
+      "complete_union_cases": 44,
+      "all_unions_fail": 2,
+      "margin_bins": {
+        "0.01": {
+          "n": 0,
+          "positive_certified": 0,
+          "zero_certified": 0
+        },
+        "0.05": {
+          "n": 0,
+          "positive_certified": 0,
+          "zero_certified": 0
+        },
+        "0.1": {
+          "n": 0,
+          "positive_certified": 0,
+          "zero_certified": 0
+        },
+        "0.2": {
+          "n": 0,
+          "positive_certified": 0,
+          "zero_certified": 0
+        }
+      }
+    }
+  },
+  "by_sensing_fraction": {
+    "0.1": {
+      "n": 52,
+      "joint_states": {
+        "F": 51,
+        "I": 1
+      },
+      "separate_F_joint_I": 1,
+      "closed_penalty": 51,
+      "positive_closed": 34,
+      "mean_closed": 0.7058823529411765,
+      "distribution": {
+        "1": 32,
+        "0": 17,
+        "2": 2
+      },
+      "complete_union_cases": 51,
+      "all_unions_fail": 6,
+      "margin_bins": {
+        "0.01": {
+          "n": 0,
+          "positive_certified": 0,
+          "zero_certified": 0
+        },
+        "0.05": {
+          "n": 0,
+          "positive_certified": 0,
+          "zero_certified": 0
+        },
+        "0.1": {
+          "n": 0,
+          "positive_certified": 0,
+          "zero_certified": 0
+        },
+        "0.2": {
+          "n": 0,
+          "positive_certified": 0,
+          "zero_certified": 0
+        }
+      }
+    },
+    "0.25": {
+      "n": 50,
+      "joint_states": {
+        "F": 48,
+        "I": 2
+      },
+      "separate_F_joint_I": 2,
+      "closed_penalty": 48,
+      "positive_closed": 32,
+      "mean_closed": 0.8125,
+      "distribution": {
+        "1": 26,
+        "0": 16,
+        "3": 1,
+        "2": 5
+      },
+      "complete_union_cases": 48,
+      "all_unions_fail": 3,
+      "margin_bins": {
+        "0.01": {
+          "n": 0,
+          "positive_certified": 0,
+          "zero_certified": 0
+        },
+        "0.05": {
+          "n": 0,
+          "positive_certified": 0,
+          "zero_certified": 0
+        },
+        "0.1": {
+          "n": 0,
+          "positive_certified": 0,
+          "zero_certified": 0
+        },
+        "0.2": {
+          "n": 0,
+          "positive_certified": 0,
+          "zero_certified": 0
+        }
+      }
+    },
+    "0.4": {
+      "n": 50,
+      "joint_states": {
+        "F": 45,
+        "I": 5
+      },
+      "separate_F_joint_I": 5,
+      "closed_penalty": 45,
+      "positive_closed": 33,
+      "mean_closed": 1.1777777777777778,
+      "distribution": {
+        "2": 10,
+        "0": 12,
+        "1": 19,
+        "4": 2,
+        "3": 2
+      },
+      "complete_union_cases": 45,
+      "all_unions_fail": 10,
+      "margin_bins": {
+        "0.01": {
+          "n": 0,
+          "positive_certified": 0,
+          "zero_certified": 0
+        },
+        "0.05": {
+          "n": 0,
+          "positive_certified": 0,
+          "zero_certified": 0
+        },
+        "0.1": {
+          "n": 0,
+          "positive_certified": 0,
+          "zero_certified": 0
+        },
+        "0.2": {
+          "n": 0,
+          "positive_certified": 0,
+          "zero_certified": 0
+        }
+      }
+    },
+    "0.55": {
+      "n": 50,
+      "joint_states": {
+        "F": 37,
+        "I": 13
+      },
+      "separate_F_joint_I": 13,
+      "closed_penalty": 37,
+      "positive_closed": 30,
+      "mean_closed": 1.2432432432432432,
+      "distribution": {
+        "3": 4,
+        "0": 7,
+        "1": 20,
+        "2": 5,
+        "4": 1
+      },
+      "complete_union_cases": 37,
+      "all_unions_fail": 8,
+      "margin_bins": {
+        "0.01": {
+          "n": 0,
+          "positive_certified": 0,
+          "zero_certified": 0
+        },
+        "0.05": {
+          "n": 0,
+          "positive_certified": 0,
+          "zero_certified": 0
+        },
+        "0.1": {
+          "n": 0,
+          "positive_certified": 0,
+          "zero_certified": 0
+        },
+        "0.2": {
+          "n": 0,
+          "positive_certified": 0,
+          "zero_certified": 0
+        }
+      }
+    },
+    "0.7": {
+      "n": 50,
+      "joint_states": {
+        "I": 29,
+        "F": 21
+      },
+      "separate_F_joint_I": 29,
+      "closed_penalty": 21,
+      "positive_closed": 16,
+      "mean_closed": 1.1904761904761905,
+      "distribution": {
+        "0": 5,
+        "1": 10,
+        "2": 3,
+        "3": 3
+      },
+      "complete_union_cases": 21,
+      "all_unions_fail": 6,
+      "margin_bins": {
+        "0.01": {
+          "n": 0,
+          "positive_certified": 0,
+          "zero_certified": 0
+        },
+        "0.05": {
+          "n": 0,
+          "positive_certified": 0,
+          "zero_certified": 0
+        },
+        "0.1": {
+          "n": 0,
+          "positive_certified": 0,
+          "zero_certified": 0
+        },
+        "0.2": {
+          "n": 0,
+          "positive_certified": 0,
+          "zero_certified": 0
+        }
+      }
+    }
+  }
+}
