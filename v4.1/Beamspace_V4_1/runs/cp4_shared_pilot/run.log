@@ -1,0 +1,164 @@
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/extended.py:25: UserWarning: Initializing a Constant with a nested list is undefined behavior. Consider using a numpy array instead.
+  try: prob.solve(solver='CLARABEL')
+0000-1000 [1, 1] {'support': [1, 5], 'size': 2, 'state': 'F', 'both_task_sizes_closed': True}
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/extended.py:25: UserWarning: Initializing a Constant with a nested list is undefined behavior. Consider using a numpy array instead.
+  try: prob.solve(solver='CLARABEL')
+0001-1000 None {'support': [1, 5], 'size': 2, 'state': 'I', 'both_task_sizes_closed': True}
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/extended.py:25: UserWarning: Initializing a Constant with a nested list is undefined behavior. Consider using a numpy array instead.
+  try: prob.solve(solver='CLARABEL')
+0002-1000 [1, 1] {'support': [1, 5], 'size': 2, 'state': 'F', 'both_task_sizes_closed': True}
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/extended.py:25: UserWarning: Initializing a Constant with a nested list is undefined behavior. Consider using a numpy array instead.
+  try: prob.solve(solver='CLARABEL')
+0003-1000 None {'support': [1, 5], 'size': 2, 'state': 'I', 'both_task_sizes_closed': True}
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/extended.py:25: UserWarning: Initializing a Constant with a nested list is undefined behavior. Consider using a numpy array instead.
+  try: prob.solve(solver='CLARABEL')
+0004-1000 [0, 0] {'support': [1, 2, 3], 'size': 3, 'state': 'F', 'both_task_sizes_closed': True}
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/extended.py:25: UserWarning: Initializing a Constant with a nested list is undefined behavior. Consider using a numpy array instead.
+  try: prob.solve(solver='CLARABEL')
+0005-1000 None {'support': [1, 2, 3], 'size': 3, 'state': 'I', 'both_task_sizes_closed': True}
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/extended.py:25: UserWarning: Initializing a Constant with a nested list is undefined behavior. Consider using a numpy array instead.
+  try: prob.solve(solver='CLARABEL')
+0006-1000 [2, 2] {'support': [1, 2, 3], 'size': 3, 'state': 'I', 'both_task_sizes_closed': True}
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/extended.py:25: UserWarning: Initializing a Constant with a nested list is undefined behavior. Consider using a numpy array instead.
+  try: prob.solve(solver='CLARABEL')
+0007-1000 None {'support': [1, 2, 3], 'size': 3, 'state': 'I', 'both_task_sizes_closed': True}
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/extended.py:25: UserWarning: Initializing a Constant with a nested list is undefined behavior. Consider using a numpy array instead.
+  try: prob.solve(solver='CLARABEL')
+0008-1000 [1, 1] {'support': [1], 'size': 1, 'state': 'I', 'both_task_sizes_closed': True}
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/extended.py:25: UserWarning: Initializing a Constant with a nested list is undefined behavior. Consider using a numpy array instead.
+  try: prob.solve(solver='CLARABEL')
+0009-1000 [0, 0] {'support': [1, 5], 'size': 2, 'state': 'F', 'both_task_sizes_closed': True}
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/extended.py:25: UserWarning: Initializing a Constant with a nested list is undefined behavior. Consider using a numpy array instead.
+  try: prob.solve(solver='CLARABEL')
+0010-1000 [0, 0] {'support': [1, 5], 'size': 2, 'state': 'F', 'both_task_sizes_closed': True}
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/extended.py:25: UserWarning: Initializing a Constant with a nested list is undefined behavior. Consider using a numpy array instead.
+  try: prob.solve(solver='CLARABEL')
+0011-1000 [2, 2] {'support': [1, 5], 'size': 2, 'state': 'I', 'both_task_sizes_closed': True}
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/extended.py:25: UserWarning: Initializing a Constant with a nested list is undefined behavior. Consider using a numpy array instead.
+  try: prob.solve(solver='CLARABEL')
+0012-1000 [0, 0] {'support': [1, 5], 'size': 2, 'state': 'F', 'both_task_sizes_closed': True}
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/extended.py:25: UserWarning: Initializing a Constant with a nested list is undefined behavior. Consider using a numpy array instead.
+  try: prob.solve(solver='CLARABEL')
+0013-1000 [0, 0] {'support': [1, 5], 'size': 2, 'state': 'F', 'both_task_sizes_closed': True}
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/extended.py:25: UserWarning: Initializing a Constant with a nested list is undefined behavior. Consider using a numpy array instead.
+  try: prob.solve(solver='CLARABEL')
+0014-1000 None {'support': [1, 5], 'size': 2, 'state': 'I', 'both_task_sizes_closed': True}
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/extended.py:25: UserWarning: Initializing a Constant with a nested list is undefined behavior. Consider using a numpy array instead.
+  try: prob.solve(solver='CLARABEL')
+0015-1000 None {'support': [1, 5], 'size': 2, 'state': 'I', 'both_task_sizes_closed': True}
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/extended.py:25: UserWarning: Initializing a Constant with a nested list is undefined behavior. Consider using a numpy array instead.
+  try: prob.solve(solver='CLARABEL')
+0016-1000 [0, 0] {'support': [2, 3, 5], 'size': 3, 'state': 'F', 'both_task_sizes_closed': True}
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/extended.py:25: UserWarning: Initializing a Constant with a nested list is undefined behavior. Consider using a numpy array instead.
+  try: prob.solve(solver='CLARABEL')
+0017-1000 [3, 3] {'support': [2, 3, 5], 'size': 3, 'state': 'I', 'both_task_sizes_closed': True}
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/extended.py:25: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL')
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/extended.py:25: UserWarning: Initializing a Constant with a nested list is undefined behavior. Consider using a numpy array instead.
+  try: prob.solve(solver='CLARABEL')
+0018-1000 None {'support': [1, 2, 3, 5], 'size': 4, 'state': 'I', 'both_task_sizes_closed': True}
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/extended.py:25: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL')
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/extended.py:25: UserWarning: Initializing a Constant with a nested list is undefined behavior. Consider using a numpy array instead.
+  try: prob.solve(solver='CLARABEL')
+0019-1000 None {'support': [1, 2, 3, 5], 'size': 4, 'state': 'I', 'both_task_sizes_closed': True}
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/extended.py:25: UserWarning: Initializing a Constant with a nested list is undefined behavior. Consider using a numpy array instead.
+  try: prob.solve(solver='CLARABEL')
+0020-1000 [0, 0] {'support': [1, 5], 'size': 2, 'state': 'F', 'both_task_sizes_closed': True}
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/extended.py:25: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL')
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/extended.py:25: UserWarning: Initializing a Constant with a nested list is undefined behavior. Consider using a numpy array instead.
+  try: prob.solve(solver='CLARABEL')
+0021-1000 None {'support': [1, 5], 'size': 2, 'state': 'I', 'both_task_sizes_closed': True}
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/extended.py:25: UserWarning: Initializing a Constant with a nested list is undefined behavior. Consider using a numpy array instead.
+  try: prob.solve(solver='CLARABEL')
+0022-1000 [3, 3] {'support': [1, 5], 'size': 2, 'state': 'I', 'both_task_sizes_closed': True}
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/extended.py:25: UserWarning: Initializing a Constant with a nested list is undefined behavior. Consider using a numpy array instead.
+  try: prob.solve(solver='CLARABEL')
+0023-1000 None {'support': [1, 5], 'size': 2, 'state': 'I', 'both_task_sizes_closed': True}
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/extended.py:25: UserWarning: Initializing a Constant with a nested list is undefined behavior. Consider using a numpy array instead.
+  try: prob.solve(solver='CLARABEL')
+0024-1000 [1, 1] {'support': [1, 7], 'size': 2, 'state': 'F', 'both_task_sizes_closed': True}
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/extended.py:25: UserWarning: Initializing a Constant with a nested list is undefined behavior. Consider using a numpy array instead.
+  try: prob.solve(solver='CLARABEL')
+0025-1000 None {'support': [1, 7], 'size': 2, 'state': 'I', 'both_task_sizes_closed': True}
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/extended.py:25: UserWarning: Initializing a Constant with a nested list is undefined behavior. Consider using a numpy array instead.
+  try: prob.solve(solver='CLARABEL')
+0026-1000 [1, 1] {'support': [1, 7], 'size': 2, 'state': 'F', 'both_task_sizes_closed': True}
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/extended.py:25: UserWarning: Initializing a Constant with a nested list is undefined behavior. Consider using a numpy array instead.
+  try: prob.solve(solver='CLARABEL')
+0027-1000 None {'support': [1, 7], 'size': 2, 'state': 'I', 'both_task_sizes_closed': True}
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/extended.py:25: UserWarning: Initializing a Constant with a nested list is undefined behavior. Consider using a numpy array instead.
+  try: prob.solve(solver='CLARABEL')
+0028-1000 [0, 0] {'support': [1, 2, 4], 'size': 3, 'state': 'F', 'both_task_sizes_closed': True}
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/extended.py:25: UserWarning: Initializing a Constant with a nested list is undefined behavior. Consider using a numpy array instead.
+  try: prob.solve(solver='CLARABEL')
+0029-1000 None {'support': [1, 2, 4], 'size': 3, 'state': 'I', 'both_task_sizes_closed': True}
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/extended.py:25: UserWarning: Initializing a Constant with a nested list is undefined behavior. Consider using a numpy array instead.
+  try: prob.solve(solver='CLARABEL')
+0030-1000 [2, 2] {'support': [1, 2, 4], 'size': 3, 'state': 'I', 'both_task_sizes_closed': True}
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/extended.py:25: UserWarning: Initializing a Constant with a nested list is undefined behavior. Consider using a numpy array instead.
+  try: prob.solve(solver='CLARABEL')
+0031-1000 None {'support': [1, 2, 4], 'size': 3, 'state': 'I', 'both_task_sizes_closed': True}
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/extended.py:25: UserWarning: Initializing a Constant with a nested list is undefined behavior. Consider using a numpy array instead.
+  try: prob.solve(solver='CLARABEL')
+0032-1000 [0, 0] {'support': [1, 7], 'size': 2, 'state': 'F', 'both_task_sizes_closed': True}
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/extended.py:25: UserWarning: Initializing a Constant with a nested list is undefined behavior. Consider using a numpy array instead.
+  try: prob.solve(solver='CLARABEL')
+0033-1000 [0, 0] {'support': [1, 6, 7], 'size': 3, 'state': 'F', 'both_task_sizes_closed': True}
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/extended.py:25: UserWarning: Initializing a Constant with a nested list is undefined behavior. Consider using a numpy array instead.
+  try: prob.solve(solver='CLARABEL')
+0034-1000 [0, 0] {'support': [1, 7], 'size': 2, 'state': 'F', 'both_task_sizes_closed': True}
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/extended.py:25: UserWarning: Initializing a Constant with a nested list is undefined behavior. Consider using a numpy array instead.
+  try: prob.solve(solver='CLARABEL')
+0035-1000 [1, 1] {'support': [1, 6, 7], 'size': 3, 'state': 'I', 'both_task_sizes_closed': True}
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/extended.py:25: UserWarning: Initializing a Constant with a nested list is undefined behavior. Consider using a numpy array instead.
+  try: prob.solve(solver='CLARABEL')
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/run.py:60: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL')
+0036-1000 [0, 0] {'support': [2, 7], 'size': 2, 'state': 'F', 'both_task_sizes_closed': True}
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/extended.py:25: UserWarning: Initializing a Constant with a nested list is undefined behavior. Consider using a numpy array instead.
+  try: prob.solve(solver='CLARABEL')
+0037-1000 [1, 1] {'support': [2, 7], 'size': 2, 'state': 'I', 'both_task_sizes_closed': True}
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/extended.py:25: UserWarning: Initializing a Constant with a nested list is undefined behavior. Consider using a numpy array instead.
+  try: prob.solve(solver='CLARABEL')
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/run.py:60: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL')
+0038-1000 [1, 1] {'support': [1, 7], 'size': 2, 'state': 'I', 'both_task_sizes_closed': True}
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/extended.py:25: UserWarning: Initializing a Constant with a nested list is undefined behavior. Consider using a numpy array instead.
+  try: prob.solve(solver='CLARABEL')
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/run.py:60: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL')
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/extended.py:25: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL')
+0039-1000 None {'support': [1, 2, 7], 'size': 3, 'state': 'I', 'both_task_sizes_closed': True}
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/extended.py:25: UserWarning: Initializing a Constant with a nested list is undefined behavior. Consider using a numpy array instead.
+  try: prob.solve(solver='CLARABEL')
+0040-1000 [1, 1] {'support': [2, 4, 7], 'size': 3, 'state': 'F', 'both_task_sizes_closed': True}
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/extended.py:25: UserWarning: Initializing a Constant with a nested list is undefined behavior. Consider using a numpy array instead.
+  try: prob.solve(solver='CLARABEL')
+0041-1000 [2, 2] {'support': [2, 4, 7], 'size': 3, 'state': 'I', 'both_task_sizes_closed': True}
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/extended.py:25: UserWarning: Initializing a Constant with a nested list is undefined behavior. Consider using a numpy array instead.
+  try: prob.solve(solver='CLARABEL')
+0042-1000 [3, 3] {'support': [2, 4, 7], 'size': 3, 'state': 'I', 'both_task_sizes_closed': True}
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/extended.py:25: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL')
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/extended.py:25: UserWarning: Initializing a Constant with a nested list is undefined behavior. Consider using a numpy array instead.
+  try: prob.solve(solver='CLARABEL')
+0043-1000 None {'support': [2, 4, 7], 'size': 3, 'state': 'I', 'both_task_sizes_closed': True}
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/extended.py:25: UserWarning: Initializing a Constant with a nested list is undefined behavior. Consider using a numpy array instead.
+  try: prob.solve(solver='CLARABEL')
+0044-1000 [0, 0] {'support': [1, 2, 7], 'size': 3, 'state': 'F', 'both_task_sizes_closed': True}
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/extended.py:25: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL')
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/extended.py:25: UserWarning: Initializing a Constant with a nested list is undefined behavior. Consider using a numpy array instead.
+  try: prob.solve(solver='CLARABEL')
+0045-1000 None {'support': [1, 2, 7], 'size': 3, 'state': 'I', 'both_task_sizes_closed': True}
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/extended.py:25: UserWarning: Initializing a Constant with a nested list is undefined behavior. Consider using a numpy array instead.
+  try: prob.solve(solver='CLARABEL')
+0046-1000 [3, 3] {'support': [1, 2, 7], 'size': 3, 'state': 'I', 'both_task_sizes_closed': True}
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/extended.py:25: UserWarning: Initializing a Constant with a nested list is undefined behavior. Consider using a numpy array instead.
+  try: prob.solve(solver='CLARABEL')
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/extended.py:25: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL')
+0047-1000 None {'support': [1, 2, 7], 'size': 3, 'state': 'I', 'both_task_sizes_closed': True}

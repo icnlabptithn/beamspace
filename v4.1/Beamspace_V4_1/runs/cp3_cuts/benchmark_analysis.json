@@ -1,0 +1,31 @@
+{
+  "joint_closed_cases": 167,
+  "baseline_gaps": {
+    "joint_energy_top": {
+      "found": 167,
+      "missing": 0,
+      "at_optimum": 133,
+      "above_optimum": 34,
+      "mean_gap_among_found": 0.2275449101796407,
+      "max_gap": 3
+    },
+    "per_ap_topk": {
+      "found": 167,
+      "missing": 0,
+      "at_optimum": 104,
+      "above_optimum": 63,
+      "mean_gap_among_found": 0.4311377245508982,
+      "max_gap": 2
+    },
+    "logdet": {
+      "found": 167,
+      "missing": 0,
+      "at_optimum": 145,
+      "above_optimum": 22,
+      "mean_gap_among_found": 0.1377245508982036,
+      "max_gap": 2
+    }
+  },
+  "complete_union_cases": 167,
+  "all_unions_infeasible": 24
+}

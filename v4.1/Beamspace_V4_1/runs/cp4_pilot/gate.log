@@ -1,0 +1,37 @@
+{
+  "cases": 64,
+  "tasks": {
+    "comm": {
+      "full_states": {
+        "F": 60,
+        "I": 4
+      },
+      "full_feasible_closed": 40,
+      "mean_bound_width": 1.2,
+      "total_new_calls": 1444
+    },
+    "sense": {
+      "full_states": {
+        "F": 64
+      },
+      "full_feasible_closed": 64,
+      "mean_bound_width": 0,
+      "total_new_calls": 598
+    },
+    "joint": {
+      "full_states": {
+        "F": 48,
+        "I": 16
+      },
+      "full_feasible_closed": 38,
+      "mean_bound_width": 0.625,
+      "total_new_calls": 1242
+    }
+  },
+  "full_feasible_closed": 142,
+  "full_feasible": 172,
+  "fraction_closed_among_full_feasible": 0.8255813953488372,
+  "mean_case_seconds": 11.440304404899507,
+  "wall_seconds": 733
+}
+cp4_pilot GO

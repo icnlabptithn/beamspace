@@ -1,0 +1,255 @@
+{
+  "all": {
+    "cases": 3200,
+    "case_seconds_median": 7.257416658918373,
+    "tasks": {
+      "comm": {
+        "full_states": {
+          "F": 2982,
+          "I": 218
+        },
+        "full_feasible_closed": 2596,
+        "mean_bound_width": 0.35479543930248153,
+        "search_oracle_calls": 121627,
+        "unresolved_search_supports": 0
+      },
+      "sense": {
+        "full_states": {
+          "F": 3200
+        },
+        "full_feasible_closed": 3198,
+        "mean_bound_width": 0.000625,
+        "search_oracle_calls": 31220,
+        "unresolved_search_supports": 4
+      },
+      "joint": {
+        "full_states": {
+          "F": 2473,
+          "I": 727
+        },
+        "full_feasible_closed": 2387,
+        "mean_bound_width": 0.11807521229276183,
+        "search_oracle_calls": 98506,
+        "unresolved_search_supports": 2
+      }
+    },
+    "penalty_among_full_joint_feasible": {
+      "defined_intervals": 2473,
+      "closed_intervals": 2179,
+      "positive_certified": 2366,
+      "zero_certified": 40
+    }
+  },
+  "by_n": {
+    "16": {
+      "cases": 800,
+      "case_seconds_median": 1.663474864559248,
+      "tasks": {
+        "comm": {
+          "full_states": {
+            "F": 674,
+            "I": 126
+          },
+          "full_feasible_closed": 674,
+          "mean_bound_width": 0,
+          "search_oracle_calls": 11224,
+          "unresolved_search_supports": 0
+        },
+        "sense": {
+          "full_states": {
+            "F": 800
+          },
+          "full_feasible_closed": 798,
+          "mean_bound_width": 0.0025,
+          "search_oracle_calls": 3868,
+          "unresolved_search_supports": 4
+        },
+        "joint": {
+          "full_states": {
+            "F": 458,
+            "I": 342
+          },
+          "full_feasible_closed": 457,
+          "mean_bound_width": 0.002183406113537118,
+          "search_oracle_calls": 7540,
+          "unresolved_search_supports": 1
+        }
+      },
+      "penalty_among_full_joint_feasible": {
+        "defined_intervals": 458,
+        "closed_intervals": 457,
+        "positive_certified": 435,
+        "zero_certified": 23
+      }
+    },
+    "32": {
+      "cases": 1600,
+      "case_seconds_median": 6.67744401411619,
+      "tasks": {
+        "comm": {
+          "full_states": {
+            "F": 1508,
+            "I": 92
+          },
+          "full_feasible_closed": 1312,
+          "mean_bound_width": 0.2984084880636605,
+          "search_oracle_calls": 59802,
+          "unresolved_search_supports": 0
+        },
+        "sense": {
+          "full_states": {
+            "F": 1600
+          },
+          "full_feasible_closed": 1600,
+          "mean_bound_width": 0,
+          "search_oracle_calls": 15014,
+          "unresolved_search_supports": 0
+        },
+        "joint": {
+          "full_states": {
+            "F": 1263,
+            "I": 337
+          },
+          "full_feasible_closed": 1222,
+          "mean_bound_width": 0.09184481393507522,
+          "search_oracle_calls": 46674,
+          "unresolved_search_supports": 0
+        }
+      },
+      "penalty_among_full_joint_feasible": {
+        "defined_intervals": 1263,
+        "closed_intervals": 1127,
+        "positive_certified": 1210,
+        "zero_certified": 16
+      }
+    },
+    "64": {
+      "cases": 800,
+      "case_seconds_median": 20.99631027400028,
+      "tasks": {
+        "comm": {
+          "full_states": {
+            "F": 800
+          },
+          "full_feasible_closed": 610,
+          "mean_bound_width": 0.76,
+          "search_oracle_calls": 50601,
+          "unresolved_search_supports": 0
+        },
+        "sense": {
+          "full_states": {
+            "F": 800
+          },
+          "full_feasible_closed": 800,
+          "mean_bound_width": 0,
+          "search_oracle_calls": 12338,
+          "unresolved_search_supports": 0
+        },
+        "joint": {
+          "full_states": {
+            "F": 752,
+            "I": 48
+          },
+          "full_feasible_closed": 708,
+          "mean_bound_width": 0.2327127659574468,
+          "search_oracle_calls": 44292,
+          "unresolved_search_supports": 1
+        }
+      },
+      "penalty_among_full_joint_feasible": {
+        "defined_intervals": 752,
+        "closed_intervals": 595,
+        "positive_certified": 721,
+        "zero_certified": 1
+      }
+    }
+  },
+  "by_users": {
+    "2": {
+      "cases": 1600,
+      "case_seconds_median": 3.4313594500999898,
+      "tasks": {
+        "comm": {
+          "full_states": {
+            "F": 1588,
+            "I": 12
+          },
+          "full_feasible_closed": 1588,
+          "mean_bound_width": 0,
+          "search_oracle_calls": 26832,
+          "unresolved_search_supports": 0
+        },
+        "sense": {
+          "full_states": {
+            "F": 1600
+          },
+          "full_feasible_closed": 1600,
+          "mean_bound_width": 0,
+          "search_oracle_calls": 15406,
+          "unresolved_search_supports": 0
+        },
+        "joint": {
+          "full_states": {
+            "F": 1418,
+            "I": 182
+          },
+          "full_feasible_closed": 1417,
+          "mean_bound_width": 0.0007052186177715092,
+          "search_oracle_calls": 41090,
+          "unresolved_search_supports": 0
+        }
+      },
+      "penalty_among_full_joint_feasible": {
+        "defined_intervals": 1418,
+        "closed_intervals": 1417,
+        "positive_certified": 1391,
+        "zero_certified": 27
+      }
+    },
+    "4": {
+      "cases": 1600,
+      "case_seconds_median": 21.470204337965697,
+      "tasks": {
+        "comm": {
+          "full_states": {
+            "F": 1394,
+            "I": 206
+          },
+          "full_feasible_closed": 1008,
+          "mean_bound_width": 0.7589670014347202,
+          "search_oracle_calls": 94795,
+          "unresolved_search_supports": 0
+        },
+        "sense": {
+          "full_states": {
+            "F": 1600
+          },
+          "full_feasible_closed": 1598,
+          "mean_bound_width": 0.00125,
+          "search_oracle_calls": 15814,
+          "unresolved_search_supports": 4
+        },
+        "joint": {
+          "full_states": {
+            "F": 1055,
+            "I": 545
+          },
+          "full_feasible_closed": 970,
+          "mean_bound_width": 0.27582938388625594,
+          "search_oracle_calls": 57416,
+          "unresolved_search_supports": 2
+        }
+      },
+      "penalty_among_full_joint_feasible": {
+        "defined_intervals": 1055,
+        "closed_intervals": 762,
+        "positive_certified": 975,
+        "zero_certified": 13
+      }
+    }
+  },
+  "signature": "b228342ad6324968b67bb50b7531531e7766e0c7ae98841c43d1f9645898a307",
+  "wall_seconds": 69825,
+  "resume_wall_seconds": 11792,
+  "runtime_note": "Wall time includes a short restart. Case durations on resume can exclude work already cached before interruption."
+}

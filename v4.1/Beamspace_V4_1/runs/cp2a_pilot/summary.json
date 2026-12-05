@@ -1,0 +1,5136 @@
+[
+  {
+    "case_id": "0000-1000",
+    "seed": 1000,
+    "M": 2,
+    "Nt": 3,
+    "U": 1,
+    "channel": "half",
+    "sinr_db": 0,
+    "sensing_fraction": 0.1,
+    "threshold_profile": "relative",
+    "eta": 0.0998324158708715,
+    "geometry": {
+      "users": [
+        [
+          1.924716417755647,
+          64.24972005541142
+        ]
+      ],
+      "target": [
+        -2.6152382409971437,
+        38.21111626540412
+      ],
+      "aps": [
+        [
+          -40.0,
+          0.0
+        ],
+        [
+          40.0,
+          0.0
+        ]
+      ],
+      "ceiling": 0.9983241587087148
+    },
+    "elapsed": 1.4209861459676176,
+    "results": {
+      "comm": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.8498258986830318,
+        "lb": 1,
+        "ub": 1,
+        "status": "numerically_closed",
+        "energy_top": 1,
+        "support": [
+          3
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 3,
+        "seconds": 0.10162042384035885
+      },
+      "sense": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.7691138423795173,
+        "lb": 1,
+        "ub": 1,
+        "status": "numerically_closed",
+        "energy_top": 1,
+        "support": [
+          2
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 3,
+        "seconds": 0.11097538098692894
+      },
+      "joint": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.46008337462198545,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 3,
+        "support": [
+          2,
+          3
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 6,
+        "seconds": 0.4673414649441838
+      }
+    },
+    "penalty_interval": [
+      1,
+      1
+    ],
+    "union": {
+      "support": [
+        2,
+        3
+      ],
+      "size": 2,
+      "state": "F",
+      "both_task_sizes_closed": true
+    },
+    "all_unions": {
+      "count": 10,
+      "F": 4,
+      "I": 6,
+      "unknown": 0,
+      "task_unknown": 0
+    },
+    "baselines": {
+      "per_ap_topk": {
+        "size": 2,
+        "support": [
+          2,
+          3
+        ]
+      },
+      "logdet": {
+        "size": 2,
+        "support": [
+          2,
+          3
+        ]
+      }
+    },
+    "shared": null
+  },
+  {
+    "case_id": "0001-1000",
+    "seed": 1000,
+    "M": 2,
+    "Nt": 3,
+    "U": 1,
+    "channel": "half",
+    "sinr_db": 0,
+    "sensing_fraction": 0.25,
+    "threshold_profile": "relative",
+    "eta": 0.2495810396771787,
+    "geometry": {
+      "users": [
+        [
+          1.924716417755647,
+          64.24972005541142
+        ]
+      ],
+      "target": [
+        -2.6152382409971437,
+        38.21111626540412
+      ],
+      "aps": [
+        [
+          -40.0,
+          0.0
+        ],
+        [
+          40.0,
+          0.0
+        ]
+      ],
+      "ceiling": 0.9983241587087148
+    },
+    "elapsed": 2.518844097154215,
+    "results": {
+      "comm": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.8498258986830318,
+        "lb": 1,
+        "ub": 1,
+        "status": "numerically_closed",
+        "energy_top": 1,
+        "support": [
+          3
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 3,
+        "seconds": 0.12330216518603265
+      },
+      "sense": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.5555555544465433,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 3,
+        "support": [
+          2,
+          3
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 6,
+        "seconds": 0.3500092728063464
+      },
+      "joint": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.1734220290209083,
+        "lb": 3,
+        "ub": 3,
+        "status": "numerically_closed",
+        "energy_top": 3,
+        "support": [
+          1,
+          2,
+          3
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 6,
+        "seconds": 0.3339733749162406
+      }
+    },
+    "penalty_interval": [
+      1,
+      1
+    ],
+    "union": {
+      "support": [
+        2,
+        3
+      ],
+      "size": 2,
+      "state": "I",
+      "both_task_sizes_closed": true
+    },
+    "all_unions": {
+      "count": 15,
+      "F": 8,
+      "I": 7,
+      "unknown": 0,
+      "task_unknown": 0
+    },
+    "baselines": {
+      "per_ap_topk": {
+        "size": 4,
+        "support": [
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      "logdet": {
+        "size": 3,
+        "support": [
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    "shared": null
+  },
+  {
+    "case_id": "0002-1000",
+    "seed": 1000,
+    "M": 2,
+    "Nt": 3,
+    "U": 1,
+    "channel": "half",
+    "sinr_db": 0,
+    "sensing_fraction": 0.4,
+    "threshold_profile": "relative",
+    "eta": 0.399329663483486,
+    "geometry": {
+      "users": [
+        [
+          1.924716417755647,
+          64.24972005541142
+        ]
+      ],
+      "target": [
+        -2.6152382409971437,
+        38.21111626540412
+      ],
+      "aps": [
+        [
+          -40.0,
+          0.0
+        ],
+        [
+          40.0,
+          0.0
+        ]
+      ],
+      "ceiling": 0.9983241587087148
+    },
+    "elapsed": 2.1056145201437175,
+    "results": {
+      "comm": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.8498258986830318,
+        "lb": 1,
+        "ub": 1,
+        "status": "numerically_closed",
+        "energy_top": 1,
+        "support": [
+          3
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 3,
+        "seconds": 0.12332889204844832
+      },
+      "sense": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.39960472873369723,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 3,
+        "support": [
+          2,
+          3
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 6,
+        "seconds": 0.26762996800243855
+      },
+      "joint": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.06396825244331361,
+        "lb": 4,
+        "ub": 4,
+        "status": "numerically_closed",
+        "energy_top": 4,
+        "support": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 8,
+        "seconds": 0.5390384150668979
+      }
+    },
+    "penalty_interval": [
+      2,
+      2
+    ],
+    "union": {
+      "support": [
+        2,
+        3
+      ],
+      "size": 2,
+      "state": "I",
+      "both_task_sizes_closed": true
+    },
+    "all_unions": {
+      "count": 8,
+      "F": 0,
+      "I": 8,
+      "unknown": 0,
+      "task_unknown": 0
+    },
+    "baselines": {
+      "per_ap_topk": {
+        "size": 4,
+        "support": [
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      "logdet": {
+        "size": 4,
+        "support": [
+          1,
+          2,
+          3,
+          5
+        ]
+      }
+    },
+    "shared": null
+  },
+  {
+    "case_id": "0003-1000",
+    "seed": 1000,
+    "M": 2,
+    "Nt": 3,
+    "U": 1,
+    "channel": "half",
+    "sinr_db": 0,
+    "sensing_fraction": 0.55,
+    "threshold_profile": "relative",
+    "eta": 0.5490782872897932,
+    "geometry": {
+      "users": [
+        [
+          1.924716417755647,
+          64.24972005541142
+        ]
+      ],
+      "target": [
+        -2.6152382409971437,
+        38.21111626540412
+      ],
+      "aps": [
+        [
+          -40.0,
+          0.0
+        ],
+        [
+          40.0,
+          0.0
+        ]
+      ],
+      "ceiling": 0.9983241587087148
+    },
+    "elapsed": 2.3527309962082654,
+    "results": {
+      "comm": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.8498258986830318,
+        "lb": 1,
+        "ub": 1,
+        "status": "numerically_closed",
+        "energy_top": 1,
+        "support": [
+          3
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 3,
+        "seconds": 0.13420013012364507
+      },
+      "sense": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.2747028851008759,
+        "lb": 3,
+        "ub": 3,
+        "status": "numerically_closed",
+        "energy_top": 3,
+        "support": [
+          1,
+          2,
+          3
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 6,
+        "seconds": 0.28350001596845686
+      },
+      "joint": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.0028709521150833694,
+        "lb": 6,
+        "ub": 6,
+        "status": "numerically_closed",
+        "energy_top": 6,
+        "support": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 11,
+        "seconds": 0.8539302020799369
+      }
+    },
+    "penalty_interval": [
+      3,
+      3
+    ],
+    "union": {
+      "support": [
+        1,
+        2,
+        3
+      ],
+      "size": 3,
+      "state": "I",
+      "both_task_sizes_closed": true
+    },
+    "all_unions": {
+      "count": 5,
+      "F": 0,
+      "I": 5,
+      "unknown": 0,
+      "task_unknown": 0
+    },
+    "baselines": {
+      "per_ap_topk": {
+        "size": 6,
+        "support": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "logdet": {
+        "size": 6,
+        "support": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    "shared": null
+  },
+  {
+    "case_id": "0004-1000",
+    "seed": 1000,
+    "M": 2,
+    "Nt": 3,
+    "U": 1,
+    "channel": "half",
+    "sinr_db": 0,
+    "sensing_fraction": 0.7,
+    "threshold_profile": "relative",
+    "eta": 0.6988269110961003,
+    "geometry": {
+      "users": [
+        [
+          1.924716417755647,
+          64.24972005541142
+        ]
+      ],
+      "target": [
+        -2.6152382409971437,
+        38.21111626540412
+      ],
+      "aps": [
+        [
+          -40.0,
+          0.0
+        ],
+        [
+          40.0,
+          0.0
+        ]
+      ],
+      "ceiling": 0.9983241587087148
+    },
+    "elapsed": 1.7719122029375285,
+    "results": {
+      "comm": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.8498258986830318,
+        "lb": 1,
+        "ub": 1,
+        "status": "numerically_closed",
+        "energy_top": 1,
+        "support": [
+          3
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 3,
+        "seconds": 0.11227356106974185
+      },
+      "sense": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.16995720648408175,
+        "lb": 4,
+        "ub": 4,
+        "status": "numerically_closed",
+        "energy_top": 4,
+        "support": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 8,
+        "seconds": 0.28415846917778254
+      },
+      "joint": {
+        "full_state": "I",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": null,
+        "lb": null,
+        "ub": null,
+        "status": "full_infeasible",
+        "support": null,
+        "energy_top": null,
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 1,
+        "seconds": 0.04916803305968642
+      }
+    },
+    "penalty_interval": null,
+    "union": {
+      "support": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "size": 4,
+      "state": "I",
+      "both_task_sizes_closed": true
+    },
+    "all_unions": {
+      "count": 9,
+      "F": 0,
+      "I": 9,
+      "unknown": 0,
+      "task_unknown": 0
+    },
+    "baselines": {},
+    "shared": null
+  },
+  {
+    "case_id": "0005-1000",
+    "seed": 1000,
+    "M": 2,
+    "Nt": 3,
+    "U": 1,
+    "channel": "half",
+    "sinr_db": 6,
+    "sensing_fraction": 0.1,
+    "threshold_profile": "relative",
+    "eta": 0.0998324158708715,
+    "geometry": {
+      "users": [
+        [
+          1.924716417755647,
+          64.24972005541142
+        ]
+      ],
+      "target": [
+        -2.6152382409971437,
+        38.21111626540412
+      ],
+      "aps": [
+        [
+          -40.0,
+          0.0
+        ],
+        [
+          40.0,
+          0.0
+        ]
+      ],
+      "ceiling": 0.9983241587087148
+    },
+    "elapsed": 3.21570028597489,
+    "results": {
+      "comm": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.5798270623864057,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 3,
+        "support": [
+          2,
+          3
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 6,
+        "seconds": 0.26273543015122414
+      },
+      "sense": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.7691138423795173,
+        "lb": 1,
+        "ub": 1,
+        "status": "numerically_closed",
+        "energy_top": 1,
+        "support": [
+          2
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 3,
+        "seconds": 0.09169486910104752
+      },
+      "joint": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.2682770991681418,
+        "lb": 3,
+        "ub": 3,
+        "status": "numerically_closed",
+        "energy_top": 3,
+        "support": [
+          1,
+          2,
+          3
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 6,
+        "seconds": 0.28293118393048644
+      }
+    },
+    "penalty_interval": [
+      1,
+      1
+    ],
+    "union": {
+      "support": [
+        2,
+        3
+      ],
+      "size": 2,
+      "state": "I",
+      "both_task_sizes_closed": true
+    },
+    "all_unions": {
+      "count": 22,
+      "F": 4,
+      "I": 18,
+      "unknown": 0,
+      "task_unknown": 0
+    },
+    "baselines": {
+      "per_ap_topk": {
+        "size": 4,
+        "support": [
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      "logdet": {
+        "size": 3,
+        "support": [
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    "shared": null
+  },
+  {
+    "case_id": "0006-1000",
+    "seed": 1000,
+    "M": 2,
+    "Nt": 3,
+    "U": 1,
+    "channel": "half",
+    "sinr_db": 6,
+    "sensing_fraction": 0.25,
+    "threshold_profile": "relative",
+    "eta": 0.2495810396771787,
+    "geometry": {
+      "users": [
+        [
+          1.924716417755647,
+          64.24972005541142
+        ]
+      ],
+      "target": [
+        -2.6152382409971437,
+        38.21111626540412
+      ],
+      "aps": [
+        [
+          -40.0,
+          0.0
+        ],
+        [
+          40.0,
+          0.0
+        ]
+      ],
+      "ceiling": 0.9983241587087148
+    },
+    "elapsed": 5.963442302076146,
+    "results": {
+      "comm": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.5798270623864057,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 3,
+        "support": [
+          2,
+          3
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 6,
+        "seconds": 0.5561566329561174
+      },
+      "sense": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.5555555544465433,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 3,
+        "support": [
+          2,
+          3
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 6,
+        "seconds": 0.3111725130584091
+      },
+      "joint": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.01848681854494716,
+        "lb": 5,
+        "ub": 5,
+        "status": "numerically_closed",
+        "energy_top": 5,
+        "support": [
+          0,
+          1,
+          2,
+          3,
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 10,
+        "seconds": 0.8691000819671899
+      }
+    },
+    "penalty_interval": [
+      3,
+      3
+    ],
+    "union": {
+      "support": [
+        2,
+        3
+      ],
+      "size": 2,
+      "state": "I",
+      "both_task_sizes_closed": true
+    },
+    "all_unions": {
+      "count": 28,
+      "F": 0,
+      "I": 28,
+      "unknown": 0,
+      "task_unknown": 0
+    },
+    "baselines": {
+      "per_ap_topk": {
+        "size": 6,
+        "support": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "logdet": {
+        "size": 5,
+        "support": [
+          0,
+          1,
+          2,
+          3,
+          5
+        ]
+      }
+    },
+    "shared": null
+  },
+  {
+    "case_id": "0007-1000",
+    "seed": 1000,
+    "M": 2,
+    "Nt": 3,
+    "U": 1,
+    "channel": "half",
+    "sinr_db": 6,
+    "sensing_fraction": 0.4,
+    "threshold_profile": "relative",
+    "eta": 0.399329663483486,
+    "geometry": {
+      "users": [
+        [
+          1.924716417755647,
+          64.24972005541142
+        ]
+      ],
+      "target": [
+        -2.6152382409971437,
+        38.21111626540412
+      ],
+      "aps": [
+        [
+          -40.0,
+          0.0
+        ],
+        [
+          40.0,
+          0.0
+        ]
+      ],
+      "ceiling": 0.9983241587087148
+    },
+    "elapsed": 4.33790901908651,
+    "results": {
+      "comm": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.5798270623864057,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 3,
+        "support": [
+          2,
+          3
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 6,
+        "seconds": 0.3656450111884624
+      },
+      "sense": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.39960472873369723,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 3,
+        "support": [
+          2,
+          3
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 6,
+        "seconds": 0.32187441014684737
+      },
+      "joint": {
+        "full_state": "I",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": null,
+        "lb": null,
+        "ub": null,
+        "status": "full_infeasible",
+        "support": null,
+        "energy_top": null,
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 1,
+        "seconds": 0.05455659981817007
+      }
+    },
+    "penalty_interval": null,
+    "union": {
+      "support": [
+        2,
+        3
+      ],
+      "size": 2,
+      "state": "I",
+      "both_task_sizes_closed": true
+    },
+    "all_unions": {
+      "count": 21,
+      "F": 0,
+      "I": 21,
+      "unknown": 0,
+      "task_unknown": 0
+    },
+    "baselines": {},
+    "shared": null
+  },
+  {
+    "case_id": "0008-1000",
+    "seed": 1000,
+    "M": 2,
+    "Nt": 3,
+    "U": 1,
+    "channel": "half",
+    "sinr_db": 6,
+    "sensing_fraction": 0.55,
+    "threshold_profile": "relative",
+    "eta": 0.5490782872897932,
+    "geometry": {
+      "users": [
+        [
+          1.924716417755647,
+          64.24972005541142
+        ]
+      ],
+      "target": [
+        -2.6152382409971437,
+        38.21111626540412
+      ],
+      "aps": [
+        [
+          -40.0,
+          0.0
+        ],
+        [
+          40.0,
+          0.0
+        ]
+      ],
+      "ceiling": 0.9983241587087148
+    },
+    "elapsed": 5.027156400959939,
+    "results": {
+      "comm": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.5798270623864057,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 3,
+        "support": [
+          2,
+          3
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 6,
+        "seconds": 0.40242848196066916
+      },
+      "sense": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.2747028851008759,
+        "lb": 3,
+        "ub": 3,
+        "status": "numerically_closed",
+        "energy_top": 3,
+        "support": [
+          1,
+          2,
+          3
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 6,
+        "seconds": 0.4669235600158572
+      },
+      "joint": {
+        "full_state": "I",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": null,
+        "lb": null,
+        "ub": null,
+        "status": "full_infeasible",
+        "support": null,
+        "energy_top": null,
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 1,
+        "seconds": 0.12097597308456898
+      }
+    },
+    "penalty_interval": null,
+    "union": {
+      "support": [
+        1,
+        2,
+        3
+      ],
+      "size": 3,
+      "state": "I",
+      "both_task_sizes_closed": true
+    },
+    "all_unions": {
+      "count": 15,
+      "F": 0,
+      "I": 15,
+      "unknown": 0,
+      "task_unknown": 0
+    },
+    "baselines": {},
+    "shared": null
+  },
+  {
+    "case_id": "0009-1000",
+    "seed": 1000,
+    "M": 2,
+    "Nt": 3,
+    "U": 1,
+    "channel": "half",
+    "sinr_db": 6,
+    "sensing_fraction": 0.7,
+    "threshold_profile": "relative",
+    "eta": 0.6988269110961003,
+    "geometry": {
+      "users": [
+        [
+          1.924716417755647,
+          64.24972005541142
+        ]
+      ],
+      "target": [
+        -2.6152382409971437,
+        38.21111626540412
+      ],
+      "aps": [
+        [
+          -40.0,
+          0.0
+        ],
+        [
+          40.0,
+          0.0
+        ]
+      ],
+      "ceiling": 0.9983241587087148
+    },
+    "elapsed": 4.259189150063321,
+    "results": {
+      "comm": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.5798270623864057,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 3,
+        "support": [
+          2,
+          3
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 6,
+        "seconds": 0.4902630827855319
+      },
+      "sense": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.16995720648408175,
+        "lb": 4,
+        "ub": 4,
+        "status": "numerically_closed",
+        "energy_top": 4,
+        "support": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 8,
+        "seconds": 0.5774818330537528
+      },
+      "joint": {
+        "full_state": "I",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": null,
+        "lb": null,
+        "ub": null,
+        "status": "full_infeasible",
+        "support": null,
+        "energy_top": null,
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 1,
+        "seconds": 0.09116672305390239
+      }
+    },
+    "penalty_interval": null,
+    "union": {
+      "support": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "size": 4,
+      "state": "I",
+      "both_task_sizes_closed": true
+    },
+    "all_unions": {
+      "count": 14,
+      "F": 0,
+      "I": 14,
+      "unknown": 0,
+      "task_unknown": 0
+    },
+    "baselines": {},
+    "shared": null
+  },
+  {
+    "case_id": "0010-1000",
+    "seed": 1000,
+    "M": 2,
+    "Nt": 3,
+    "U": 1,
+    "channel": "mixed",
+    "sinr_db": 0,
+    "sensing_fraction": 0.1,
+    "threshold_profile": "relative",
+    "eta": 0.09983241587087154,
+    "geometry": {
+      "users": [
+        [
+          1.924716417755647,
+          64.24972005541142
+        ]
+      ],
+      "target": [
+        -2.6152382409971437,
+        38.21111626540412
+      ],
+      "aps": [
+        [
+          -40.0,
+          0.0
+        ],
+        [
+          40.0,
+          0.0
+        ]
+      ],
+      "ceiling": 0.9983241587087153
+    },
+    "elapsed": 1.4130437830463052,
+    "results": {
+      "comm": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.8442956803365469,
+        "lb": 1,
+        "ub": 1,
+        "status": "numerically_closed",
+        "energy_top": 1,
+        "support": [
+          1
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 3,
+        "seconds": 0.16907499101944268
+      },
+      "sense": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.7691138396081627,
+        "lb": 1,
+        "ub": 1,
+        "status": "numerically_closed",
+        "energy_top": 1,
+        "support": [
+          1
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 3,
+        "seconds": 0.1658614140469581
+      },
+      "joint": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.6572943846586978,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 2,
+        "support": [
+          1,
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 4,
+        "seconds": 0.5351987869944423
+      }
+    },
+    "penalty_interval": [
+      1,
+      1
+    ],
+    "union": {
+      "support": [
+        1
+      ],
+      "size": 1,
+      "state": "I",
+      "both_task_sizes_closed": true
+    },
+    "all_unions": {
+      "count": 3,
+      "F": 1,
+      "I": 2,
+      "unknown": 0,
+      "task_unknown": 0
+    },
+    "baselines": {
+      "per_ap_topk": {
+        "size": 2,
+        "support": [
+          1,
+          5
+        ]
+      },
+      "logdet": {
+        "size": 2,
+        "support": [
+          1,
+          5
+        ]
+      }
+    },
+    "shared": null
+  },
+  {
+    "case_id": "0011-1000",
+    "seed": 1000,
+    "M": 2,
+    "Nt": 3,
+    "U": 1,
+    "channel": "mixed",
+    "sinr_db": 0,
+    "sensing_fraction": 0.25,
+    "threshold_profile": "relative",
+    "eta": 0.24958103967717882,
+    "geometry": {
+      "users": [
+        [
+          1.924716417755647,
+          64.24972005541142
+        ]
+      ],
+      "target": [
+        -2.6152382409971437,
+        38.21111626540412
+      ],
+      "aps": [
+        [
+          -40.0,
+          0.0
+        ],
+        [
+          40.0,
+          0.0
+        ]
+      ],
+      "ceiling": 0.9983241587087153
+    },
+    "elapsed": 1.2508116669487208,
+    "results": {
+      "comm": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.8442956803365469,
+        "lb": 1,
+        "ub": 1,
+        "status": "numerically_closed",
+        "energy_top": 1,
+        "support": [
+          1
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 3,
+        "seconds": 0.15112134511582553
+      },
+      "sense": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.5555555554096464,
+        "lb": 1,
+        "ub": 1,
+        "status": "numerically_closed",
+        "energy_top": 1,
+        "support": [
+          1
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 3,
+        "seconds": 0.15028767799958587
+      },
+      "joint": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.46133451256242064,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 2,
+        "support": [
+          1,
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 4,
+        "seconds": 0.40669286297634244
+      }
+    },
+    "penalty_interval": [
+      1,
+      1
+    ],
+    "union": {
+      "support": [
+        1
+      ],
+      "size": 1,
+      "state": "I",
+      "both_task_sizes_closed": true
+    },
+    "all_unions": {
+      "count": 2,
+      "F": 1,
+      "I": 1,
+      "unknown": 0,
+      "task_unknown": 0
+    },
+    "baselines": {
+      "per_ap_topk": {
+        "size": 2,
+        "support": [
+          1,
+          5
+        ]
+      },
+      "logdet": {
+        "size": 2,
+        "support": [
+          1,
+          5
+        ]
+      }
+    },
+    "shared": null
+  },
+  {
+    "case_id": "0012-1000",
+    "seed": 1000,
+    "M": 2,
+    "Nt": 3,
+    "U": 1,
+    "channel": "mixed",
+    "sinr_db": 0,
+    "sensing_fraction": 0.4,
+    "threshold_profile": "relative",
+    "eta": 0.39932966348348614,
+    "geometry": {
+      "users": [
+        [
+          1.924716417755647,
+          64.24972005541142
+        ]
+      ],
+      "target": [
+        -2.6152382409971437,
+        38.21111626540412
+      ],
+      "aps": [
+        [
+          -40.0,
+          0.0
+        ],
+        [
+          40.0,
+          0.0
+        ]
+      ],
+      "ceiling": 0.9983241587087153
+    },
+    "elapsed": 2.152517579961568,
+    "results": {
+      "comm": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.8442956803365469,
+        "lb": 1,
+        "ub": 1,
+        "status": "numerically_closed",
+        "energy_top": 1,
+        "support": [
+          1
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 3,
+        "seconds": 0.3517224460374564
+      },
+      "sense": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.3996047269726113,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 2,
+        "support": [
+          1,
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 4,
+        "seconds": 0.26844819402322173
+      },
+      "joint": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.3100961985053814,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 2,
+        "support": [
+          1,
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 4,
+        "seconds": 0.35592595185153186
+      }
+    },
+    "penalty_interval": [
+      0,
+      0
+    ],
+    "union": {
+      "support": [
+        1,
+        5
+      ],
+      "size": 2,
+      "state": "F",
+      "both_task_sizes_closed": true
+    },
+    "all_unions": {
+      "count": 1,
+      "F": 1,
+      "I": 0,
+      "unknown": 0,
+      "task_unknown": 0
+    },
+    "baselines": {
+      "per_ap_topk": {
+        "size": 2,
+        "support": [
+          1,
+          5
+        ]
+      },
+      "logdet": {
+        "size": 2,
+        "support": [
+          1,
+          5
+        ]
+      }
+    },
+    "shared": null
+  },
+  {
+    "case_id": "0013-1000",
+    "seed": 1000,
+    "M": 2,
+    "Nt": 3,
+    "U": 1,
+    "channel": "mixed",
+    "sinr_db": 0,
+    "sensing_fraction": 0.55,
+    "threshold_profile": "relative",
+    "eta": 0.5490782872897935,
+    "geometry": {
+      "users": [
+        [
+          1.924716417755647,
+          64.24972005541142
+        ]
+      ],
+      "target": [
+        -2.6152382409971437,
+        38.21111626540412
+      ],
+      "aps": [
+        [
+          -40.0,
+          0.0
+        ],
+        [
+          40.0,
+          0.0
+        ]
+      ],
+      "ceiling": 0.9983241587087153
+    },
+    "elapsed": 1.9997977900784463,
+    "results": {
+      "comm": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.8442956803365469,
+        "lb": 1,
+        "ub": 1,
+        "status": "numerically_closed",
+        "energy_top": 1,
+        "support": [
+          1
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 3,
+        "seconds": 0.24495432409457862
+      },
+      "sense": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.274702885380267,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 2,
+        "support": [
+          1,
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 4,
+        "seconds": 0.35612849285826087
+      },
+      "joint": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.17273074169121427,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 2,
+        "support": [
+          1,
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 4,
+        "seconds": 0.30950073013082147
+      }
+    },
+    "penalty_interval": [
+      0,
+      0
+    ],
+    "union": {
+      "support": [
+        1,
+        5
+      ],
+      "size": 2,
+      "state": "F",
+      "both_task_sizes_closed": true
+    },
+    "all_unions": {
+      "count": 1,
+      "F": 1,
+      "I": 0,
+      "unknown": 0,
+      "task_unknown": 0
+    },
+    "baselines": {
+      "per_ap_topk": {
+        "size": 2,
+        "support": [
+          1,
+          5
+        ]
+      },
+      "logdet": {
+        "size": 2,
+        "support": [
+          1,
+          5
+        ]
+      }
+    },
+    "shared": null
+  },
+  {
+    "case_id": "0014-1000",
+    "seed": 1000,
+    "M": 2,
+    "Nt": 3,
+    "U": 1,
+    "channel": "mixed",
+    "sinr_db": 0,
+    "sensing_fraction": 0.7,
+    "threshold_profile": "relative",
+    "eta": 0.6988269110961006,
+    "geometry": {
+      "users": [
+        [
+          1.924716417755647,
+          64.24972005541142
+        ]
+      ],
+      "target": [
+        -2.6152382409971437,
+        38.21111626540412
+      ],
+      "aps": [
+        [
+          -40.0,
+          0.0
+        ],
+        [
+          40.0,
+          0.0
+        ]
+      ],
+      "ceiling": 0.9983241587087153
+    },
+    "elapsed": 2.458932823035866,
+    "results": {
+      "comm": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.8442956803365469,
+        "lb": 1,
+        "ub": 1,
+        "status": "numerically_closed",
+        "energy_top": 1,
+        "support": [
+          1
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 3,
+        "seconds": 0.1456876320298761
+      },
+      "sense": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.1699572071774207,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 2,
+        "support": [
+          1,
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 4,
+        "seconds": 0.22231773799285293
+      },
+      "joint": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.07644853491270664,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 2,
+        "support": [
+          1,
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 4,
+        "seconds": 0.9133759189862758
+      }
+    },
+    "penalty_interval": [
+      0,
+      0
+    ],
+    "union": {
+      "support": [
+        1,
+        5
+      ],
+      "size": 2,
+      "state": "F",
+      "both_task_sizes_closed": true
+    },
+    "all_unions": {
+      "count": 1,
+      "F": 1,
+      "I": 0,
+      "unknown": 0,
+      "task_unknown": 0
+    },
+    "baselines": {
+      "per_ap_topk": {
+        "size": 2,
+        "support": [
+          1,
+          5
+        ]
+      },
+      "logdet": {
+        "size": 2,
+        "support": [
+          1,
+          5
+        ]
+      }
+    },
+    "shared": null
+  },
+  {
+    "case_id": "0015-1000",
+    "seed": 1000,
+    "M": 2,
+    "Nt": 3,
+    "U": 1,
+    "channel": "mixed",
+    "sinr_db": 6,
+    "sensing_fraction": 0.1,
+    "threshold_profile": "relative",
+    "eta": 0.09983241587087154,
+    "geometry": {
+      "users": [
+        [
+          1.924716417755647,
+          64.24972005541142
+        ]
+      ],
+      "target": [
+        -2.6152382409971437,
+        38.21111626540412
+      ],
+      "aps": [
+        [
+          -40.0,
+          0.0
+        ],
+        [
+          40.0,
+          0.0
+        ]
+      ],
+      "ceiling": 0.9983241587087153
+    },
+    "elapsed": 2.0029095609206706,
+    "results": {
+      "comm": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.5669128504366414,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 2,
+        "support": [
+          1,
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 4,
+        "seconds": 0.3723008520901203
+      },
+      "sense": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.7691138396081627,
+        "lb": 1,
+        "ub": 1,
+        "status": "numerically_closed",
+        "energy_top": 1,
+        "support": [
+          1
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 3,
+        "seconds": 0.17331785592250526
+      },
+      "joint": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.4405492460402216,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 2,
+        "support": [
+          1,
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 4,
+        "seconds": 0.17812692490406334
+      }
+    },
+    "penalty_interval": [
+      0,
+      0
+    ],
+    "union": {
+      "support": [
+        1,
+        5
+      ],
+      "size": 2,
+      "state": "F",
+      "both_task_sizes_closed": true
+    },
+    "all_unions": {
+      "count": 9,
+      "F": 5,
+      "I": 4,
+      "unknown": 0,
+      "task_unknown": 0
+    },
+    "baselines": {
+      "per_ap_topk": {
+        "size": 2,
+        "support": [
+          1,
+          5
+        ]
+      },
+      "logdet": {
+        "size": 2,
+        "support": [
+          1,
+          5
+        ]
+      }
+    },
+    "shared": null
+  },
+  {
+    "case_id": "0016-1000",
+    "seed": 1000,
+    "M": 2,
+    "Nt": 3,
+    "U": 1,
+    "channel": "mixed",
+    "sinr_db": 6,
+    "sensing_fraction": 0.25,
+    "threshold_profile": "relative",
+    "eta": 0.24958103967717882,
+    "geometry": {
+      "users": [
+        [
+          1.924716417755647,
+          64.24972005541142
+        ]
+      ],
+      "target": [
+        -2.6152382409971437,
+        38.21111626540412
+      ],
+      "aps": [
+        [
+          -40.0,
+          0.0
+        ],
+        [
+          40.0,
+          0.0
+        ]
+      ],
+      "ceiling": 0.9983241587087153
+    },
+    "elapsed": 1.4139283311087638,
+    "results": {
+      "comm": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.5669128504366414,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 2,
+        "support": [
+          1,
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 4,
+        "seconds": 0.1833541749510914
+      },
+      "sense": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.5555555554096464,
+        "lb": 1,
+        "ub": 1,
+        "status": "numerically_closed",
+        "energy_top": 1,
+        "support": [
+          1
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 3,
+        "seconds": 0.10691391001455486
+      },
+      "joint": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.2893196636376246,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 2,
+        "support": [
+          1,
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 4,
+        "seconds": 0.17803200194612145
+      }
+    },
+    "penalty_interval": [
+      0,
+      0
+    ],
+    "union": {
+      "support": [
+        1,
+        5
+      ],
+      "size": 2,
+      "state": "F",
+      "both_task_sizes_closed": true
+    },
+    "all_unions": {
+      "count": 5,
+      "F": 3,
+      "I": 2,
+      "unknown": 0,
+      "task_unknown": 0
+    },
+    "baselines": {
+      "per_ap_topk": {
+        "size": 2,
+        "support": [
+          1,
+          5
+        ]
+      },
+      "logdet": {
+        "size": 2,
+        "support": [
+          1,
+          5
+        ]
+      }
+    },
+    "shared": null
+  },
+  {
+    "case_id": "0017-1000",
+    "seed": 1000,
+    "M": 2,
+    "Nt": 3,
+    "U": 1,
+    "channel": "mixed",
+    "sinr_db": 6,
+    "sensing_fraction": 0.4,
+    "threshold_profile": "relative",
+    "eta": 0.39932966348348614,
+    "geometry": {
+      "users": [
+        [
+          1.924716417755647,
+          64.24972005541142
+        ]
+      ],
+      "target": [
+        -2.6152382409971437,
+        38.21111626540412
+      ],
+      "aps": [
+        [
+          -40.0,
+          0.0
+        ],
+        [
+          40.0,
+          0.0
+        ]
+      ],
+      "ceiling": 0.9983241587087153
+    },
+    "elapsed": 1.8167057319078594,
+    "results": {
+      "comm": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.5669128504366414,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 2,
+        "support": [
+          1,
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 4,
+        "seconds": 0.26116908295080066
+      },
+      "sense": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.3996047269726113,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 2,
+        "support": [
+          1,
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 4,
+        "seconds": 0.2513161769602448
+      },
+      "joint": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.16712729559642037,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 2,
+        "support": [
+          1,
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 4,
+        "seconds": 0.1780526728834957
+      }
+    },
+    "penalty_interval": [
+      0,
+      0
+    ],
+    "union": {
+      "support": [
+        1,
+        5
+      ],
+      "size": 2,
+      "state": "F",
+      "both_task_sizes_closed": true
+    },
+    "all_unions": {
+      "count": 5,
+      "F": 5,
+      "I": 0,
+      "unknown": 0,
+      "task_unknown": 0
+    },
+    "baselines": {
+      "per_ap_topk": {
+        "size": 2,
+        "support": [
+          1,
+          5
+        ]
+      },
+      "logdet": {
+        "size": 2,
+        "support": [
+          1,
+          5
+        ]
+      }
+    },
+    "shared": null
+  },
+  {
+    "case_id": "0018-1000",
+    "seed": 1000,
+    "M": 2,
+    "Nt": 3,
+    "U": 1,
+    "channel": "mixed",
+    "sinr_db": 6,
+    "sensing_fraction": 0.55,
+    "threshold_profile": "relative",
+    "eta": 0.5490782872897935,
+    "geometry": {
+      "users": [
+        [
+          1.924716417755647,
+          64.24972005541142
+        ]
+      ],
+      "target": [
+        -2.6152382409971437,
+        38.21111626540412
+      ],
+      "aps": [
+        [
+          -40.0,
+          0.0
+        ],
+        [
+          40.0,
+          0.0
+        ]
+      ],
+      "ceiling": 0.9983241587087153
+    },
+    "elapsed": 1.9927348010241985,
+    "results": {
+      "comm": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.5669128504366414,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 2,
+        "support": [
+          1,
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 4,
+        "seconds": 0.14987132605165243
+      },
+      "sense": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.274702885380267,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 2,
+        "support": [
+          1,
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 4,
+        "seconds": 0.14046406093984842
+      },
+      "joint": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.06361069831269162,
+        "lb": 3,
+        "ub": 3,
+        "status": "numerically_closed",
+        "energy_top": 3,
+        "support": [
+          1,
+          3,
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 6,
+        "seconds": 0.2671269620768726
+      }
+    },
+    "penalty_interval": [
+      1,
+      1
+    ],
+    "union": {
+      "support": [
+        1,
+        5
+      ],
+      "size": 2,
+      "state": "I",
+      "both_task_sizes_closed": true
+    },
+    "all_unions": {
+      "count": 5,
+      "F": 4,
+      "I": 1,
+      "unknown": 0,
+      "task_unknown": 0
+    },
+    "baselines": {
+      "per_ap_topk": {
+        "size": 4,
+        "support": [
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      "logdet": {
+        "size": 3,
+        "support": [
+          1,
+          3,
+          5
+        ]
+      }
+    },
+    "shared": null
+  },
+  {
+    "case_id": "0019-1000",
+    "seed": 1000,
+    "M": 2,
+    "Nt": 3,
+    "U": 1,
+    "channel": "mixed",
+    "sinr_db": 6,
+    "sensing_fraction": 0.7,
+    "threshold_profile": "relative",
+    "eta": 0.6988269110961006,
+    "geometry": {
+      "users": [
+        [
+          1.924716417755647,
+          64.24972005541142
+        ]
+      ],
+      "target": [
+        -2.6152382409971437,
+        38.21111626540412
+      ],
+      "aps": [
+        [
+          -40.0,
+          0.0
+        ],
+        [
+          40.0,
+          0.0
+        ]
+      ],
+      "ceiling": 0.9983241587087153
+    },
+    "elapsed": 1.9701301269233227,
+    "results": {
+      "comm": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.5669128504366414,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 2,
+        "support": [
+          1,
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 4,
+        "seconds": 0.1609334519598633
+      },
+      "sense": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.1699572071774207,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 2,
+        "support": [
+          1,
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 4,
+        "seconds": 0.15142796584405005
+      },
+      "joint": {
+        "full_state": "I",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": null,
+        "lb": null,
+        "ub": null,
+        "status": "full_infeasible",
+        "support": null,
+        "energy_top": null,
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 1,
+        "seconds": 0.054586936021223664
+      }
+    },
+    "penalty_interval": null,
+    "union": {
+      "support": [
+        1,
+        5
+      ],
+      "size": 2,
+      "state": "I",
+      "both_task_sizes_closed": true
+    },
+    "all_unions": {
+      "count": 5,
+      "F": 0,
+      "I": 5,
+      "unknown": 0,
+      "task_unknown": 0
+    },
+    "baselines": {},
+    "shared": null
+  },
+  {
+    "case_id": "0020-1000",
+    "seed": 1000,
+    "M": 2,
+    "Nt": 3,
+    "U": 2,
+    "channel": "half",
+    "sinr_db": 0,
+    "sensing_fraction": 0.1,
+    "threshold_profile": "relative",
+    "eta": 0.09982921223116488,
+    "geometry": {
+      "users": [
+        [
+          1.924716417755647,
+          55.61121682594651
+        ],
+        [
+          9.345766230569666,
+          38.21111626540412
+        ]
+      ],
+      "target": [
+        2.5883123058047346,
+        37.41735820525127
+      ],
+      "aps": [
+        [
+          -40.0,
+          0.0
+        ],
+        [
+          40.0,
+          0.0
+        ]
+      ],
+      "ceiling": 0.9982921223116488
+    },
+    "elapsed": 3.3839175649918616,
+    "results": {
+      "comm": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.7435876530655192,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 3,
+        "support": [
+          2,
+          3
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 6,
+        "seconds": 0.3122903951443732
+      },
+      "sense": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.7691138424266083,
+        "lb": 1,
+        "ub": 1,
+        "status": "numerically_closed",
+        "energy_top": 1,
+        "support": [
+          3
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 3,
+        "seconds": 0.12231268594041467
+      },
+      "joint": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.42984262525736994,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 3,
+        "support": [
+          2,
+          3
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 6,
+        "seconds": 0.37835066206753254
+      }
+    },
+    "penalty_interval": [
+      0,
+      0
+    ],
+    "union": {
+      "support": [
+        2,
+        3
+      ],
+      "size": 2,
+      "state": "F",
+      "both_task_sizes_closed": true
+    },
+    "all_unions": {
+      "count": 26,
+      "F": 18,
+      "I": 8,
+      "unknown": 0,
+      "task_unknown": 0
+    },
+    "baselines": {
+      "per_ap_topk": {
+        "size": 2,
+        "support": [
+          2,
+          3
+        ]
+      },
+      "logdet": {
+        "size": 2,
+        "support": [
+          2,
+          3
+        ]
+      }
+    },
+    "shared": null
+  },
+  {
+    "case_id": "0021-1000",
+    "seed": 1000,
+    "M": 2,
+    "Nt": 3,
+    "U": 2,
+    "channel": "half",
+    "sinr_db": 0,
+    "sensing_fraction": 0.25,
+    "threshold_profile": "relative",
+    "eta": 0.2495730305779122,
+    "geometry": {
+      "users": [
+        [
+          1.924716417755647,
+          55.61121682594651
+        ],
+        [
+          9.345766230569666,
+          38.21111626540412
+        ]
+      ],
+      "target": [
+        2.5883123058047346,
+        37.41735820525127
+      ],
+      "aps": [
+        [
+          -40.0,
+          0.0
+        ],
+        [
+          40.0,
+          0.0
+        ]
+      ],
+      "ceiling": 0.9982921223116488
+    },
+    "elapsed": 3.79487937502563,
+    "results": {
+      "comm": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.7435876530655192,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 3,
+        "support": [
+          2,
+          3
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 6,
+        "seconds": 0.3011538200080395
+      },
+      "sense": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.5555555544226849,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 3,
+        "support": [
+          2,
+          3
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 6,
+        "seconds": 0.3490244480781257
+      },
+      "joint": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.19717342234672763,
+        "lb": 3,
+        "ub": 3,
+        "status": "numerically_closed",
+        "energy_top": 3,
+        "support": [
+          2,
+          3,
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 1,
+        "new_calls": 7,
+        "seconds": 0.5456764199770987
+      }
+    },
+    "penalty_interval": [
+      1,
+      1
+    ],
+    "union": {
+      "support": [
+        2,
+        3
+      ],
+      "size": 2,
+      "state": "I",
+      "both_task_sizes_closed": true
+    },
+    "all_unions": {
+      "count": 30,
+      "F": 21,
+      "I": 9,
+      "unknown": 0,
+      "task_unknown": 0
+    },
+    "baselines": {
+      "per_ap_topk": {
+        "size": 4,
+        "support": [
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      "logdet": {
+        "size": 3,
+        "support": [
+          2,
+          3,
+          5
+        ]
+      }
+    },
+    "shared": null
+  },
+  {
+    "case_id": "0022-1000",
+    "seed": 1000,
+    "M": 2,
+    "Nt": 3,
+    "U": 2,
+    "channel": "half",
+    "sinr_db": 0,
+    "sensing_fraction": 0.4,
+    "threshold_profile": "relative",
+    "eta": 0.3993168489246595,
+    "geometry": {
+      "users": [
+        [
+          1.924716417755647,
+          55.61121682594651
+        ],
+        [
+          9.345766230569666,
+          38.21111626540412
+        ]
+      ],
+      "target": [
+        2.5883123058047346,
+        37.41735820525127
+      ],
+      "aps": [
+        [
+          -40.0,
+          0.0
+        ],
+        [
+          40.0,
+          0.0
+        ]
+      ],
+      "ceiling": 0.9982921223116488
+    },
+    "elapsed": 3.9514807648956776,
+    "results": {
+      "comm": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.7435876530655192,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 3,
+        "support": [
+          2,
+          3
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 6,
+        "seconds": 0.33446106500923634
+      },
+      "sense": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.39960472871632213,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 3,
+        "support": [
+          2,
+          3
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 6,
+        "seconds": 0.47818869282491505
+      },
+      "joint": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.08804491885383992,
+        "lb": 4,
+        "ub": 4,
+        "status": "numerically_closed",
+        "energy_top": 4,
+        "support": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 8,
+        "seconds": 0.5501263400074095
+      }
+    },
+    "penalty_interval": [
+      2,
+      2
+    ],
+    "union": {
+      "support": [
+        2,
+        3
+      ],
+      "size": 2,
+      "state": "I",
+      "both_task_sizes_closed": true
+    },
+    "all_unions": {
+      "count": 25,
+      "F": 3,
+      "I": 22,
+      "unknown": 0,
+      "task_unknown": 0
+    },
+    "baselines": {
+      "per_ap_topk": {
+        "size": 4,
+        "support": [
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      "logdet": {
+        "size": 4,
+        "support": [
+          1,
+          2,
+          3,
+          5
+        ]
+      }
+    },
+    "shared": null
+  },
+  {
+    "case_id": "0023-1000",
+    "seed": 1000,
+    "M": 2,
+    "Nt": 3,
+    "U": 2,
+    "channel": "half",
+    "sinr_db": 0,
+    "sensing_fraction": 0.55,
+    "threshold_profile": "relative",
+    "eta": 0.5490606672714069,
+    "geometry": {
+      "users": [
+        [
+          1.924716417755647,
+          55.61121682594651
+        ],
+        [
+          9.345766230569666,
+          38.21111626540412
+        ]
+      ],
+      "target": [
+        2.5883123058047346,
+        37.41735820525127
+      ],
+      "aps": [
+        [
+          -40.0,
+          0.0
+        ],
+        [
+          40.0,
+          0.0
+        ]
+      ],
+      "ceiling": 0.9982921223116488
+    },
+    "elapsed": 3.8023700260091573,
+    "results": {
+      "comm": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.7435876530655192,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 3,
+        "support": [
+          2,
+          3
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 6,
+        "seconds": 0.30110272695310414
+      },
+      "sense": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.2747028850882067,
+        "lb": 3,
+        "ub": 3,
+        "status": "numerically_closed",
+        "energy_top": 3,
+        "support": [
+          2,
+          3,
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 6,
+        "seconds": 0.21599433501251042
+      },
+      "joint": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.02139662732537806,
+        "lb": 5,
+        "ub": 5,
+        "status": "numerically_closed",
+        "energy_top": 5,
+        "support": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 10,
+        "seconds": 0.8076784808654338
+      }
+    },
+    "penalty_interval": [
+      2,
+      2
+    ],
+    "union": {
+      "support": [
+        2,
+        3,
+        5
+      ],
+      "size": 3,
+      "state": "I",
+      "both_task_sizes_closed": true
+    },
+    "all_unions": {
+      "count": 19,
+      "F": 2,
+      "I": 17,
+      "unknown": 0,
+      "task_unknown": 0
+    },
+    "baselines": {
+      "per_ap_topk": {
+        "size": 6,
+        "support": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "logdet": {
+        "size": 5,
+        "support": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    "shared": null
+  },
+  {
+    "case_id": "0024-1000",
+    "seed": 1000,
+    "M": 2,
+    "Nt": 3,
+    "U": 2,
+    "channel": "half",
+    "sinr_db": 0,
+    "sensing_fraction": 0.7,
+    "threshold_profile": "relative",
+    "eta": 0.6988044856181541,
+    "geometry": {
+      "users": [
+        [
+          1.924716417755647,
+          55.61121682594651
+        ],
+        [
+          9.345766230569666,
+          38.21111626540412
+        ]
+      ],
+      "target": [
+        2.5883123058047346,
+        37.41735820525127
+      ],
+      "aps": [
+        [
+          -40.0,
+          0.0
+        ],
+        [
+          40.0,
+          0.0
+        ]
+      ],
+      "ceiling": 0.9982921223116488
+    },
+    "elapsed": 3.0502734379842877,
+    "results": {
+      "comm": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.7435876530655192,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 3,
+        "support": [
+          2,
+          3
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 6,
+        "seconds": 0.3122803170699626
+      },
+      "sense": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.1699572064667021,
+        "lb": 4,
+        "ub": 4,
+        "status": "numerically_closed",
+        "energy_top": 4,
+        "support": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 8,
+        "seconds": 0.3612775409128517
+      },
+      "joint": {
+        "full_state": "I",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": null,
+        "lb": null,
+        "ub": null,
+        "status": "full_infeasible",
+        "support": null,
+        "energy_top": null,
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 1,
+        "seconds": 0.07170220883563161
+      }
+    },
+    "penalty_interval": null,
+    "union": {
+      "support": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "size": 4,
+      "state": "I",
+      "both_task_sizes_closed": true
+    },
+    "all_unions": {
+      "count": 14,
+      "F": 0,
+      "I": 14,
+      "unknown": 0,
+      "task_unknown": 0
+    },
+    "baselines": {},
+    "shared": null
+  },
+  {
+    "case_id": "0025-1000",
+    "seed": 1000,
+    "M": 2,
+    "Nt": 3,
+    "U": 2,
+    "channel": "half",
+    "sinr_db": 6,
+    "sensing_fraction": 0.1,
+    "threshold_profile": "relative",
+    "eta": 0.09982921223116488,
+    "geometry": {
+      "users": [
+        [
+          1.924716417755647,
+          55.61121682594651
+        ],
+        [
+          9.345766230569666,
+          38.21111626540412
+        ]
+      ],
+      "target": [
+        2.5883123058047346,
+        37.41735820525127
+      ],
+      "aps": [
+        [
+          -40.0,
+          0.0
+        ],
+        [
+          40.0,
+          0.0
+        ]
+      ],
+      "ceiling": 0.9982921223116488
+    },
+    "elapsed": 7.204082149080932,
+    "results": {
+      "comm": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.24148868348517616,
+        "lb": 3,
+        "ub": 3,
+        "status": "numerically_closed",
+        "energy_top": 4,
+        "support": [
+          1,
+          2,
+          3
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 8,
+        "seconds": 1.6346799090970308
+      },
+      "sense": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.7691138424266083,
+        "lb": 1,
+        "ub": 1,
+        "status": "numerically_closed",
+        "energy_top": 1,
+        "support": [
+          3
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 3,
+        "seconds": 0.12228484288789332
+      },
+      "joint": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.03408813765794361,
+        "lb": 5,
+        "ub": 5,
+        "status": "numerically_closed",
+        "energy_top": 5,
+        "support": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 10,
+        "seconds": 2.278741718037054
+      }
+    },
+    "penalty_interval": [
+      2,
+      2
+    ],
+    "union": {
+      "support": [
+        1,
+        2,
+        3
+      ],
+      "size": 3,
+      "state": "I",
+      "both_task_sizes_closed": true
+    },
+    "all_unions": {
+      "count": 3,
+      "F": 0,
+      "I": 3,
+      "unknown": 0,
+      "task_unknown": 0
+    },
+    "baselines": {
+      "per_ap_topk": {
+        "size": 6,
+        "support": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "logdet": {
+        "size": 5,
+        "support": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    "shared": null
+  },
+  {
+    "case_id": "0026-1000",
+    "seed": 1000,
+    "M": 2,
+    "Nt": 3,
+    "U": 2,
+    "channel": "half",
+    "sinr_db": 6,
+    "sensing_fraction": 0.25,
+    "threshold_profile": "relative",
+    "eta": 0.2495730305779122,
+    "geometry": {
+      "users": [
+        [
+          1.924716417755647,
+          55.61121682594651
+        ],
+        [
+          9.345766230569666,
+          38.21111626540412
+        ]
+      ],
+      "target": [
+        2.5883123058047346,
+        37.41735820525127
+      ],
+      "aps": [
+        [
+          -40.0,
+          0.0
+        ],
+        [
+          40.0,
+          0.0
+        ]
+      ],
+      "ceiling": 0.9982921223116488
+    },
+    "elapsed": 5.526066727004945,
+    "results": {
+      "comm": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.24148868348517616,
+        "lb": 3,
+        "ub": 3,
+        "status": "numerically_closed",
+        "energy_top": 4,
+        "support": [
+          1,
+          2,
+          3
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 8,
+        "seconds": 1.6014155121520162
+      },
+      "sense": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.5555555544226849,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 3,
+        "support": [
+          2,
+          3
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 6,
+        "seconds": 0.21558724995702505
+      },
+      "joint": {
+        "full_state": "I",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": null,
+        "lb": null,
+        "ub": null,
+        "status": "full_infeasible",
+        "support": null,
+        "energy_top": null,
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 1,
+        "seconds": 0.12821380491368473
+      }
+    },
+    "penalty_interval": null,
+    "union": {
+      "support": [
+        1,
+        2,
+        3
+      ],
+      "size": 3,
+      "state": "I",
+      "both_task_sizes_closed": true
+    },
+    "all_unions": {
+      "count": 6,
+      "F": 0,
+      "I": 6,
+      "unknown": 0,
+      "task_unknown": 0
+    },
+    "baselines": {},
+    "shared": null
+  },
+  {
+    "case_id": "0027-1000",
+    "seed": 1000,
+    "M": 2,
+    "Nt": 3,
+    "U": 2,
+    "channel": "half",
+    "sinr_db": 6,
+    "sensing_fraction": 0.4,
+    "threshold_profile": "relative",
+    "eta": 0.3993168489246595,
+    "geometry": {
+      "users": [
+        [
+          1.924716417755647,
+          55.61121682594651
+        ],
+        [
+          9.345766230569666,
+          38.21111626540412
+        ]
+      ],
+      "target": [
+        2.5883123058047346,
+        37.41735820525127
+      ],
+      "aps": [
+        [
+          -40.0,
+          0.0
+        ],
+        [
+          40.0,
+          0.0
+        ]
+      ],
+      "ceiling": 0.9982921223116488
+    },
+    "elapsed": 5.527378585189581,
+    "results": {
+      "comm": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.24148868348517616,
+        "lb": 3,
+        "ub": 3,
+        "status": "numerically_closed",
+        "energy_top": 4,
+        "support": [
+          1,
+          2,
+          3
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 8,
+        "seconds": 1.657164268894121
+      },
+      "sense": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.39960472871632213,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 3,
+        "support": [
+          2,
+          3
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 6,
+        "seconds": 0.26697805197909474
+      },
+      "joint": {
+        "full_state": "I",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": null,
+        "lb": null,
+        "ub": null,
+        "status": "full_infeasible",
+        "support": null,
+        "energy_top": null,
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 1,
+        "seconds": 0.07666139211505651
+      }
+    },
+    "penalty_interval": null,
+    "union": {
+      "support": [
+        1,
+        2,
+        3
+      ],
+      "size": 3,
+      "state": "I",
+      "both_task_sizes_closed": true
+    },
+    "all_unions": {
+      "count": 3,
+      "F": 0,
+      "I": 3,
+      "unknown": 0,
+      "task_unknown": 0
+    },
+    "baselines": {},
+    "shared": null
+  },
+  {
+    "case_id": "0028-1000",
+    "seed": 1000,
+    "M": 2,
+    "Nt": 3,
+    "U": 2,
+    "channel": "half",
+    "sinr_db": 6,
+    "sensing_fraction": 0.55,
+    "threshold_profile": "relative",
+    "eta": 0.5490606672714069,
+    "geometry": {
+      "users": [
+        [
+          1.924716417755647,
+          55.61121682594651
+        ],
+        [
+          9.345766230569666,
+          38.21111626540412
+        ]
+      ],
+      "target": [
+        2.5883123058047346,
+        37.41735820525127
+      ],
+      "aps": [
+        [
+          -40.0,
+          0.0
+        ],
+        [
+          40.0,
+          0.0
+        ]
+      ],
+      "ceiling": 0.9982921223116488
+    },
+    "elapsed": 5.948444699170068,
+    "results": {
+      "comm": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.24148868348517616,
+        "lb": 3,
+        "ub": 3,
+        "status": "numerically_closed",
+        "energy_top": 4,
+        "support": [
+          1,
+          2,
+          3
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 8,
+        "seconds": 1.7125482691917568
+      },
+      "sense": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.2747028850882067,
+        "lb": 3,
+        "ub": 3,
+        "status": "numerically_closed",
+        "energy_top": 3,
+        "support": [
+          2,
+          3,
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 6,
+        "seconds": 0.2715539338532835
+      },
+      "joint": {
+        "full_state": "I",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": null,
+        "lb": null,
+        "ub": null,
+        "status": "full_infeasible",
+        "support": null,
+        "energy_top": null,
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 1,
+        "seconds": 0.0832402310334146
+      }
+    },
+    "penalty_interval": null,
+    "union": {
+      "support": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "size": 4,
+      "state": "I",
+      "both_task_sizes_closed": true
+    },
+    "all_unions": {
+      "count": 3,
+      "F": 0,
+      "I": 3,
+      "unknown": 0,
+      "task_unknown": 0
+    },
+    "baselines": {},
+    "shared": null
+  },
+  {
+    "case_id": "0029-1000",
+    "seed": 1000,
+    "M": 2,
+    "Nt": 3,
+    "U": 2,
+    "channel": "half",
+    "sinr_db": 6,
+    "sensing_fraction": 0.7,
+    "threshold_profile": "relative",
+    "eta": 0.6988044856181541,
+    "geometry": {
+      "users": [
+        [
+          1.924716417755647,
+          55.61121682594651
+        ],
+        [
+          9.345766230569666,
+          38.21111626540412
+        ]
+      ],
+      "target": [
+        2.5883123058047346,
+        37.41735820525127
+      ],
+      "aps": [
+        [
+          -40.0,
+          0.0
+        ],
+        [
+          40.0,
+          0.0
+        ]
+      ],
+      "ceiling": 0.9982921223116488
+    },
+    "elapsed": 13.116852018982172,
+    "results": {
+      "comm": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.24148868348517616,
+        "lb": 3,
+        "ub": 3,
+        "status": "numerically_closed",
+        "energy_top": 4,
+        "support": [
+          1,
+          2,
+          3
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 8,
+        "seconds": 3.9763226381037384
+      },
+      "sense": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.1699572064667021,
+        "lb": 4,
+        "ub": 4,
+        "status": "numerically_closed",
+        "energy_top": 4,
+        "support": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 8,
+        "seconds": 0.5026944160927087
+      },
+      "joint": {
+        "full_state": "I",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": null,
+        "lb": null,
+        "ub": null,
+        "status": "full_infeasible",
+        "support": null,
+        "energy_top": null,
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 1,
+        "seconds": 0.16665074904449284
+      }
+    },
+    "penalty_interval": null,
+    "union": {
+      "support": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "size": 4,
+      "state": "I",
+      "both_task_sizes_closed": true
+    },
+    "all_unions": {
+      "count": 5,
+      "F": 0,
+      "I": 5,
+      "unknown": 0,
+      "task_unknown": 0
+    },
+    "baselines": {},
+    "shared": null
+  },
+  {
+    "case_id": "0030-1000",
+    "seed": 1000,
+    "M": 2,
+    "Nt": 3,
+    "U": 2,
+    "channel": "mixed",
+    "sinr_db": 0,
+    "sensing_fraction": 0.1,
+    "threshold_profile": "relative",
+    "eta": 0.09982921223116487,
+    "geometry": {
+      "users": [
+        [
+          1.924716417755647,
+          55.61121682594651
+        ],
+        [
+          9.345766230569666,
+          38.21111626540412
+        ]
+      ],
+      "target": [
+        2.5883123058047346,
+        37.41735820525127
+      ],
+      "aps": [
+        [
+          -40.0,
+          0.0
+        ],
+        [
+          40.0,
+          0.0
+        ]
+      ],
+      "ceiling": 0.9982921223116485
+    },
+    "elapsed": 3.4020756972022355,
+    "results": {
+      "comm": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.8006403086351274,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 2,
+        "support": [
+          1,
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 2,
+        "new_calls": 6,
+        "seconds": 0.33315094001591206
+      },
+      "sense": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.7691138428963067,
+        "lb": 1,
+        "ub": 1,
+        "status": "numerically_closed",
+        "energy_top": 1,
+        "support": [
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 3,
+        "seconds": 0.10354203614406288
+      },
+      "joint": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.4610289731666193,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 2,
+        "support": [
+          1,
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 4,
+        "seconds": 0.4468354859855026
+      }
+    },
+    "penalty_interval": [
+      0,
+      0
+    ],
+    "union": {
+      "support": [
+        1,
+        5
+      ],
+      "size": 2,
+      "state": "F",
+      "both_task_sizes_closed": true
+    },
+    "all_unions": {
+      "count": 10,
+      "F": 5,
+      "I": 5,
+      "unknown": 0,
+      "task_unknown": 0
+    },
+    "baselines": {
+      "per_ap_topk": {
+        "size": 2,
+        "support": [
+          1,
+          5
+        ]
+      },
+      "logdet": {
+        "size": 2,
+        "support": [
+          1,
+          5
+        ]
+      }
+    },
+    "shared": null
+  },
+  {
+    "case_id": "0031-1000",
+    "seed": 1000,
+    "M": 2,
+    "Nt": 3,
+    "U": 2,
+    "channel": "mixed",
+    "sinr_db": 0,
+    "sensing_fraction": 0.25,
+    "threshold_profile": "relative",
+    "eta": 0.24957303057791214,
+    "geometry": {
+      "users": [
+        [
+          1.924716417755647,
+          55.61121682594651
+        ],
+        [
+          9.345766230569666,
+          38.21111626540412
+        ]
+      ],
+      "target": [
+        2.5883123058047346,
+        37.41735820525127
+      ],
+      "aps": [
+        [
+          -40.0,
+          0.0
+        ],
+        [
+          40.0,
+          0.0
+        ]
+      ],
+      "ceiling": 0.9982921223116485
+    },
+    "elapsed": 3.3033974098507315,
+    "results": {
+      "comm": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.8006403086351274,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 2,
+        "support": [
+          1,
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 2,
+        "new_calls": 6,
+        "seconds": 0.5086883490439504
+      },
+      "sense": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.5555555554683634,
+        "lb": 1,
+        "ub": 1,
+        "status": "numerically_closed",
+        "energy_top": 1,
+        "support": [
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 3,
+        "seconds": 0.12028777902014554
+      },
+      "joint": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.1828842635934793,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 2,
+        "support": [
+          1,
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 4,
+        "seconds": 0.43406946398317814
+      }
+    },
+    "penalty_interval": [
+      0,
+      0
+    ],
+    "union": {
+      "support": [
+        1,
+        5
+      ],
+      "size": 2,
+      "state": "F",
+      "both_task_sizes_closed": true
+    },
+    "all_unions": {
+      "count": 6,
+      "F": 4,
+      "I": 2,
+      "unknown": 0,
+      "task_unknown": 0
+    },
+    "baselines": {
+      "per_ap_topk": {
+        "size": 2,
+        "support": [
+          1,
+          5
+        ]
+      },
+      "logdet": {
+        "size": 2,
+        "support": [
+          1,
+          5
+        ]
+      }
+    },
+    "shared": null
+  },
+  {
+    "case_id": "0032-1000",
+    "seed": 1000,
+    "M": 2,
+    "Nt": 3,
+    "U": 2,
+    "channel": "mixed",
+    "sinr_db": 0,
+    "sensing_fraction": 0.4,
+    "threshold_profile": "relative",
+    "eta": 0.39931684892465946,
+    "geometry": {
+      "users": [
+        [
+          1.924716417755647,
+          55.61121682594651
+        ],
+        [
+          9.345766230569666,
+          38.21111626540412
+        ]
+      ],
+      "target": [
+        2.5883123058047346,
+        37.41735820525127
+      ],
+      "aps": [
+        [
+          -40.0,
+          0.0
+        ],
+        [
+          40.0,
+          0.0
+        ]
+      ],
+      "ceiling": 0.9982921223116485
+    },
+    "elapsed": 3.726453799987212,
+    "results": {
+      "comm": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.8006403086351274,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 2,
+        "support": [
+          1,
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 2,
+        "new_calls": 6,
+        "seconds": 0.5943252630531788
+      },
+      "sense": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.3996047295229551,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 2,
+        "support": [
+          1,
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 4,
+        "seconds": 0.289011089829728
+      },
+      "joint": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.07206897458878592,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 2,
+        "support": [
+          1,
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 4,
+        "seconds": 0.3924906849861145
+      }
+    },
+    "penalty_interval": [
+      0,
+      0
+    ],
+    "union": {
+      "support": [
+        1,
+        5
+      ],
+      "size": 2,
+      "state": "F",
+      "both_task_sizes_closed": true
+    },
+    "all_unions": {
+      "count": 5,
+      "F": 5,
+      "I": 0,
+      "unknown": 0,
+      "task_unknown": 0
+    },
+    "baselines": {
+      "per_ap_topk": {
+        "size": 2,
+        "support": [
+          1,
+          5
+        ]
+      },
+      "logdet": {
+        "size": 2,
+        "support": [
+          1,
+          5
+        ]
+      }
+    },
+    "shared": null
+  },
+  {
+    "case_id": "0033-1000",
+    "seed": 1000,
+    "M": 2,
+    "Nt": 3,
+    "U": 2,
+    "channel": "mixed",
+    "sinr_db": 0,
+    "sensing_fraction": 0.55,
+    "threshold_profile": "relative",
+    "eta": 0.5490606672714068,
+    "geometry": {
+      "users": [
+        [
+          1.924716417755647,
+          55.61121682594651
+        ],
+        [
+          9.345766230569666,
+          38.21111626540412
+        ]
+      ],
+      "target": [
+        2.5883123058047346,
+        37.41735820525127
+      ],
+      "aps": [
+        [
+          -40.0,
+          0.0
+        ],
+        [
+          40.0,
+          0.0
+        ]
+      ],
+      "ceiling": 0.9982921223116485
+    },
+    "elapsed": 5.027699564117938,
+    "results": {
+      "comm": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.8006403086351274,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 2,
+        "support": [
+          1,
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 2,
+        "new_calls": 6,
+        "seconds": 0.6035143388435245
+      },
+      "sense": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.2747028865116068,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 2,
+        "support": [
+          1,
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 4,
+        "seconds": 0.16409025806933641
+      },
+      "joint": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.009229711025696696,
+        "lb": 5,
+        "ub": 5,
+        "status": "numerically_closed",
+        "energy_top": 5,
+        "support": [
+          0,
+          1,
+          2,
+          3,
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 10,
+        "seconds": 1.5589836270082742
+      }
+    },
+    "penalty_interval": [
+      3,
+      3
+    ],
+    "union": {
+      "support": [
+        1,
+        5
+      ],
+      "size": 2,
+      "state": "I",
+      "both_task_sizes_closed": true
+    },
+    "all_unions": {
+      "count": 5,
+      "F": 0,
+      "I": 5,
+      "unknown": 0,
+      "task_unknown": 0
+    },
+    "baselines": {
+      "per_ap_topk": {
+        "size": 6,
+        "support": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "logdet": {
+        "size": 5,
+        "support": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    "shared": null
+  },
+  {
+    "case_id": "0034-1000",
+    "seed": 1000,
+    "M": 2,
+    "Nt": 3,
+    "U": 2,
+    "channel": "mixed",
+    "sinr_db": 0,
+    "sensing_fraction": 0.7,
+    "threshold_profile": "relative",
+    "eta": 0.6988044856181539,
+    "geometry": {
+      "users": [
+        [
+          1.924716417755647,
+          55.61121682594651
+        ],
+        [
+          9.345766230569666,
+          38.21111626540412
+        ]
+      ],
+      "target": [
+        2.5883123058047346,
+        37.41735820525127
+      ],
+      "aps": [
+        [
+          -40.0,
+          0.0
+        ],
+        [
+          40.0,
+          0.0
+        ]
+      ],
+      "ceiling": 0.9982921223116485
+    },
+    "elapsed": 4.0130800569895655,
+    "results": {
+      "comm": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.8006403086351274,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 2,
+        "support": [
+          1,
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 2,
+        "new_calls": 6,
+        "seconds": 0.6631489710416645
+      },
+      "sense": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.16995720698476469,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 2,
+        "support": [
+          1,
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 4,
+        "seconds": 0.35185071383602917
+      },
+      "joint": {
+        "full_state": "I",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": null,
+        "lb": null,
+        "ub": null,
+        "status": "full_infeasible",
+        "support": null,
+        "energy_top": null,
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 1,
+        "seconds": 0.1338063559960574
+      }
+    },
+    "penalty_interval": null,
+    "union": {
+      "support": [
+        1,
+        5
+      ],
+      "size": 2,
+      "state": "I",
+      "both_task_sizes_closed": true
+    },
+    "all_unions": {
+      "count": 5,
+      "F": 0,
+      "I": 5,
+      "unknown": 0,
+      "task_unknown": 0
+    },
+    "baselines": {},
+    "shared": null
+  },
+  {
+    "case_id": "0035-1000",
+    "seed": 1000,
+    "M": 2,
+    "Nt": 3,
+    "U": 2,
+    "channel": "mixed",
+    "sinr_db": 6,
+    "sensing_fraction": 0.1,
+    "threshold_profile": "relative",
+    "eta": 0.09982921223116487,
+    "geometry": {
+      "users": [
+        [
+          1.924716417755647,
+          55.61121682594651
+        ],
+        [
+          9.345766230569666,
+          38.21111626540412
+        ]
+      ],
+      "target": [
+        2.5883123058047346,
+        37.41735820525127
+      ],
+      "aps": [
+        [
+          -40.0,
+          0.0
+        ],
+        [
+          40.0,
+          0.0
+        ]
+      ],
+      "ceiling": 0.9982921223116485
+    },
+    "elapsed": 4.431114756967872,
+    "results": {
+      "comm": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.4446561777289362,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 2,
+        "support": [
+          1,
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 2,
+        "new_calls": 6,
+        "seconds": 0.9732434910256416
+      },
+      "sense": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.7691138428963067,
+        "lb": 1,
+        "ub": 1,
+        "status": "numerically_closed",
+        "energy_top": 1,
+        "support": [
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 3,
+        "seconds": 0.07353130518458784
+      },
+      "joint": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.19312850153840277,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 2,
+        "support": [
+          1,
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 2,
+        "new_calls": 6,
+        "seconds": 1.5959920519962907
+      }
+    },
+    "penalty_interval": [
+      0,
+      0
+    ],
+    "union": {
+      "support": [
+        1,
+        5
+      ],
+      "size": 2,
+      "state": "F",
+      "both_task_sizes_closed": true
+    },
+    "all_unions": {
+      "count": 1,
+      "F": 1,
+      "I": 0,
+      "unknown": 0,
+      "task_unknown": 0
+    },
+    "baselines": {
+      "per_ap_topk": {
+        "size": 2,
+        "support": [
+          1,
+          5
+        ]
+      },
+      "logdet": {
+        "size": 2,
+        "support": [
+          1,
+          5
+        ]
+      }
+    },
+    "shared": null
+  },
+  {
+    "case_id": "0036-1000",
+    "seed": 1000,
+    "M": 2,
+    "Nt": 3,
+    "U": 2,
+    "channel": "mixed",
+    "sinr_db": 6,
+    "sensing_fraction": 0.25,
+    "threshold_profile": "relative",
+    "eta": 0.24957303057791214,
+    "geometry": {
+      "users": [
+        [
+          1.924716417755647,
+          55.61121682594651
+        ],
+        [
+          9.345766230569666,
+          38.21111626540412
+        ]
+      ],
+      "target": [
+        2.5883123058047346,
+        37.41735820525127
+      ],
+      "aps": [
+        [
+          -40.0,
+          0.0
+        ],
+        [
+          40.0,
+          0.0
+        ]
+      ],
+      "ceiling": 0.9982921223116485
+    },
+    "elapsed": 2.698887001024559,
+    "results": {
+      "comm": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.4446561777289362,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 2,
+        "support": [
+          1,
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 2,
+        "new_calls": 6,
+        "seconds": 0.7850077620241791
+      },
+      "sense": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.5555555554683634,
+        "lb": 1,
+        "ub": 1,
+        "status": "numerically_closed",
+        "energy_top": 1,
+        "support": [
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 3,
+        "seconds": 0.0754723628051579
+      },
+      "joint": {
+        "full_state": "I",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": null,
+        "lb": null,
+        "ub": null,
+        "status": "full_infeasible",
+        "support": null,
+        "energy_top": null,
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 1,
+        "seconds": 0.065824368968606
+      }
+    },
+    "penalty_interval": null,
+    "union": {
+      "support": [
+        1,
+        5
+      ],
+      "size": 2,
+      "state": "I",
+      "both_task_sizes_closed": true
+    },
+    "all_unions": {
+      "count": 1,
+      "F": 0,
+      "I": 1,
+      "unknown": 0,
+      "task_unknown": 0
+    },
+    "baselines": {},
+    "shared": null
+  },
+  {
+    "case_id": "0037-1000",
+    "seed": 1000,
+    "M": 2,
+    "Nt": 3,
+    "U": 2,
+    "channel": "mixed",
+    "sinr_db": 6,
+    "sensing_fraction": 0.4,
+    "threshold_profile": "relative",
+    "eta": 0.39931684892465946,
+    "geometry": {
+      "users": [
+        [
+          1.924716417755647,
+          55.61121682594651
+        ],
+        [
+          9.345766230569666,
+          38.21111626540412
+        ]
+      ],
+      "target": [
+        2.5883123058047346,
+        37.41735820525127
+      ],
+      "aps": [
+        [
+          -40.0,
+          0.0
+        ],
+        [
+          40.0,
+          0.0
+        ]
+      ],
+      "ceiling": 0.9982921223116485
+    },
+    "elapsed": 3.157707798993215,
+    "results": {
+      "comm": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.4446561777289362,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 2,
+        "support": [
+          1,
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 2,
+        "new_calls": 6,
+        "seconds": 0.7296676931437105
+      },
+      "sense": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.3996047295229551,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 2,
+        "support": [
+          1,
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 4,
+        "seconds": 0.14074108097702265
+      },
+      "joint": {
+        "full_state": "I",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": null,
+        "lb": null,
+        "ub": null,
+        "status": "full_infeasible",
+        "support": null,
+        "energy_top": null,
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 1,
+        "seconds": 0.15455068298615515
+      }
+    },
+    "penalty_interval": null,
+    "union": {
+      "support": [
+        1,
+        5
+      ],
+      "size": 2,
+      "state": "I",
+      "both_task_sizes_closed": true
+    },
+    "all_unions": {
+      "count": 1,
+      "F": 0,
+      "I": 1,
+      "unknown": 0,
+      "task_unknown": 0
+    },
+    "baselines": {},
+    "shared": null
+  },
+  {
+    "case_id": "0038-1000",
+    "seed": 1000,
+    "M": 2,
+    "Nt": 3,
+    "U": 2,
+    "channel": "mixed",
+    "sinr_db": 6,
+    "sensing_fraction": 0.55,
+    "threshold_profile": "relative",
+    "eta": 0.5490606672714068,
+    "geometry": {
+      "users": [
+        [
+          1.924716417755647,
+          55.61121682594651
+        ],
+        [
+          9.345766230569666,
+          38.21111626540412
+        ]
+      ],
+      "target": [
+        2.5883123058047346,
+        37.41735820525127
+      ],
+      "aps": [
+        [
+          -40.0,
+          0.0
+        ],
+        [
+          40.0,
+          0.0
+        ]
+      ],
+      "ceiling": 0.9982921223116485
+    },
+    "elapsed": 3.0239350819028914,
+    "results": {
+      "comm": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.4446561777289362,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 2,
+        "support": [
+          1,
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 2,
+        "new_calls": 6,
+        "seconds": 0.7405894580297172
+      },
+      "sense": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.2747028865116068,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 2,
+        "support": [
+          1,
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 4,
+        "seconds": 0.09628717182204127
+      },
+      "joint": {
+        "full_state": "I",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": null,
+        "lb": null,
+        "ub": null,
+        "status": "full_infeasible",
+        "support": null,
+        "energy_top": null,
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 1,
+        "seconds": 0.07854085485450923
+      }
+    },
+    "penalty_interval": null,
+    "union": {
+      "support": [
+        1,
+        5
+      ],
+      "size": 2,
+      "state": "I",
+      "both_task_sizes_closed": true
+    },
+    "all_unions": {
+      "count": 1,
+      "F": 0,
+      "I": 1,
+      "unknown": 0,
+      "task_unknown": 0
+    },
+    "baselines": {},
+    "shared": null
+  },
+  {
+    "case_id": "0039-1000",
+    "seed": 1000,
+    "M": 2,
+    "Nt": 3,
+    "U": 2,
+    "channel": "mixed",
+    "sinr_db": 6,
+    "sensing_fraction": 0.7,
+    "threshold_profile": "relative",
+    "eta": 0.6988044856181539,
+    "geometry": {
+      "users": [
+        [
+          1.924716417755647,
+          55.61121682594651
+        ],
+        [
+          9.345766230569666,
+          38.21111626540412
+        ]
+      ],
+      "target": [
+        2.5883123058047346,
+        37.41735820525127
+      ],
+      "aps": [
+        [
+          -40.0,
+          0.0
+        ],
+        [
+          40.0,
+          0.0
+        ]
+      ],
+      "ceiling": 0.9982921223116485
+    },
+    "elapsed": 3.0905609319452196,
+    "results": {
+      "comm": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.4446561777289362,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 2,
+        "support": [
+          1,
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 2,
+        "new_calls": 6,
+        "seconds": 0.7404914340004325
+      },
+      "sense": {
+        "full_state": "F",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": 0.16995720698476469,
+        "lb": 2,
+        "ub": 2,
+        "status": "numerically_closed",
+        "energy_top": 2,
+        "support": [
+          1,
+          5
+        ],
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 4,
+        "seconds": 0.10876259091310203
+      },
+      "joint": {
+        "full_state": "I",
+        "N": 6,
+        "backend": "clarabel",
+        "method": "cuts",
+        "full_margin_lb": null,
+        "lb": null,
+        "ub": null,
+        "status": "full_infeasible",
+        "support": null,
+        "energy_top": null,
+        "unknown": 0,
+        "evaluated": 0,
+        "new_calls": 1,
+        "seconds": 0.06598650198429823
+      }
+    },
+    "penalty_interval": null,
+    "union": {
+      "support": [
+        1,
+        5
+      ],
+      "size": 2,
+      "state": "I",
+      "both_task_sizes_closed": true
+    },
+    "all_unions": {
+      "count": 1,
+      "F": 0,
+      "I": 1,
+      "unknown": 0,
+      "task_unknown": 0
+    },
+    "baselines": {},
+    "shared": null
+  }
+]

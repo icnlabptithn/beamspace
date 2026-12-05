@@ -1,0 +1,349 @@
+{
+  "all": {
+    "n_cases": 320,
+    "runtime_secs": {
+      "sum": 1390.5569938523695,
+      "median": 3.5661289665149525,
+      "max": 27.996846390888095
+    },
+    "modes": {
+      "comm": {
+        "full_states": {
+          "F": 318,
+          "I": 2
+        },
+        "full_feasible_closed": 318,
+        "full_feasible_open": 0,
+        "mean_bound_width": 0,
+        "new_oracle_calls": 4584,
+        "unknown_search_supports": 0
+      },
+      "sense": {
+        "full_states": {
+          "F": 320
+        },
+        "full_feasible_closed": 320,
+        "full_feasible_open": 0,
+        "mean_bound_width": 0,
+        "new_oracle_calls": 3262,
+        "unknown_search_supports": 0
+      },
+      "joint": {
+        "full_states": {
+          "F": 296,
+          "I": 24
+        },
+        "full_feasible_closed": 296,
+        "full_feasible_open": 0,
+        "mean_bound_width": 0,
+        "new_oracle_calls": 6745,
+        "unknown_search_supports": 0
+      }
+    },
+    "penalty_among_full_joint_feasible": {
+      "defined_intervals": 296,
+      "closed_intervals": 296,
+      "positive_certified": 284,
+      "zero_certified": 12
+    },
+    "separately_feasible_joint_infeasible": 22
+  },
+  "by_n": {
+    "8": {
+      "n_cases": 80,
+      "runtime_secs": {
+        "sum": 301.7762664328329,
+        "median": 3.3522812569281086,
+        "max": 15.605170684866607
+      },
+      "modes": {
+        "comm": {
+          "full_states": {
+            "F": 78,
+            "I": 2
+          },
+          "full_feasible_closed": 78,
+          "full_feasible_open": 0,
+          "mean_bound_width": 0,
+          "new_oracle_calls": 626,
+          "unknown_search_supports": 0
+        },
+        "sense": {
+          "full_states": {
+            "F": 80
+          },
+          "full_feasible_closed": 80,
+          "full_feasible_open": 0,
+          "mean_bound_width": 0,
+          "new_oracle_calls": 380,
+          "unknown_search_supports": 0
+        },
+        "joint": {
+          "full_states": {
+            "F": 67,
+            "I": 13
+          },
+          "full_feasible_closed": 67,
+          "full_feasible_open": 0,
+          "mean_bound_width": 0,
+          "new_oracle_calls": 660,
+          "unknown_search_supports": 0
+        }
+      },
+      "penalty_among_full_joint_feasible": {
+        "defined_intervals": 67,
+        "closed_intervals": 67,
+        "positive_certified": 61,
+        "zero_certified": 6
+      },
+      "separately_feasible_joint_infeasible": 11
+    },
+    "16": {
+      "n_cases": 160,
+      "runtime_secs": {
+        "sum": 474.49561485205777,
+        "median": 2.284832771983929,
+        "max": 14.448812753194943
+      },
+      "modes": {
+        "comm": {
+          "full_states": {
+            "F": 160
+          },
+          "full_feasible_closed": 160,
+          "full_feasible_open": 0,
+          "mean_bound_width": 0,
+          "new_oracle_calls": 2068,
+          "unknown_search_supports": 0
+        },
+        "sense": {
+          "full_states": {
+            "F": 160
+          },
+          "full_feasible_closed": 160,
+          "full_feasible_open": 0,
+          "mean_bound_width": 0,
+          "new_oracle_calls": 1520,
+          "unknown_search_supports": 0
+        },
+        "joint": {
+          "full_states": {
+            "F": 150,
+            "I": 10
+          },
+          "full_feasible_closed": 150,
+          "full_feasible_open": 0,
+          "mean_bound_width": 0,
+          "new_oracle_calls": 3091,
+          "unknown_search_supports": 0
+        }
+      },
+      "penalty_among_full_joint_feasible": {
+        "defined_intervals": 150,
+        "closed_intervals": 150,
+        "positive_certified": 146,
+        "zero_certified": 4
+      },
+      "separately_feasible_joint_infeasible": 10
+    },
+    "32": {
+      "n_cases": 80,
+      "runtime_secs": {
+        "sum": 614.2851125674788,
+        "median": 6.506744553451426,
+        "max": 27.996846390888095
+      },
+      "modes": {
+        "comm": {
+          "full_states": {
+            "F": 80
+          },
+          "full_feasible_closed": 80,
+          "full_feasible_open": 0,
+          "mean_bound_width": 0,
+          "new_oracle_calls": 1890,
+          "unknown_search_supports": 0
+        },
+        "sense": {
+          "full_states": {
+            "F": 80
+          },
+          "full_feasible_closed": 80,
+          "full_feasible_open": 0,
+          "mean_bound_width": 0,
+          "new_oracle_calls": 1362,
+          "unknown_search_supports": 0
+        },
+        "joint": {
+          "full_states": {
+            "F": 79,
+            "I": 1
+          },
+          "full_feasible_closed": 79,
+          "full_feasible_open": 0,
+          "mean_bound_width": 0,
+          "new_oracle_calls": 2994,
+          "unknown_search_supports": 0
+        }
+      },
+      "penalty_among_full_joint_feasible": {
+        "defined_intervals": 79,
+        "closed_intervals": 79,
+        "positive_certified": 77,
+        "zero_certified": 2
+      },
+      "separately_feasible_joint_infeasible": 1
+    }
+  },
+  "by_users": {
+    "2": {
+      "n_cases": 320,
+      "runtime_secs": {
+        "sum": 1390.5569938523695,
+        "median": 3.5661289665149525,
+        "max": 27.996846390888095
+      },
+      "modes": {
+        "comm": {
+          "full_states": {
+            "F": 318,
+            "I": 2
+          },
+          "full_feasible_closed": 318,
+          "full_feasible_open": 0,
+          "mean_bound_width": 0,
+          "new_oracle_calls": 4584,
+          "unknown_search_supports": 0
+        },
+        "sense": {
+          "full_states": {
+            "F": 320
+          },
+          "full_feasible_closed": 320,
+          "full_feasible_open": 0,
+          "mean_bound_width": 0,
+          "new_oracle_calls": 3262,
+          "unknown_search_supports": 0
+        },
+        "joint": {
+          "full_states": {
+            "F": 296,
+            "I": 24
+          },
+          "full_feasible_closed": 296,
+          "full_feasible_open": 0,
+          "mean_bound_width": 0,
+          "new_oracle_calls": 6745,
+          "unknown_search_supports": 0
+        }
+      },
+      "penalty_among_full_joint_feasible": {
+        "defined_intervals": 296,
+        "closed_intervals": 296,
+        "positive_certified": 284,
+        "zero_certified": 12
+      },
+      "separately_feasible_joint_infeasible": 22
+    }
+  },
+  "by_eta": {
+    "0.2": {
+      "n_cases": 160,
+      "runtime_secs": {
+        "sum": 698.5699867932126,
+        "median": 3.615555341471918,
+        "max": 24.05680059385486
+      },
+      "modes": {
+        "comm": {
+          "full_states": {
+            "F": 159,
+            "I": 1
+          },
+          "full_feasible_closed": 159,
+          "full_feasible_open": 0,
+          "mean_bound_width": 0,
+          "new_oracle_calls": 2292,
+          "unknown_search_supports": 0
+        },
+        "sense": {
+          "full_states": {
+            "F": 160
+          },
+          "full_feasible_closed": 160,
+          "full_feasible_open": 0,
+          "mean_bound_width": 0,
+          "new_oracle_calls": 1446,
+          "unknown_search_supports": 0
+        },
+        "joint": {
+          "full_states": {
+            "F": 154,
+            "I": 6
+          },
+          "full_feasible_closed": 154,
+          "full_feasible_open": 0,
+          "mean_bound_width": 0,
+          "new_oracle_calls": 3734,
+          "unknown_search_supports": 0
+        }
+      },
+      "penalty_among_full_joint_feasible": {
+        "defined_intervals": 154,
+        "closed_intervals": 154,
+        "positive_certified": 146,
+        "zero_certified": 8
+      },
+      "separately_feasible_joint_infeasible": 5
+    },
+    "0.4": {
+      "n_cases": 160,
+      "runtime_secs": {
+        "sum": 691.9870070591569,
+        "median": 3.50824742752593,
+        "max": 27.996846390888095
+      },
+      "modes": {
+        "comm": {
+          "full_states": {
+            "F": 159,
+            "I": 1
+          },
+          "full_feasible_closed": 159,
+          "full_feasible_open": 0,
+          "mean_bound_width": 0,
+          "new_oracle_calls": 2292,
+          "unknown_search_supports": 0
+        },
+        "sense": {
+          "full_states": {
+            "F": 160
+          },
+          "full_feasible_closed": 160,
+          "full_feasible_open": 0,
+          "mean_bound_width": 0,
+          "new_oracle_calls": 1816,
+          "unknown_search_supports": 0
+        },
+        "joint": {
+          "full_states": {
+            "F": 142,
+            "I": 18
+          },
+          "full_feasible_closed": 142,
+          "full_feasible_open": 0,
+          "mean_bound_width": 0,
+          "new_oracle_calls": 3011,
+          "unknown_search_supports": 0
+        }
+      },
+      "penalty_among_full_joint_feasible": {
+        "defined_intervals": 142,
+        "closed_intervals": 142,
+        "positive_certified": 138,
+        "zero_certified": 4
+      },
+      "separately_feasible_joint_infeasible": 17
+    }
+  }
+}

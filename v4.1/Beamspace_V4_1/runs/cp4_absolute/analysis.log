@@ -1,0 +1,48 @@
+{
+  "n": 320,
+  "joint_states": {
+    "F": 296,
+    "I": 24
+  },
+  "separate_F_joint_I": 22,
+  "closed_penalty": 296,
+  "positive_closed": 284,
+  "mean_closed": 1.929054054054054,
+  "distribution": {
+    "1": 128,
+    "0": 12,
+    "2": 95,
+    "3": 31,
+    "4": 15,
+    "5": 7,
+    "7": 3,
+    "8": 1,
+    "9": 2,
+    "6": 1,
+    "12": 1
+  },
+  "complete_union_cases": 67,
+  "all_unions_fail": 15,
+  "margin_bins": {
+    "0.01": {
+      "n": 293,
+      "positive_certified": 281,
+      "zero_certified": 12
+    },
+    "0.05": {
+      "n": 281,
+      "positive_certified": 269,
+      "zero_certified": 12
+    },
+    "0.1": {
+      "n": 261,
+      "positive_certified": 249,
+      "zero_certified": 12
+    },
+    "0.2": {
+      "n": 203,
+      "positive_certified": 193,
+      "zero_certified": 10
+    }
+  }
+}

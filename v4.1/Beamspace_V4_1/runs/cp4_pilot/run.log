@@ -1,0 +1,73 @@
+0000-1000 [1, 1] {'support': [13, 14], 'size': 2, 'state': 'I', 'both_task_sizes_closed': True}
+0001-1000 [1, 1] {'support': [3, 13, 14], 'size': 3, 'state': 'I', 'both_task_sizes_closed': True}
+0002-1000 [1, 1] {'support': [3, 13, 14], 'size': 3, 'state': 'I', 'both_task_sizes_closed': True}
+0003-1000 [6, 6] {'support': [3, 13, 14], 'size': 3, 'state': 'I', 'both_task_sizes_closed': True}
+0004-1000 [0, 0] {'support': [3, 13, 14], 'size': 3, 'state': 'F', 'both_task_sizes_closed': True}
+0005-1000 [1, 1] {'support': [3, 13, 14], 'size': 3, 'state': 'F', 'both_task_sizes_closed': True}
+0006-1000 [1, 1] {'support': [3, 13, 14], 'size': 3, 'state': 'F', 'both_task_sizes_closed': True}
+0007-1000 None {'support': [3, 13, 14], 'size': 3, 'state': 'I', 'both_task_sizes_closed': True}
+0008-1000 [1, 1] {'support': [2, 3, 13, 14, 15], 'size': 5, 'state': 'I', 'both_task_sizes_closed': True}
+0009-1000 None {'support': [2, 3, 13, 14, 15], 'size': 5, 'state': 'I', 'both_task_sizes_closed': True}
+0010-1000 None None
+0011-1000 None None
+0012-1000 [2, 2] {'support': [1, 2, 13, 14], 'size': 4, 'state': 'I', 'both_task_sizes_closed': True}
+0013-1000 None {'support': [1, 2, 13, 14], 'size': 4, 'state': 'I', 'both_task_sizes_closed': True}
+0014-1000 None None
+0015-1000 None None
+0016-1000 [1, 1] {'support': [6, 26, 27, 28], 'size': 4, 'state': 'F', 'both_task_sizes_closed': True}
+0017-1000 [2, 2] {'support': [6, 26, 27, 28], 'size': 4, 'state': 'I', 'both_task_sizes_closed': True}
+0018-1000 [2, 2] {'support': [6, 7, 26, 27, 28], 'size': 5, 'state': 'F', 'both_task_sizes_closed': True}
+0019-1000 None {'support': [6, 7, 26, 27, 28], 'size': 5, 'state': 'I', 'both_task_sizes_closed': True}
+0020-1000 [0, 0] {'support': [6, 27], 'size': 2, 'state': 'F', 'both_task_sizes_closed': True}
+0021-1000 [2, 2] {'support': [6, 26, 27], 'size': 3, 'state': 'I', 'both_task_sizes_closed': True}
+0022-1000 [2, 2] {'support': [5, 6, 27], 'size': 3, 'state': 'I', 'both_task_sizes_closed': True}
+0023-1000 [5, 5] {'support': [5, 6, 26, 27], 'size': 4, 'state': 'I', 'both_task_sizes_closed': True}
+0024-1000 [1, 2] {'support': [5, 6, 27, 28, 29, 30], 'size': 6, 'state': 'I', 'both_task_sizes_closed': False}
+0025-1000 [5, 5] {'support': [4, 5, 6, 27, 28, 29, 30], 'size': 7, 'state': 'I', 'both_task_sizes_closed': False}
+0026-1000 None {'support': [0, 1, 2, 3, 5, 6, 7, 26, 27, 28, 29, 30], 'size': 12, 'state': 'I', 'both_task_sizes_closed': True}
+0027-1000 None {'support': [0, 1, 2, 3, 4, 5, 6, 7, 26, 27, 28, 29, 30], 'size': 13, 'state': 'I', 'both_task_sizes_closed': True}
+0028-1000 [1, 1] {'support': [5, 6, 26, 27, 29], 'size': 5, 'state': 'I', 'both_task_sizes_closed': True}
+0029-1000 [3, 3] {'support': [4, 5, 6, 26, 27, 29], 'size': 6, 'state': 'I', 'both_task_sizes_closed': True}
+0030-1000 None {'support': [1, 2, 3, 4, 5, 6, 7, 25, 26, 27, 28, 29], 'size': 12, 'state': 'I', 'both_task_sizes_closed': True}
+0031-1000 None {'support': [1, 2, 3, 4, 5, 6, 7, 25, 26, 27, 28, 29], 'size': 12, 'state': 'I', 'both_task_sizes_closed': True}
+0032-1000 [1, 1] {'support': [10, 16, 23], 'size': 3, 'state': 'I', 'both_task_sizes_closed': True}
+0033-1000 [2, 2] {'support': [3, 10, 11, 16, 23, 30], 'size': 6, 'state': 'I', 'both_task_sizes_closed': True}
+0034-1000 [2, 2] {'support': [10, 16, 17, 23], 'size': 4, 'state': 'I', 'both_task_sizes_closed': False}
+0035-1000 [5, 5] {'support': [3, 10, 11, 16, 17, 23, 30], 'size': 7, 'state': 'I', 'both_task_sizes_closed': False}
+0036-1000 [1, 1] {'support': [10, 23], 'size': 2, 'state': 'I', 'both_task_sizes_closed': True}
+0037-1000 [1, 1] {'support': [3, 10, 23, 29], 'size': 4, 'state': 'I', 'both_task_sizes_closed': True}
+0038-1000 [2, 2] {'support': [10, 23, 30], 'size': 3, 'state': 'I', 'both_task_sizes_closed': True}
+0039-1000 [3, 3] {'support': [3, 10, 23, 29, 30], 'size': 5, 'state': 'I', 'both_task_sizes_closed': True}
+0040-1000 [0, 3] {'support': [2, 9, 10, 16, 23, 30], 'size': 6, 'state': 'F', 'both_task_sizes_closed': False}
+0041-1000 [4, 4] {'support': [2, 9, 10, 16, 17, 23, 30, 31], 'size': 8, 'state': 'I', 'both_task_sizes_closed': False}
+0042-1000 [0, 7] {'support': [2, 3, 9, 10, 11, 16, 17, 23, 29, 30], 'size': 10, 'state': 'I', 'both_task_sizes_closed': False}
+0043-1000 None {'support': [2, 3, 9, 10, 11, 16, 17, 23, 29, 30, 31], 'size': 11, 'state': 'I', 'both_task_sizes_closed': False}
+0044-1000 [0, 3] {'support': [2, 9, 10, 23, 29], 'size': 5, 'state': 'I', 'both_task_sizes_closed': False}
+0045-1000 [6, 6] {'support': [2, 9, 10, 16, 23, 29, 30], 'size': 7, 'state': 'I', 'both_task_sizes_closed': False}
+0046-1000 [2, 6] {'support': [2, 9, 10, 22, 23, 29, 30], 'size': 7, 'state': 'I', 'both_task_sizes_closed': False}
+0047-1000 None {'support': [2, 9, 10, 16, 22, 23, 29, 30], 'size': 8, 'state': 'I', 'both_task_sizes_closed': False}
+0048-1000 [1, 2] {'support': [19, 32, 46, 47], 'size': 4, 'state': 'I', 'both_task_sizes_closed': True}
+0049-1000 [2, 2] {'support': [6, 19, 20, 32, 46, 47, 59], 'size': 7, 'state': 'I', 'both_task_sizes_closed': True}
+0050-1000 [0, 4] {'support': [19, 32, 46, 47, 60], 'size': 5, 'state': 'I', 'both_task_sizes_closed': True}
+0051-1000 [5, 5] {'support': [6, 19, 20, 32, 46, 47, 59, 60], 'size': 8, 'state': 'I', 'both_task_sizes_closed': True}
+0052-1000 [1, 1] {'support': [19, 20, 46, 47], 'size': 4, 'state': 'F', 'both_task_sizes_closed': True}
+0053-1000 [1, 1] {'support': [6, 19, 20, 46, 47, 58], 'size': 6, 'state': 'F', 'both_task_sizes_closed': True}
+0054-1000 [2, 3] {'support': [18, 19, 46, 47], 'size': 4, 'state': 'I', 'both_task_sizes_closed': True}
+0055-1000 [2, 2] {'support': [6, 18, 19, 46, 47, 58], 'size': 6, 'state': 'I', 'both_task_sizes_closed': True}
+0056-1000 [0, 4] {'support': [4, 18, 19, 32, 46, 47, 59, 62], 'size': 8, 'state': 'I', 'both_task_sizes_closed': False}
+0057-1000 [8, 8] {'support': [4, 18, 19, 32, 46, 47, 59, 62], 'size': 8, 'state': 'I', 'both_task_sizes_closed': False}
+0058-1000 [0, 15] {'support': [4, 5, 6, 7, 18, 19, 20, 21, 32, 45, 46, 47, 58, 59, 60, 62], 'size': 16, 'state': 'I', 'both_task_sizes_closed': False}
+0059-1000 None {'support': [4, 5, 6, 7, 18, 19, 20, 21, 32, 45, 46, 47, 58, 59, 60, 62], 'size': 16, 'state': 'I', 'both_task_sizes_closed': False}
+0060-1000 [0, 4] {'support': [18, 45, 47, 59], 'size': 4, 'state': 'I', 'both_task_sizes_closed': False}
+0061-1000 [6, 6] {'support': [4, 18, 45, 47, 59, 61], 'size': 6, 'state': 'I', 'both_task_sizes_closed': False}
+0062-1000 [0, 9] {'support': [5, 6, 18, 20, 44, 45, 47, 58, 59], 'size': 9, 'state': 'I', 'both_task_sizes_closed': False}
+0063-1000 None {'support': [4, 5, 6, 18, 20, 44, 45, 47, 58, 59, 61], 'size': 11, 'state': 'I', 'both_task_sizes_closed': False}
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();

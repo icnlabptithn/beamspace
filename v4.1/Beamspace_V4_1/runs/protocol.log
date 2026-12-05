@@ -1,0 +1,26 @@
+2026-12-01T09:46:50Z START cp3_pilot_enum (small, clarabel, enumerate, seeds=1, limit=300)
+2026-12-01T09:53:01Z SOLVED cp3_pilot_enum
+2026-12-01T09:53:01Z START cp3_pilot_cuts (small, clarabel, cuts, seeds=1, limit=300)
+2026-12-01T09:55:17Z SOLVED cp3_pilot_cuts
+2026-12-01T09:55:20Z START cp3_enum (small, clarabel, enumerate, seeds=5, limit=300)
+2026-12-01T10:45:00Z SOLVED cp3_enum
+2026-12-01T10:45:00Z START cp3_cuts (small, clarabel, cuts, seeds=5, limit=300)
+2026-12-01T11:09:50Z SOLVED cp3_cuts
+2026-12-01T11:10:30Z GO CP3
+2026-12-01T11:10:30Z START cp3_noglobal (small, clarabel, noglobal, seeds=5, limit=300)
+2026-12-01T11:45:14Z SOLVED cp3_noglobal
+2026-12-01T11:45:29Z GO CP3-C
+2026-12-01T11:45:29Z START cp4_shared_pilot (shared, clarabel, cuts, seeds=1, limit=100)
+2026-12-01T11:51:13Z SOLVED cp4_shared_pilot
+2026-12-01T11:51:15Z GO CP4-A pilot
+2026-12-01T11:51:15Z START cp4_pilot (scale, clarabel, cuts, seeds=1, limit=30)
+2026-12-01T12:03:28Z SOLVED cp4_pilot
+2026-12-01T12:03:30Z START cp4 (scale, clarabel, cuts, seeds=30, limit=100)
+2026-12-01T22:27:13Z SOLVED cp4
+2026-12-01T22:28:46Z START cp4_absolute (absolute, clarabel, cuts, seeds=10, limit=100)
+2026-12-01T22:51:58Z SOLVED cp4_absolute
+2026-12-01T22:52:08Z GO CP4
+2026-12-01T22:52:08Z START cp5 (holdout, clarabel, cuts, seeds=50, limit=100)
+2026-12-02T14:59:21Z RESUME cp5 after interrupted controller, same checkpoint and pinned package versions
+2026-12-02T18:15:53Z SOLVED cp5
+2026-12-02T18:18:41Z GO CP5 and all protocol stages

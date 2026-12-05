@@ -1,0 +1,302 @@
+{
+  "all": {
+    "n_cases": 1920,
+    "runtime_secs": {
+      "sum": 37415.0292448923,
+      "median": 6.54797390603926,
+      "max": 178.9233550808858
+    },
+    "modes": {
+      "comm": {
+        "full_states": {
+          "F": 1766,
+          "I": 154
+        },
+        "full_feasible_closed": 1550,
+        "full_feasible_open": 216,
+        "mean_bound_width": 0.3272933182332956,
+        "new_oracle_calls": 68862,
+        "unknown_search_supports": 0
+      },
+      "sense": {
+        "full_states": {
+          "F": 1920
+        },
+        "full_feasible_closed": 1920,
+        "full_feasible_open": 0,
+        "mean_bound_width": 0,
+        "new_oracle_calls": 18426,
+        "unknown_search_supports": 0
+      },
+      "joint": {
+        "full_states": {
+          "F": 1439,
+          "I": 480,
+          "?": 1
+        },
+        "full_feasible_closed": 1398,
+        "full_feasible_open": 41,
+        "mean_bound_width": 0.11535788742182071,
+        "new_oracle_calls": 54368,
+        "unknown_search_supports": 1
+      }
+    },
+    "penalty_among_full_joint_feasible": {
+      "defined_intervals": 1439,
+      "closed_intervals": 1287,
+      "positive_certified": 1395,
+      "zero_certified": 13
+    },
+    "separately_feasible_joint_infeasible": 326
+  },
+  "by_n": {
+    "16": {
+      "n_cases": 480,
+      "runtime_secs": {
+        "sum": 1788.1384288428817,
+        "median": 1.572118349489756,
+        "max": 36.472815200919285
+      },
+      "modes": {
+        "comm": {
+          "full_states": {
+            "F": 392,
+            "I": 88
+          },
+          "full_feasible_closed": 392,
+          "full_feasible_open": 0,
+          "mean_bound_width": 0,
+          "new_oracle_calls": 5710,
+          "unknown_search_supports": 0
+        },
+        "sense": {
+          "full_states": {
+            "F": 480
+          },
+          "full_feasible_closed": 480,
+          "full_feasible_open": 0,
+          "mean_bound_width": 0,
+          "new_oracle_calls": 2288,
+          "unknown_search_supports": 0
+        },
+        "joint": {
+          "full_states": {
+            "F": 267,
+            "I": 213
+          },
+          "full_feasible_closed": 267,
+          "full_feasible_open": 0,
+          "mean_bound_width": 0,
+          "new_oracle_calls": 4113,
+          "unknown_search_supports": 0
+        }
+      },
+      "penalty_among_full_joint_feasible": {
+        "defined_intervals": 267,
+        "closed_intervals": 267,
+        "positive_certified": 259,
+        "zero_certified": 8
+      },
+      "separately_feasible_joint_infeasible": 125
+    },
+    "32": {
+      "n_cases": 960,
+      "runtime_secs": {
+        "sum": 15873.331079039723,
+        "median": 6.369959898060188,
+        "max": 151.65365517698228
+      },
+      "modes": {
+        "comm": {
+          "full_states": {
+            "F": 894,
+            "I": 66
+          },
+          "full_feasible_closed": 790,
+          "full_feasible_open": 104,
+          "mean_bound_width": 0.25727069351230425,
+          "new_oracle_calls": 33472,
+          "unknown_search_supports": 0
+        },
+        "sense": {
+          "full_states": {
+            "F": 960
+          },
+          "full_feasible_closed": 960,
+          "full_feasible_open": 0,
+          "mean_bound_width": 0,
+          "new_oracle_calls": 8862,
+          "unknown_search_supports": 0
+        },
+        "joint": {
+          "full_states": {
+            "F": 732,
+            "I": 227,
+            "?": 1
+          },
+          "full_feasible_closed": 723,
+          "full_feasible_open": 9,
+          "mean_bound_width": 0.028688524590163935,
+          "new_oracle_calls": 25227,
+          "unknown_search_supports": 1
+        }
+      },
+      "penalty_among_full_joint_feasible": {
+        "defined_intervals": 732,
+        "closed_intervals": 663,
+        "positive_certified": 713,
+        "zero_certified": 5
+      },
+      "separately_feasible_joint_infeasible": 161
+    },
+    "64": {
+      "n_cases": 480,
+      "runtime_secs": {
+        "sum": 19753.559737009695,
+        "median": 18.095315298065543,
+        "max": 178.9233550808858
+      },
+      "modes": {
+        "comm": {
+          "full_states": {
+            "F": 480
+          },
+          "full_feasible_closed": 368,
+          "full_feasible_open": 112,
+          "mean_bound_width": 0.725,
+          "new_oracle_calls": 29680,
+          "unknown_search_supports": 0
+        },
+        "sense": {
+          "full_states": {
+            "F": 480
+          },
+          "full_feasible_closed": 480,
+          "full_feasible_open": 0,
+          "mean_bound_width": 0,
+          "new_oracle_calls": 7276,
+          "unknown_search_supports": 0
+        },
+        "joint": {
+          "full_states": {
+            "F": 440,
+            "I": 40
+          },
+          "full_feasible_closed": 408,
+          "full_feasible_open": 32,
+          "mean_bound_width": 0.32954545454545453,
+          "new_oracle_calls": 25028,
+          "unknown_search_supports": 0
+        }
+      },
+      "penalty_among_full_joint_feasible": {
+        "defined_intervals": 440,
+        "closed_intervals": 357,
+        "positive_certified": 423,
+        "zero_certified": 0
+      },
+      "separately_feasible_joint_infeasible": 40
+    }
+  },
+  "by_users": {
+    "2": {
+      "n_cases": 960,
+      "runtime_secs": {
+        "sum": 4815.4071180711035,
+        "median": 3.4789778855629265,
+        "max": 60.10177679290064
+      },
+      "modes": {
+        "comm": {
+          "full_states": {
+            "F": 948,
+            "I": 12
+          },
+          "full_feasible_closed": 948,
+          "full_feasible_open": 0,
+          "mean_bound_width": 0,
+          "new_oracle_calls": 15952,
+          "unknown_search_supports": 0
+        },
+        "sense": {
+          "full_states": {
+            "F": 960
+          },
+          "full_feasible_closed": 960,
+          "full_feasible_open": 0,
+          "mean_bound_width": 0,
+          "new_oracle_calls": 9196,
+          "unknown_search_supports": 0
+        },
+        "joint": {
+          "full_states": {
+            "F": 843,
+            "I": 117
+          },
+          "full_feasible_closed": 842,
+          "full_feasible_open": 1,
+          "mean_bound_width": 0.004744958481613286,
+          "new_oracle_calls": 23514,
+          "unknown_search_supports": 0
+        }
+      },
+      "penalty_among_full_joint_feasible": {
+        "defined_intervals": 843,
+        "closed_intervals": 842,
+        "positive_certified": 833,
+        "zero_certified": 10
+      },
+      "separately_feasible_joint_infeasible": 105
+    },
+    "4": {
+      "n_cases": 960,
+      "runtime_secs": {
+        "sum": 32599.622126821196,
+        "median": 18.848922300036065,
+        "max": 178.9233550808858
+      },
+      "modes": {
+        "comm": {
+          "full_states": {
+            "F": 818,
+            "I": 142
+          },
+          "full_feasible_closed": 602,
+          "full_feasible_open": 216,
+          "mean_bound_width": 0.706601466992665,
+          "new_oracle_calls": 52910,
+          "unknown_search_supports": 0
+        },
+        "sense": {
+          "full_states": {
+            "F": 960
+          },
+          "full_feasible_closed": 960,
+          "full_feasible_open": 0,
+          "mean_bound_width": 0,
+          "new_oracle_calls": 9230,
+          "unknown_search_supports": 0
+        },
+        "joint": {
+          "full_states": {
+            "F": 596,
+            "I": 363,
+            "?": 1
+          },
+          "full_feasible_closed": 556,
+          "full_feasible_open": 40,
+          "mean_bound_width": 0.27181208053691275,
+          "new_oracle_calls": 30854,
+          "unknown_search_supports": 1
+        }
+      },
+      "penalty_among_full_joint_feasible": {
+        "defined_intervals": 596,
+        "closed_intervals": 445,
+        "positive_certified": 562,
+        "zero_certified": 3
+      },
+      "separately_feasible_joint_infeasible": 221
+    }
+  }
+}

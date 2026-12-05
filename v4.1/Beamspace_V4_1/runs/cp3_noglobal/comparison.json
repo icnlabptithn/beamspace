@@ -1,0 +1,80 @@
+{
+  "cuts": {
+    "cases": 240,
+    "full_feasible_closed": 639,
+    "full_feasible": 639,
+    "mean_case_seconds": 5.37479405826792,
+    "wall_seconds": 1490,
+    "total_new_calls": 3380,
+    "tasks": {
+      "comm": {
+        "full_states": {
+          "F": 232,
+          "I": 8
+        },
+        "full_feasible_closed": 232,
+        "mean_bound_width": 0,
+        "total_new_calls": 1108
+      },
+      "sense": {
+        "full_states": {
+          "F": 240
+        },
+        "full_feasible_closed": 240,
+        "mean_bound_width": 0,
+        "total_new_calls": 1036
+      },
+      "joint": {
+        "full_states": {
+          "F": 167,
+          "I": 73
+        },
+        "full_feasible_closed": 167,
+        "mean_bound_width": 0,
+        "total_new_calls": 1236
+      }
+    }
+  },
+  "noglobal": {
+    "cases": 240,
+    "full_feasible_closed": 639,
+    "full_feasible": 639,
+    "mean_case_seconds": 8.653753264603438,
+    "wall_seconds": 2084,
+    "total_new_calls": 10625,
+    "tasks": {
+      "comm": {
+        "full_states": {
+          "F": 232,
+          "I": 8
+        },
+        "full_feasible_closed": 232,
+        "mean_bound_width": 0,
+        "total_new_calls": 2094
+      },
+      "sense": {
+        "full_states": {
+          "F": 240
+        },
+        "full_feasible_closed": 240,
+        "mean_bound_width": 0,
+        "total_new_calls": 2658
+      },
+      "joint": {
+        "full_states": {
+          "F": 167,
+          "I": 73
+        },
+        "full_feasible_closed": 167,
+        "mean_bound_width": 0,
+        "total_new_calls": 5873
+      }
+    }
+  },
+  "relative_reduction_with_cuts": {
+    "new_calls": 0.6818823529411765,
+    "total_wall_seconds": 0.2850287907869482,
+    "mean_case_seconds": 0.3789060198593237
+  },
+  "wall_clock_note": "Measured fresh runs. Total wall time includes initialization; the cuts run waited on package reads at startup."
+}

@@ -1,0 +1,50 @@
+0000-1000 [1, 1] {'support': [1, 5], 'size': 2, 'state': 'F', 'both_task_sizes_closed': True}
+0001-1000 None {'support': [1, 5], 'size': 2, 'state': 'I', 'both_task_sizes_closed': True}
+0002-1000 [1, 1] {'support': [1, 5], 'size': 2, 'state': 'F', 'both_task_sizes_closed': True}
+0003-1000 None {'support': [1, 5], 'size': 2, 'state': 'I', 'both_task_sizes_closed': True}
+0004-1000 [0, 0] {'support': [1, 2, 3], 'size': 3, 'state': 'F', 'both_task_sizes_closed': True}
+0005-1000 None {'support': [1, 2, 3], 'size': 3, 'state': 'I', 'both_task_sizes_closed': True}
+0006-1000 [2, 2] {'support': [1, 2, 3], 'size': 3, 'state': 'I', 'both_task_sizes_closed': True}
+0007-1000 None {'support': [1, 2, 3], 'size': 3, 'state': 'I', 'both_task_sizes_closed': True}
+0008-1000 [1, 1] {'support': [1], 'size': 1, 'state': 'I', 'both_task_sizes_closed': True}
+0009-1000 [0, 0] {'support': [1, 5], 'size': 2, 'state': 'F', 'both_task_sizes_closed': True}
+0010-1000 [0, 0] {'support': [1, 5], 'size': 2, 'state': 'F', 'both_task_sizes_closed': True}
+0011-1000 [2, 2] {'support': [1, 5], 'size': 2, 'state': 'I', 'both_task_sizes_closed': True}
+0012-1000 [0, 0] {'support': [1, 5], 'size': 2, 'state': 'F', 'both_task_sizes_closed': True}
+0013-1000 [0, 0] {'support': [1, 5], 'size': 2, 'state': 'F', 'both_task_sizes_closed': True}
+0014-1000 None {'support': [1, 5], 'size': 2, 'state': 'I', 'both_task_sizes_closed': True}
+0015-1000 None {'support': [1, 5], 'size': 2, 'state': 'I', 'both_task_sizes_closed': True}
+0016-1000 [0, 0] {'support': [2, 3, 5], 'size': 3, 'state': 'F', 'both_task_sizes_closed': True}
+0017-1000 [3, 3] {'support': [2, 3, 5], 'size': 3, 'state': 'I', 'both_task_sizes_closed': True}
+0018-1000 None {'support': [1, 2, 3, 5], 'size': 4, 'state': 'I', 'both_task_sizes_closed': True}
+0019-1000 None {'support': [1, 2, 3, 5], 'size': 4, 'state': 'I', 'both_task_sizes_closed': True}
+0020-1000 [0, 0] {'support': [1, 5], 'size': 2, 'state': 'F', 'both_task_sizes_closed': True}
+0021-1000 None {'support': [1, 5], 'size': 2, 'state': 'I', 'both_task_sizes_closed': True}
+0022-1000 [3, 3] {'support': [1, 5], 'size': 2, 'state': 'I', 'both_task_sizes_closed': True}
+0023-1000 None {'support': [1, 5], 'size': 2, 'state': 'I', 'both_task_sizes_closed': True}
+0024-1000 [1, 1] {'support': [1, 7], 'size': 2, 'state': 'F', 'both_task_sizes_closed': True}
+0025-1000 None {'support': [1, 7], 'size': 2, 'state': 'I', 'both_task_sizes_closed': True}
+0026-1000 [1, 1] {'support': [1, 7], 'size': 2, 'state': 'F', 'both_task_sizes_closed': True}
+0027-1000 None {'support': [1, 7], 'size': 2, 'state': 'I', 'both_task_sizes_closed': True}
+0028-1000 [0, 0] {'support': [1, 2, 4], 'size': 3, 'state': 'F', 'both_task_sizes_closed': True}
+0029-1000 None {'support': [1, 2, 4], 'size': 3, 'state': 'I', 'both_task_sizes_closed': True}
+0030-1000 [2, 2] {'support': [1, 2, 4], 'size': 3, 'state': 'I', 'both_task_sizes_closed': True}
+0031-1000 None {'support': [1, 2, 4], 'size': 3, 'state': 'I', 'both_task_sizes_closed': True}
+0032-1000 [0, 0] {'support': [1, 7], 'size': 2, 'state': 'F', 'both_task_sizes_closed': True}
+0033-1000 [0, 0] {'support': [1, 6, 7], 'size': 3, 'state': 'F', 'both_task_sizes_closed': True}
+0034-1000 [0, 0] {'support': [1, 7], 'size': 2, 'state': 'F', 'both_task_sizes_closed': True}
+0035-1000 [1, 1] {'support': [1, 6, 7], 'size': 3, 'state': 'I', 'both_task_sizes_closed': True}
+/media/icnlab/Data/Thang/beamspace/v4.1/Beamspace_V4_1/code/run.py:60: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL')
+0036-1000 [0, 0] {'support': [2, 7], 'size': 2, 'state': 'F', 'both_task_sizes_closed': True}
+0037-1000 [1, 1] {'support': [2, 7], 'size': 2, 'state': 'I', 'both_task_sizes_closed': True}
+0038-1000 [1, 1] {'support': [1, 7], 'size': 2, 'state': 'I', 'both_task_sizes_closed': True}
+0039-1000 None {'support': [1, 2, 7], 'size': 3, 'state': 'I', 'both_task_sizes_closed': True}
+0040-1000 [1, 1] {'support': [2, 4, 7], 'size': 3, 'state': 'F', 'both_task_sizes_closed': True}
+0041-1000 [2, 2] {'support': [2, 4, 7], 'size': 3, 'state': 'I', 'both_task_sizes_closed': True}
+0042-1000 [3, 3] {'support': [2, 4, 7], 'size': 3, 'state': 'I', 'both_task_sizes_closed': True}
+0043-1000 None {'support': [2, 4, 7], 'size': 3, 'state': 'I', 'both_task_sizes_closed': True}
+0044-1000 [0, 0] {'support': [1, 2, 7], 'size': 3, 'state': 'F', 'both_task_sizes_closed': True}
+0045-1000 None {'support': [1, 2, 7], 'size': 3, 'state': 'I', 'both_task_sizes_closed': True}
+0046-1000 [3, 3] {'support': [1, 2, 7], 'size': 3, 'state': 'I', 'both_task_sizes_closed': True}
+0047-1000 None {'support': [1, 2, 7], 'size': 3, 'state': 'I', 'both_task_sizes_closed': True}

@@ -1,0 +1,2 @@
+PASS unknown support does not raise lower bound
+PASS failed case and shared separate-task infeasibility

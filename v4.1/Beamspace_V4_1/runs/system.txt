@@ -1,0 +1,14 @@
+Linux 7.0.0-43-generic x86_64 GNU/Linux
+Architecture:                            x86_64
+CPU(s):                                  20
+Model name:                              Intel(R) Core(TM) i9-10900K CPU @ 3.70GHz
+Thread(s) per core:                      2
+Core(s) per socket:                      10
+Socket(s):                               1
+CPU(s) scaling MHz:                      62%
+               total        used        free      shared  buff/cache   available
+Mem:            46Gi        10Gi        13Gi       351Mi        24Gi        36Gi
+Swap:           14Gi       121Mi        14Gi
+OPENBLAS_NUM_THREADS=1
+OMP_NUM_THREADS=1
+Run staging directory on NVMe: /var/tmp/beamspace-v41.YGLyN3gf

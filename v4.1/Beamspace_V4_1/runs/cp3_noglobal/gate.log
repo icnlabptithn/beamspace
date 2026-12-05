@@ -1,0 +1,37 @@
+{
+  "cases": 240,
+  "tasks": {
+    "comm": {
+      "full_states": {
+        "F": 232,
+        "I": 8
+      },
+      "full_feasible_closed": 232,
+      "mean_bound_width": 0,
+      "total_new_calls": 2094
+    },
+    "sense": {
+      "full_states": {
+        "F": 240
+      },
+      "full_feasible_closed": 240,
+      "mean_bound_width": 0,
+      "total_new_calls": 2658
+    },
+    "joint": {
+      "full_states": {
+        "F": 167,
+        "I": 73
+      },
+      "full_feasible_closed": 167,
+      "mean_bound_width": 0,
+      "total_new_calls": 5873
+    }
+  },
+  "full_feasible_closed": 639,
+  "full_feasible": 639,
+  "fraction_closed_among_full_feasible": 1.0,
+  "mean_case_seconds": 8.653753264603438,
+  "wall_seconds": 2084
+}
+cp3_noglobal GO
