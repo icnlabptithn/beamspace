@@ -19,6 +19,13 @@ __pycache__/
 /v4.1/Beamspace_V4_1/runs/**/*.sqlite-shm
 /v4.1/Beamspace_V4_1/runs/**/*.sqlite-wal
 
+# Local V4.2 run databases and full result bundles.
+/v4.2/Beamspace_V4_2/runs/**/*.sqlite
+/v4.2/Beamspace_V4_2/**/*.sqlite-shm
+/v4.2/Beamspace_V4_2/**/*.sqlite-wal
+/v4.2/Beamspace_V4_2_Results.zip
+/v4.2/Beamspace_V4_2_Required_Results.zip
+
 # LaTeX build artifacts (keep the delivered PDF and bibliography files).
 /v4/Beamspace_V4/paper/*.aux
 /v4/Beamspace_V4/paper/*.blg
