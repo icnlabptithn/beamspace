@@ -1,0 +1,13 @@
+Linux 7.0.0-44-generic x86_64 GNU/Linux
+Architecture:                            x86_64
+CPU(s):                                  20
+Model name:                              Intel(R) Core(TM) i9-10900K CPU @ 3.70GHz
+Thread(s) per core:                      2
+Core(s) per socket:                      10
+Socket(s):                               1
+CPU(s) scaling MHz:                      62%
+               total        used        free      shared  buff/cache   available
+Mem:            46Gi        17Gi       380Mi       150Mi        29Gi        29Gi
+Swap:           14Gi       412Ki        14Gi
+OPENBLAS_NUM_THREADS=1
+OMP_NUM_THREADS=1

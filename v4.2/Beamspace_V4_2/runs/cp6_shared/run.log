@@ -1,0 +1,22 @@
+/media/icnlab/Data/Thang/beamspace/v4.2/Beamspace_V4_2/code/shared_exact.py:54: UserWarning: Initializing a Constant with a nested list is undefined behavior. Consider using a numpy array instead.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+Traceback (most recent call last):
+  File "/media/icnlab/Data/Thang/beamspace/v4.2/Beamspace_V4_2/code/extended.py", line 98, in <module>
+    if __name__=='__main__': main()
+                             ^^^^^^
+  File "/media/icnlab/Data/Thang/beamspace/v4.2/Beamspace_V4_2/code/extended.py", line 96, in main
+    data=generate(seed,*c); t=time.perf_counter(); r=run_case(data,db,key,args.backend,args.method,args.limit,args.stage in ('shared','shadowed')); record=dict(case_id=key,seed=seed,M=c[0],Nt=c[1],U=c[2],channel=c[3],sinr_db=c[4],sensing_fraction=c[5] if len(c)==6 or c[6]=='shadowed' else None,threshold_profile=c[6] if len(c)>6 else 'relative',eta=data[6],geometry=data[7],elapsed=time.perf_counter()-t,**r); db.execute('INSERT INTO cases VALUES(?,?)',(key,json.dumps(record))); db.commit(); print(key,r['penalty_interval'],r['union'],flush=True)
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/media/icnlab/Data/Thang/beamspace/v4.2/Beamspace_V4_2/code/extended.py", line 62, in run_case
+    state=query(sup,'shared')['state']; unknown+=state=='?'
+          ^^^^^^^^^^^^^^^^^^^
+  File "/media/icnlab/Data/Thang/beamspace/v4.2/Beamspace_V4_2/code/extended.py", line 17, in query
+    if mode=='shared': r=shared(data,S,backend,query(S,'joint'))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/media/icnlab/Data/Thang/beamspace/v4.2/Beamspace_V4_2/code/shared_exact.py", line 58, in shared
+    W=recover([q.value for q in Q],H[:,S],a[S]); powers=np.array([np.sum(abs(W[ap[S]==m])**2) for m in range(len(P))]); W*=min(1.,float(np.min(np.sqrt(P/np.maximum(powers,1e-30)))))
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/media/icnlab/Data/Thang/beamspace/v4.2/Beamspace_V4_2/code/shared_exact.py", line 17, in recover
+    cols.append(w); R+=q-np.outer(w,w.conj())
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+numpy._core._exceptions._UFuncOutputCastingError: Cannot cast ufunc 'add' output from dtype('complex128') to dtype('float64') with casting rule 'same_kind'

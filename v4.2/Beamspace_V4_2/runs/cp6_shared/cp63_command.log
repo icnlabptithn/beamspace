@@ -1,0 +1,2 @@
+# selected 6
+python code/extended.py --stage shared --backend clarabel --method cuts --seeds 10 --limit 100 --out runs/cp6_shared --case 0018-1000 --case 0019-1000 --case 0021-1000 --case 0039-1000 --case 0043-1000 --case 0045-1000

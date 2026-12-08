@@ -1,0 +1,4 @@
+0000-1000 [1, 1] {'support': [1, 2, 3], 'size': 3, 'state': 'I', 'both_task_sizes_closed': True}
+0001-1000 [0, 0] {'support': [1, 3], 'size': 2, 'state': 'F', 'both_task_sizes_closed': True}
+validation/pilot {'F': 22, 'I': 29, '?': 0} feasible/infeasible pairs checked 102
+completed cases 2
