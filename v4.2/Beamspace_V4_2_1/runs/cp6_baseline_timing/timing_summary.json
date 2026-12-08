@@ -1,0 +1,20 @@
+{
+  "energy": {
+    "cases": 62,
+    "witnesses": 62,
+    "median_seconds": 2.4218302910012426,
+    "oracle_calls": 725
+  },
+  "per_ap": {
+    "cases": 62,
+    "witnesses": 62,
+    "median_seconds": 0.49908930649689864,
+    "oracle_calls": 266
+  },
+  "logdet": {
+    "cases": 62,
+    "witnesses": 62,
+    "median_seconds": 1.9501458750164602,
+    "oracle_calls": 657
+  }
+}

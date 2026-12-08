@@ -1,0 +1,2 @@
+# selected 1
+python code/extended.py --stage holdout --backend clarabel --method cuts --seeds 50 --limit 1000 --out runs/cp6_extreme --case 0063-100026

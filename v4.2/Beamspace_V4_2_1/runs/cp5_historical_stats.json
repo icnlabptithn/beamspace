@@ -1,0 +1,31 @@
+{
+  "n_rows": 3200,
+  "n_seed": 50,
+  "point": {
+    "dedicated_positive_lower": 0.9567327133036797,
+    "shared_positive_lower": null,
+    "shared_zero_certified": null,
+    "paired_exact_dimension_reduction": null
+  },
+  "ci95": {
+    "dedicated_positive_lower": [
+      0.9455418468845802,
+      0.9663898815237026
+    ],
+    "shared_positive_lower": null,
+    "shared_zero_certified": null,
+    "paired_exact_dimension_reduction": null
+  },
+  "states": {
+    "joint": {
+      "F": 2473,
+      "I": 727,
+      "?": 0
+    },
+    "shared": {
+      "F": 0,
+      "I": 0,
+      "?": 0
+    }
+  }
+}

@@ -1,0 +1,4 @@
+0063-100026 [52, 52] {'support': [1, 2, 3, 16, 31, 44, 47, 48, 59], 'size': 9, 'state': 'I', 'both_task_sizes_closed': True}
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();

@@ -1,0 +1,3 @@
+/media/icnlab/Data/Thang/beamspace/v4.2/Beamspace_V4_2_1/code/shared_exact.py:58: UserWarning: Initializing a Constant with a nested list is undefined behavior. Consider using a numpy array instead.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+0000-1000 [1, 1] {'support': [1, 5], 'size': 2, 'state': 'F', 'both_task_sizes_closed': True}

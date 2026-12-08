@@ -1,0 +1,3 @@
+PASS: 100 random PSD recovery and repaired dual tests
+PASS: 120 mixed/real covariance recovery regressions (d=1,2,4,8)
+PASS: 0000-1000 support [0] dtype reproduction (synthetic covariances)
