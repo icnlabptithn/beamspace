@@ -1,0 +1,18 @@
+{
+  "total_rows": 480,
+  "historical_matched": 48,
+  "dedicated_states": {
+    "F": 348,
+    "I": 132
+  },
+  "shared_states": {
+    "F": 461,
+    "I": 19
+  },
+  "dedicated_defined_penalty": 348,
+  "dedicated_certified_positive": 264,
+  "shared_defined_penalty": 461,
+  "shared_certified_positive": 109,
+  "shared_certified_zero": 352,
+  "paired_exact_denominator": 348
+}

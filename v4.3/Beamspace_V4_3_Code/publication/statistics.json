@@ -1,0 +1,262 @@
+{
+  "holdout": {
+    "n_seed": 50,
+    "point": {
+      "n": 3200,
+      "joint_F": 2473,
+      "joint_I": 727,
+      "joint_unknown": 0,
+      "shared_F": 0,
+      "shared_I": 0,
+      "shared_unknown": 0,
+      "dedicated_feasible_rate": 0.7728125,
+      "shared_feasible_rate": null,
+      "joint_closed": 2471,
+      "joint_closed_rate": 0.9991912656692277,
+      "penalty_closed": 2263,
+      "dedicated_positive": 2395,
+      "dedicated_positive_rate": 0.9684593610998787,
+      "shared_positive": 0,
+      "shared_positive_rate": null,
+      "shared_zero_certified": 0,
+      "shared_closed": 0,
+      "paired_exact_n": 0,
+      "paired_dedicated_mean": null,
+      "paired_shared_mean": null,
+      "paired_mean_absolute_dimension_reduction": null,
+      "paired_relative_mean_dimension_reduction": null,
+      "paired_fraction_strict_improvement": null,
+      "mean_joint_ub": 8.025879498584715,
+      "mean_joint_gap": 0.0008087343307723412,
+      "mean_energy": 10.818843509906996,
+      "mean_per_ap": 12.060655074807926,
+      "mean_logdet": 9.70319450060655
+    },
+    "ci95": {
+      "dedicated_feasible_rate": [
+        0.749671875,
+        0.7953125
+      ],
+      "joint_closed_rate": [
+        0.997989505185516,
+        1.0
+      ],
+      "dedicated_positive_rate": [
+        0.9568888933766008,
+        0.9779297414586069
+      ],
+      "mean_joint_ub": [
+        7.768725864582086,
+        8.298282619152603
+      ],
+      "mean_joint_gap": [
+        0.0,
+        0.0020104948144840087
+      ],
+      "mean_energy": [
+        10.523762968881199,
+        11.123727409638555
+      ],
+      "mean_per_ap": [
+        11.773480910551518,
+        12.356132064479523
+      ],
+      "mean_logdet": [
+        9.43683091598197,
+        9.984768222550452
+      ]
+    }
+  },
+  "paired": {
+    "n_seed": 10,
+    "point": {
+      "n": 480,
+      "joint_F": 348,
+      "joint_I": 132,
+      "joint_unknown": 0,
+      "shared_F": 461,
+      "shared_I": 19,
+      "shared_unknown": 0,
+      "dedicated_feasible_rate": 0.725,
+      "shared_feasible_rate": 0.9604166666666667,
+      "joint_closed": 348,
+      "joint_closed_rate": 1.0,
+      "penalty_closed": 348,
+      "dedicated_positive": 264,
+      "dedicated_positive_rate": 0.7586206896551724,
+      "shared_positive": 109,
+      "shared_positive_rate": 0.23644251626898047,
+      "shared_zero_certified": 352,
+      "shared_closed": 461,
+      "paired_exact_n": 348,
+      "paired_dedicated_mean": 3.043103448275862,
+      "paired_shared_mean": 2.204022988505747,
+      "paired_mean_absolute_dimension_reduction": 0.8390804597701149,
+      "paired_relative_mean_dimension_reduction": 0.27573182247403205,
+      "paired_fraction_strict_improvement": 0.6063218390804598,
+      "mean_joint_ub": 3.043103448275862,
+      "mean_joint_gap": 0.0,
+      "mean_energy": 3.2758620689655173,
+      "mean_per_ap": 3.5919540229885056,
+      "mean_logdet": 3.189655172413793
+    },
+    "ci95": {
+      "dedicated_feasible_rate": [
+        0.6770833333333334,
+        0.7770833333333333
+      ],
+      "shared_feasible_rate": [
+        0.925,
+        0.9875
+      ],
+      "joint_closed_rate": [
+        1.0,
+        1.0
+      ],
+      "dedicated_positive_rate": [
+        0.6829209662288931,
+        0.818977490421456
+      ],
+      "shared_positive_rate": [
+        0.16150442477876106,
+        0.3062343424164812
+      ],
+      "paired_dedicated_mean": [
+        2.9268919119833483,
+        3.145357973421927
+      ],
+      "paired_shared_mean": [
+        2.120246835443038,
+        2.2794520547945205
+      ],
+      "paired_mean_absolute_dimension_reduction": [
+        0.7110351125689578,
+        0.9669359047130772
+      ],
+      "paired_relative_mean_dimension_reduction": [
+        0.2407745160743316,
+        0.30973762931571736
+      ],
+      "paired_fraction_strict_improvement": [
+        0.5376310483870967,
+        0.6735294117647059
+      ],
+      "mean_joint_ub": [
+        2.9268919119833483,
+        3.145357973421927
+      ],
+      "mean_joint_gap": [
+        0.0,
+        0.0
+      ],
+      "mean_energy": [
+        3.1337130380126834,
+        3.391456610724519
+      ],
+      "mean_per_ap": [
+        3.403072463768116,
+        3.758830532212885
+      ],
+      "mean_logdet": [
+        3.058961517833199,
+        3.3015023291925467
+      ]
+    }
+  },
+  "shadowing": {
+    "n_seed": 5,
+    "point": {
+      "n": 240,
+      "joint_F": 169,
+      "joint_I": 71,
+      "joint_unknown": 0,
+      "shared_F": 226,
+      "shared_I": 14,
+      "shared_unknown": 0,
+      "dedicated_feasible_rate": 0.7041666666666667,
+      "shared_feasible_rate": 0.9416666666666667,
+      "joint_closed": 169,
+      "joint_closed_rate": 1.0,
+      "penalty_closed": 169,
+      "dedicated_positive": 119,
+      "dedicated_positive_rate": 0.7041420118343196,
+      "shared_positive": 54,
+      "shared_positive_rate": 0.23893805309734514,
+      "shared_zero_certified": 172,
+      "shared_closed": 226,
+      "paired_exact_n": 169,
+      "paired_dedicated_mean": 2.8520710059171597,
+      "paired_shared_mean": 2.2071005917159763,
+      "paired_mean_absolute_dimension_reduction": 0.6449704142011834,
+      "paired_relative_mean_dimension_reduction": 0.22614107883817425,
+      "paired_fraction_strict_improvement": 0.46153846153846156,
+      "mean_joint_ub": 2.8520710059171597,
+      "mean_joint_gap": 0.0,
+      "mean_energy": 3.0473372781065087,
+      "mean_per_ap": 3.337278106508876,
+      "mean_logdet": 3.0118343195266273
+    },
+    "ci95": {
+      "dedicated_feasible_rate": [
+        0.6416666666666667,
+        0.7666666666666667
+      ],
+      "shared_feasible_rate": [
+        0.8875,
+        0.9958333333333333
+      ],
+      "joint_closed_rate": [
+        1.0,
+        1.0
+      ],
+      "dedicated_positive_rate": [
+        0.5886075949367089,
+        0.807909604519774
+      ],
+      "shared_positive_rate": [
+        0.1774891774891775,
+        0.2951915983390595
+      ],
+      "paired_dedicated_mean": [
+        2.588607594936709,
+        3.0489130434782608
+      ],
+      "paired_shared_mean": [
+        2.132911392405063,
+        2.309554075867635
+      ],
+      "paired_mean_absolute_dimension_reduction": [
+        0.4155844155844157,
+        0.8251366120218577
+      ],
+      "paired_relative_mean_dimension_reduction": [
+        0.1620253164556963,
+        0.26965051236963367
+      ],
+      "paired_fraction_strict_improvement": [
+        0.32074866956942427,
+        0.5706521739130435
+      ],
+      "mean_joint_ub": [
+        2.588607594936709,
+        3.0489130434782608
+      ],
+      "mean_joint_gap": [
+        0.0,
+        0.0
+      ],
+      "mean_energy": [
+        2.8227848101265822,
+        3.2378378378378376
+      ],
+      "mean_per_ap": [
+        2.858974358974359,
+        3.748633879781421
+      ],
+      "mean_logdet": [
+        2.7278481012658227,
+        3.244565217391304
+      ]
+    }
+  }
+}

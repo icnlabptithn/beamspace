@@ -1,0 +1,14 @@
+[
+  {
+    "folder": "validation/pilot_final",
+    "state": "witness_audit_pass",
+    "cases": 2,
+    "supports": 51,
+    "counts": {
+      "F": 22,
+      "I": 29,
+      "?": 0
+    },
+    "pairs": 102
+  }
+]

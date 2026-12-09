@@ -1,0 +1,1 @@
+python code/extended.py --stage holdout_shared --backend clarabel --method cuts --seeds 50 --limit 100 --out runs/cp7_large --case 0000-100000 --case 0023-100023 --case 0041-100041 --case 0063-100013
