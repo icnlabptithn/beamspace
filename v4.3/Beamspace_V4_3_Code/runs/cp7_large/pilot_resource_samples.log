@@ -1,0 +1,34 @@
+2026-12-09T20:53:24+07:00
+Linux 7.0.0-44-generic x86_64
+CPU(s):                                  20
+Model name:                              Intel(R) Core(TM) i9-10900K CPU @ 3.70GHz
+Thread(s) per core:                      2
+Core(s) per socket:                      10
+CPU(s) scaling MHz:                      68%
+3.11.15 (main, Mar 11 2026, 17:20:07) [GCC 14.3.0]
+NumPy 2.4.6 SciPy 1.17.1 CVXPY 1.9.4 Clarabel 0.11.1 Matplotlib 3.11.2
+               total        used        free      shared  buff/cache   available
+Mem:            46Gi        36Gi       2.8Gi       100Mi       7.7Gi       9.9Gi
+Swap:           14Gi        12Gi       2.4Gi
+    PID NLWP     ELAPSED     TIME    VSZ   RSS STAT COMMAND
+2235255   26       09:20 00:33:46 30153444 23538696 Sl python
+VmPeak:	30204928 kB
+VmHWM:	28183300 kB
+VmRSS:	23538696 kB
+VmSwap:	 4722004 kB
+Threads:	26
+some avg10=0.16 avg60=0.54 avg300=0.34 total=2107092979
+full avg10=0.16 avg60=0.54 avg300=0.34 total=2105550843
+2026-12-09T21:18:58+07:00
+               total        used        free      shared  buff/cache   available
+Mem:            46Gi        39Gi       2.4Gi        99Mi       5.1Gi       6.9Gi
+Swap:           14Gi       8.4Gi       6.5Gi
+    PID NLWP     ELAPSED     TIME    VSZ   RSS STAT COMMAND
+2235255   26       34:55 03:43:24 30156416 27152208 Sl python
+VmPeak:	30204928 kB
+VmHWM:	28183300 kB
+VmRSS:	27152208 kB
+VmSwap:	 1131484 kB
+Threads:	26
+some avg10=0.00 avg60=0.00 avg300=0.00 total=2108794863
+full avg10=0.00 avg60=0.00 avg300=0.00 total=2107230579

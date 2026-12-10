@@ -1,0 +1,15 @@
+runs/cp7_large {'F': 1553, 'I': 28119, '?': 0} feasible/infeasible pairs checked 118971
+[
+  {
+    "folder": "runs/cp7_large",
+    "state": "witness_audit_pass",
+    "cases": 128,
+    "supports": 29672,
+    "counts": {
+      "F": 1553,
+      "I": 28119,
+      "?": 0
+    },
+    "pairs": 118971
+  }
+]

@@ -1,0 +1,4 @@
+Holdout 3200, joint F 2473, closed 2471, positive lower penalty 2395
+Paired 480, D-F 348, Sh-F 461, common F 348; exhaustive benchmark 240/240
+Open joint intervals: [('0009-100040', 8, 9), ('0059-100043', 50, 51)]
+Publication outputs: paper/figures/feasibility.pdf paper/figures/holdout.pdf paper/figures/paired.pdf paper/tables/holdout.tex paper/tables/paired.tex

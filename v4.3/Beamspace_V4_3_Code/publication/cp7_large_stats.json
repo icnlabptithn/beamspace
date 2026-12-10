@@ -1,0 +1,99 @@
+{
+  "n_seed": 50,
+  "point": {
+    "n": 128,
+    "joint_F": 100,
+    "joint_I": 28,
+    "joint_unknown": 0,
+    "shared_F": 117,
+    "shared_I": 11,
+    "shared_unknown": 0,
+    "dedicated_feasible_rate": 0.78125,
+    "shared_feasible_rate": 0.9140625,
+    "joint_closed": 98,
+    "joint_closed_rate": 0.98,
+    "penalty_closed": 91,
+    "dedicated_positive": 97,
+    "dedicated_positive_rate": 0.97,
+    "shared_positive": 0,
+    "shared_positive_rate": 0.0,
+    "shared_zero_certified": 24,
+    "shared_closed": 24,
+    "paired_exact_n": 22,
+    "paired_dedicated_mean": 4.909090909090909,
+    "paired_shared_mean": 3.090909090909091,
+    "paired_mean_absolute_dimension_reduction": 1.8181818181818183,
+    "paired_relative_mean_dimension_reduction": 0.37037037037037035,
+    "paired_fraction_strict_improvement": 0.9090909090909091,
+    "mean_joint_ub": 8.94,
+    "mean_joint_gap": 0.09,
+    "mean_energy": 11.73,
+    "mean_per_ap": 12.82,
+    "mean_logdet": 10.63
+  },
+  "ci95": {
+    "dedicated_feasible_rate": [
+      0.720906976744186,
+      0.8384615384615385
+    ],
+    "shared_feasible_rate": [
+      0.8661151731033621,
+      0.9548872180451128
+    ],
+    "joint_closed_rate": [
+      0.95,
+      1.0
+    ],
+    "dedicated_positive_rate": [
+      0.9333333333333333,
+      1.0
+    ],
+    "shared_positive_rate": [
+      0.0,
+      0.0
+    ],
+    "paired_dedicated_mean": [
+      3.874791666666667,
+      5.960137931034483
+    ],
+    "paired_shared_mean": [
+      2.5789473684210527,
+      3.629888888888889
+    ],
+    "paired_mean_absolute_dimension_reduction": [
+      1.1428571428571428,
+      2.6786071428571425
+    ],
+    "paired_relative_mean_dimension_reduction": [
+      0.27956593927893747,
+      0.46100654664484464
+    ],
+    "paired_fraction_strict_improvement": [
+      0.7691176470588236,
+      1.0
+    ],
+    "mean_joint_ub": [
+      7.414051036682616,
+      10.742819424799622
+    ],
+    "mean_joint_gap": [
+      0.0,
+      0.23333333333333334
+    ],
+    "mean_energy": [
+      10.256841736694678,
+      13.491282656023222
+    ],
+    "mean_per_ap": [
+      11.310544871794873,
+      14.607843137254902
+    ],
+    "mean_logdet": [
+      9.137015018773466,
+      12.420690293328397
+    ]
+  },
+  "expected": 128,
+  "completed": 128,
+  "missing": []
+}

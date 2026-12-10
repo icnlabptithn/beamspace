@@ -1,0 +1,67 @@
+/var/tmp/beamspace-v43.vHIyD3NI/original_runs/cp5 {'F': 31738, 'I': 246008, '?': 10} feasible/infeasible pairs checked 1229614
+/var/tmp/beamspace-v43.vHIyD3NI/original_runs/cp6_gap {'F': 1259, 'I': 29365, '?': 2} feasible/infeasible pairs checked 179147
+/var/tmp/beamspace-v43.vHIyD3NI/original_runs/cp6_shared_v421 {'F': 7998, 'I': 31568, '?': 0} feasible/infeasible pairs checked 144942
+/var/tmp/beamspace-v43.vHIyD3NI/original_runs/cp6_enum {'F': 3482, 'I': 18469, '?': 0} feasible/infeasible pairs checked 100926
+/var/tmp/beamspace-v43.vHIyD3NI/original_runs/cp6_shadowed {'F': 3538, 'I': 14303, '?': 0} feasible/infeasible pairs checked 58561
+[
+  {
+    "folder": "/var/tmp/beamspace-v43.vHIyD3NI/original_runs/cp5",
+    "state": "witness_audit_pass",
+    "cases": 3200,
+    "supports": 277756,
+    "counts": {
+      "F": 31738,
+      "I": 246008,
+      "?": 10
+    },
+    "pairs": 1229614
+  },
+  {
+    "folder": "/var/tmp/beamspace-v43.vHIyD3NI/original_runs/cp6_gap",
+    "state": "witness_audit_pass",
+    "cases": 86,
+    "supports": 30626,
+    "counts": {
+      "F": 1259,
+      "I": 29365,
+      "?": 2
+    },
+    "pairs": 179147
+  },
+  {
+    "folder": "/var/tmp/beamspace-v43.vHIyD3NI/original_runs/cp6_shared_v421",
+    "state": "witness_audit_pass",
+    "cases": 480,
+    "supports": 39566,
+    "counts": {
+      "F": 7998,
+      "I": 31568,
+      "?": 0
+    },
+    "pairs": 144942
+  },
+  {
+    "folder": "/var/tmp/beamspace-v43.vHIyD3NI/original_runs/cp6_enum",
+    "state": "witness_audit_pass",
+    "cases": 240,
+    "supports": 21951,
+    "counts": {
+      "F": 3482,
+      "I": 18469,
+      "?": 0
+    },
+    "pairs": 100926
+  },
+  {
+    "folder": "/var/tmp/beamspace-v43.vHIyD3NI/original_runs/cp6_shadowed",
+    "state": "witness_audit_pass",
+    "cases": 240,
+    "supports": 17841,
+    "counts": {
+      "F": 3538,
+      "I": 14303,
+      "?": 0
+    },
+    "pairs": 58561
+  }
+]

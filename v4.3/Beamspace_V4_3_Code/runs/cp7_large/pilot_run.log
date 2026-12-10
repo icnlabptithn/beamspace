@@ -1,0 +1,232 @@
+0000-100000 [2, 2] {'support': [0, 1, 2, 14], 'size': 4, 'state': 'F', 'both_task_sizes_closed': True}
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+0023-100023 None {'support': [1, 26], 'size': 2, 'state': 'I', 'both_task_sizes_closed': True}
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+0041-100041 [5, 5] {'support': [3, 8, 11, 12, 17, 18, 19, 24, 25, 31], 'size': 10, 'state': 'I', 'both_task_sizes_closed': False}
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+/media/icnlab/Data/Thang/beamspace/v4.3/Beamspace_V4_3_Code/code/shared_exact.py:58: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: prob.solve(solver='CLARABEL',tol_gap_abs=1e-9,tol_feas=1e-9,tol_gap_rel=1e-9)
+0063-100013 None {'support': [3, 17, 22, 30, 36, 43, 48, 61, 63], 'size': 9, 'state': 'I', 'both_task_sizes_closed': True}
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();

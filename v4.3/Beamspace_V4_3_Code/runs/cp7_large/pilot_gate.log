@@ -1,0 +1,8 @@
+joint {'F': 2, 'I': 2} closed among feasible: 2 / 2
+shared {'F': 4} closed among feasible: 1 / 4
+0000-100000 N= 16 dedicated ['F', '4', '4', '0'] shared ['F', '2', '2', '0']
+0023-100023 N= 32 dedicated ['I', '', '', '0'] shared ['F', '2', '3', '0']
+0041-100041 N= 32 dedicated ['F', '11', '11', '0'] shared ['F', '6', '10', '0']
+0063-100013 N= 64 dedicated ['I', '', '', '0'] shared ['F', '6', '19', '0']
+certified exact paired dimension denominator: 1
+audit checked 982 supports and 3559 F/I pairs

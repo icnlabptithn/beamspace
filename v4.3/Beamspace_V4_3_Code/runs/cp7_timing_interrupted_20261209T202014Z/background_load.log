@@ -1,0 +1,661 @@
+2026-12-09T19:58:17Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+02:58:23     1000   2349267   75.87    1.16    0.00    0.00   77.04     8  python
+2026-12-09T19:58:23Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+02:58:29     1000   2349267   93.69    0.00    0.00    0.00   93.69    18  python
+2026-12-09T19:58:29Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+02:58:35     1000   2349267   82.86    0.00    0.00    0.00   82.86    18  python
+2026-12-09T19:58:35Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+02:58:41     1000   2349267   87.69    0.00    0.00    0.00   87.69    19  python
+2026-12-09T19:58:41Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+02:58:47     1000   2349267   93.18    0.00    0.00    0.17   93.18    18  python
+2026-12-09T19:58:47Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+02:58:53     1000   2349267   99.67    0.00    0.00    0.00   99.67     1  python
+2026-12-09T19:58:53Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+02:58:59     1000   2349267   96.34    0.00    0.00    0.00   96.34     1  python
+2026-12-09T19:58:59Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+02:59:05     1000   2349267   98.34    0.00    0.00    0.00   98.34    11  python
+2026-12-09T19:59:05Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+02:59:11     1000   2349267   99.67    0.00    0.00    0.17   99.67     2  python
+2026-12-09T19:59:11Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+02:59:17     1000   2349267   95.17    0.00    0.00    0.00   95.17     3  python
+2026-12-09T19:59:17Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+02:59:23     1000   2349267   98.17    0.00    0.00    0.00   98.17     3  python
+2026-12-09T19:59:23Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+02:59:29     1000   2349267   94.51    0.00    0.00    0.00   94.51     2  python
+2026-12-09T19:59:29Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+02:59:35     1000   2349267   99.00    0.00    0.00    0.17   99.00    12  python
+2026-12-09T19:59:35Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+02:59:41     1000   2349267   98.17    0.17    0.00    0.00   98.34    12  python
+2026-12-09T19:59:41Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+02:59:47     1000   2349267   96.67    0.00    0.00    0.00   96.67     2  python
+2026-12-09T19:59:47Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+02:59:53     1000   2349267   96.68    0.00    0.00    0.00   96.68     2  python
+2026-12-09T19:59:53Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+02:59:59     1000   2349267   96.51    0.00    0.00    0.17   96.51    13  python
+2026-12-09T19:59:59Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:00:05     1000   2349267   91.51    0.00    0.00    0.00   91.51     3  python
+2026-12-09T20:00:06Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:00:12     1000   2349267   92.85    0.00    0.00    0.00   92.85    13  python
+2026-12-09T20:00:12Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:00:18     1000   2349267   88.02    0.17    0.00    0.00   88.19    13  python
+2026-12-09T20:00:18Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:00:24     1000   2349267   92.85    0.00    0.00    0.17   92.85    10  python
+2026-12-09T20:00:24Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:00:30     1000   2349267   95.67    0.00    0.00    0.00   95.67     2  python
+2026-12-09T20:00:30Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:00:36     1000   2349267   97.00    0.00    0.00    0.00   97.00     2  python
+2026-12-09T20:00:36Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:00:42     1000   2349267   99.50    0.17    0.00    0.00   99.67    12  python
+2026-12-09T20:00:42Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:00:48     1000   2349267  109.32    0.33    0.00    0.17  109.65     3  python
+2026-12-09T20:00:48Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:00:54     1000   2349267  104.99    0.33    0.00    0.00  105.32     3  python
+2026-12-09T20:00:54Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:01:00     1000   2349267   97.84    0.00    0.00    0.00   97.84    13  python
+2026-12-09T20:01:00Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:01:06     1000   2349267   98.84    0.00    0.00    0.00   98.84    13  python
+2026-12-09T20:01:06Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:01:12     1000   2349267   99.83    0.00    0.00    0.17   99.83     1  python
+2026-12-09T20:01:12Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:01:18     1000   2349267   96.34    0.00    0.00    0.00   96.34    11  python
+2026-12-09T20:01:18Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:01:24     1000   2349267   97.67    0.00    0.00    0.00   97.67    11  python
+2026-12-09T20:01:24Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:01:30     1000   2349267   98.17    0.00    0.00    0.00   98.17    11  python
+2026-12-09T20:01:30Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:01:36     1000   2349267   98.84    0.00    0.00    0.17   98.84     2  python
+2026-12-09T20:01:36Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:01:42     1000   2349267   99.00    0.00    0.00    0.00   99.00     2  python
+2026-12-09T20:01:42Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:01:48     1000   2349267   98.84    0.00    0.00    0.00   98.84     2  python
+2026-12-09T20:01:48Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:01:54     1000   2349267   99.17    0.00    0.00    0.00   99.17     1  python
+2026-12-09T20:01:54Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:02:00     1000   2349267   96.51    0.00    0.00    0.17   96.51    11  python
+2026-12-09T20:02:00Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:02:06     1000   2349267  100.50    0.17    0.00    0.00  100.67     1  python
+2026-12-09T20:02:06Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:02:12     1000   2349267   97.84    0.00    0.00    0.00   97.84    11  python
+2026-12-09T20:02:12Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:02:18     1000   2349267   98.84    0.00    0.00    0.00   98.84     2  python
+2026-12-09T20:02:18Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:02:24     1000   1814979    6.99    0.00    0.00    0.00    6.99     8  MainThread
+03:02:24     1000   2349267   99.00    0.00    0.00    0.00   99.00     2  python
+2026-12-09T20:02:24Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:02:30     1000   2349267   96.67    0.00    0.00    0.17   96.67    12  python
+2026-12-09T20:02:31Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:02:37     1000   2349267   99.00    0.00    0.00    0.00   99.00    12  python
+2026-12-09T20:02:37Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:02:43     1000   2349267   97.67    0.00    0.00    0.00   97.67     0  python
+2026-12-09T20:02:43Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:02:49     1000   2349267   98.84    0.00    0.00    0.17   98.84     0  python
+2026-12-09T20:02:49Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:02:55     1000   2349267   95.85    0.17    0.00    0.00   96.01     0  python
+2026-12-09T20:02:55Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:03:01     1000   2349267  100.83    0.17    0.00    0.00  101.00     2  python
+2026-12-09T20:03:01Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:03:07     1000   2349267   96.01    0.17    0.00    0.00   96.17    19  python
+2026-12-09T20:03:07Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:03:13     1000   2349267   96.01    0.00    0.00    0.00   96.01    19  python
+2026-12-09T20:03:13Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:03:19     1000   2349267   96.84    0.00    0.00    0.17   96.84     9  python
+2026-12-09T20:03:19Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:03:25     1000   2349267   99.67    0.17    0.00    0.00   99.83     3  python
+2026-12-09T20:03:25Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:03:31     1000   2349267   91.20    0.00    0.00    0.00   91.20     3  python
+2026-12-09T20:03:31Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:03:37     1000   2349267   98.00    0.00    0.00    0.00   98.00     3  python
+2026-12-09T20:03:37Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:03:43     1000   2349267   96.84    0.17    0.00    0.00   97.00     3  python
+2026-12-09T20:03:43Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:03:49     1000   2349267  101.16    0.00    0.00    0.17  101.16    13  python
+2026-12-09T20:03:49Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:03:55     1000   2349267  108.15    0.33    0.00    0.00  108.49     3  python
+2026-12-09T20:03:55Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:04:01     1000   2349267  109.15    0.67    0.00    0.00  109.82    13  python
+2026-12-09T20:04:01Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:04:07     1000   2349267  105.15    0.50    0.00    0.00  105.65    13  python
+2026-12-09T20:04:07Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:04:13     1000   2349267   99.83    0.00    0.00    0.17   99.83    13  python
+2026-12-09T20:04:13Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:04:19     1000   2349267   98.50    0.17    0.00    0.00   98.67    13  python
+2026-12-09T20:04:19Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:04:25     1000   2349267   98.67    0.00    0.00    0.00   98.67    13  python
+2026-12-09T20:04:25Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:04:31     1000   2349267   98.84    0.00    0.00    0.00   98.84     1  python
+2026-12-09T20:04:31Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:04:37     1000   2349267  100.00    0.00    0.00    0.17  100.00     5  python
+2026-12-09T20:04:37Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:04:43     1000   2349267  100.00    0.00    0.00    0.00  100.00     5  python
+2026-12-09T20:04:43Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:04:49     1000   2349267  100.00    0.00    0.00    0.00  100.00    15  python
+2026-12-09T20:04:49Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:04:55     1000   2349267   99.83    0.00    0.00    0.17   99.83     2  python
+2026-12-09T20:04:55Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:05:02     1000   2349267   97.34    0.00    0.00    0.00   97.34    12  python
+2026-12-09T20:05:02Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:05:08     1000   2349267   97.84    0.00    0.00    0.00   97.84    12  python
+2026-12-09T20:05:08Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:05:14     1000   2349267  100.00    0.00    0.00    0.00  100.00    12  python
+2026-12-09T20:05:14Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:05:20     1000   2349267  100.33    0.00    0.00    0.17  100.33     4  python
+2026-12-09T20:05:20Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:05:26     1000   2349267  102.33    0.00    0.00    0.00  102.33     4  python
+2026-12-09T20:05:26Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:05:32     1000   2349267  107.48    0.50    0.00    0.00  107.97     4  python
+2026-12-09T20:05:32Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:05:38     1000   1981284   17.28    0.33    0.00    0.00   17.61    16  chrome
+03:05:38     1000   2349267  104.32    0.33    0.00    0.00  104.65     4  python
+2026-12-09T20:05:38Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:05:44     1000   2349267   99.83    0.00    0.00    0.17   99.83    14  python
+2026-12-09T20:05:44Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:05:50     1000   2349267  100.00    0.00    0.00    0.00  100.00     4  python
+2026-12-09T20:05:50Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:05:56     1000   2349267   97.84    0.00    0.00    0.00   97.84     4  python
+2026-12-09T20:05:56Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:06:02     1000   2349267  100.00    0.00    0.00    0.00  100.00     4  python
+2026-12-09T20:06:02Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:06:08     1000   2349267   99.00    0.00    0.00    0.17   99.00     2  python
+2026-12-09T20:06:08Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:06:14     1000   2349267  100.00    0.00    0.00    0.00  100.00     2  python
+2026-12-09T20:06:14Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:06:20     1000   2349267   99.83    0.00    0.00    0.00   99.83    12  python
+2026-12-09T20:06:20Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:06:26     1000   2349267  100.17    0.00    0.00    0.00  100.17     2  python
+2026-12-09T20:06:26Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:06:32     1000   2349267   99.00    0.00    0.00    0.17   99.00     2  python
+2026-12-09T20:06:32Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:06:38     1000   2349267   97.84    0.00    0.00    0.00   97.84     2  python
+2026-12-09T20:06:38Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:06:44     1000   2349267   98.50    0.00    0.00    0.00   98.50    12  python
+2026-12-09T20:06:44Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:06:50     1000   2349267  100.00    0.00    0.00    0.00  100.00     0  python
+2026-12-09T20:06:50Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:06:56     1000   2349267  103.00    0.00    0.00    0.17  103.00    10  python
+2026-12-09T20:06:56Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:07:02     1000   2349267  105.15    0.17    0.00    0.00  105.32     0  python
+2026-12-09T20:07:02Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:07:08     1000   2349267  105.82    0.33    0.00    0.00  106.16     0  python
+2026-12-09T20:07:08Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:07:14     1000   2349267  106.16    0.17    0.00    0.17  106.32    10  python
+2026-12-09T20:07:14Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:07:20     1000   2349267  106.82    0.33    0.00    0.00  107.15     0  python
+2026-12-09T20:07:20Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:07:27     1000   2349267  101.00    0.33    0.00    0.00  101.33    10  python
+2026-12-09T20:07:27Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:07:33     1000   2349267   99.83    0.00    0.00    0.00   99.83     0  python
+2026-12-09T20:07:33Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:07:39     1000   2349267   98.84    0.00    0.00    0.17   98.84    10  python
+2026-12-09T20:07:39Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:07:45     1000   2349267   97.50    0.00    0.00    0.00   97.50     0  python
+2026-12-09T20:07:45Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:07:51     1000   2349267   99.83    0.00    0.00    0.00   99.83     0  python
+2026-12-09T20:07:51Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:07:57     1000   2349267  100.17    0.00    0.00    0.00  100.17     5  python
+2026-12-09T20:07:57Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:08:03     1000   2349267  100.83    0.00    0.00    0.17  100.83    15  python
+2026-12-09T20:08:03Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:08:09     1000   2349267   98.50    0.00    0.00    0.00   98.50    15  python
+2026-12-09T20:08:09Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:08:15     1000   2349267   97.67    0.00    0.00    0.00   97.67    15  python
+2026-12-09T20:08:15Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:08:21     1000   2349267  100.00    0.00    0.00    0.00  100.00     3  python
+2026-12-09T20:08:21Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:08:27     1000   2349267  100.50    0.00    0.00    0.17  100.50    13  python
+2026-12-09T20:08:27Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:08:33     1000   2349267  101.50    0.17    0.00    0.00  101.66    13  python
+2026-12-09T20:08:33Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:08:39     1000   2349267  103.33    0.17    0.00    0.00  103.49     3  python
+2026-12-09T20:08:39Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:08:45     1000   2349267  103.49    0.17    0.00    0.00  103.66     3  python
+2026-12-09T20:08:45Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:08:51     1000   2349267  104.83    0.17    0.00    0.17  104.99    13  python
+2026-12-09T20:08:51Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:08:57     1000   2349267  106.15    0.33    0.00    0.00  106.48    13  python
+2026-12-09T20:08:57Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:09:03     1000   2349267  107.14    0.17    0.00    0.00  107.31     3  python
+2026-12-09T20:09:03Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:09:09     1000   2349267  108.32    1.00    0.00    0.00  109.32     2  python
+2026-12-09T20:09:09Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:09:15     1000   2349267  108.32    0.83    0.00    0.17  109.15     2  python
+2026-12-09T20:09:15Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:09:21     1000   2349267  108.99    0.83    0.00    0.00  109.82    12  python
+2026-12-09T20:09:21Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:09:27     1000   2349267  101.33    0.33    0.00    0.00  101.66     1  python
+2026-12-09T20:09:27Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:09:33     1000   2349267  100.00    0.00    0.00    0.00  100.00     1  python
+2026-12-09T20:09:33Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:09:39     1000   2349267   97.67    0.00    0.00    0.17   97.67    11  python
+2026-12-09T20:09:39Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:09:45     1000   2349267   97.51    0.00    0.00    0.00   97.51    11  python
+2026-12-09T20:09:45Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:09:52     1000   2349267   99.83    0.00    0.00    0.00   99.83     1  python
+2026-12-09T20:09:52Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:09:58     1000   2349267   99.67    0.00    0.00    0.00   99.67    11  python
+2026-12-09T20:09:58Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:10:04     1000   2349267   97.34    0.00    0.00    0.17   97.34    11  python
+2026-12-09T20:10:04Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:10:10     1000   2349267  109.48    0.67    0.00    0.00  110.15    11  python
+2026-12-09T20:10:10Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:10:16     1000   2349267   96.67    0.00    0.00    0.00   96.67    11  python
+2026-12-09T20:10:16Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:10:22     1000   2349267   97.00    0.00    0.00    0.00   97.00    11  python
+2026-12-09T20:10:22Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:10:28     1000   2349267   96.67    0.00    0.00    0.00   96.67    11  python
+2026-12-09T20:10:28Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:10:34     1000   2349267   94.18    0.00    0.00    0.17   94.18     8  python
+2026-12-09T20:10:34Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:10:40     1000   2349267  103.16    0.17    0.00    0.00  103.33     8  python
+2026-12-09T20:10:40Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:10:46     1000   2349267  106.98    0.33    0.00    0.00  107.31     8  python
+2026-12-09T20:10:46Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:10:52     1000   2349267  108.99    0.50    0.00    0.00  109.48     8  python
+2026-12-09T20:10:52Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:10:58     1000   2349267   96.67    0.00    0.00    0.17   96.67     2  python
+2026-12-09T20:10:58Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:11:04     1000   2349267   97.50    0.00    0.00    0.00   97.50     2  python
+2026-12-09T20:11:04Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:11:10     1000   2349267   98.84    0.00    0.00    0.00   98.84     2  python
+2026-12-09T20:11:10Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:11:16     1000   2349267   98.84    0.00    0.00    0.00   98.84    12  python
+2026-12-09T20:11:16Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:11:22     1000   2349267   98.50    0.00    0.00    0.17   98.50    15  python
+2026-12-09T20:11:22Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:11:28     1000   2349267  100.00    0.00    0.00    0.00  100.00    15  python
+2026-12-09T20:11:28Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:11:34     1000   2349267   97.67    0.00    0.00    0.00   97.67    15  python
+2026-12-09T20:11:34Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:11:40     1000   2349267   98.84    0.00    0.00    0.00   98.84     5  python
+2026-12-09T20:11:40Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:11:46     1000   2349267   99.67    0.00    0.00    0.17   99.67     7  python
+2026-12-09T20:11:46Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:11:52     1000   2349267  102.00    0.17    0.00    0.00  102.16     7  python
+2026-12-09T20:11:52Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:11:58     1000   2349267  110.65    0.50    0.00    0.00  111.15     7  python
+2026-12-09T20:11:58Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:12:04     1000   1980938    5.66    2.50    0.00    0.00    8.15     3  chrome
+03:12:04     1000   2046981    4.33    0.83    0.00    0.00    5.16    19  chrome
+03:12:04     1000   2349267  108.15    0.50    0.00    0.17  108.65    17  python
+2026-12-09T20:12:04Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:12:10     1000   2349267  110.32    0.83    0.00    0.00  111.15    17  python
+2026-12-09T20:12:10Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:12:16     1000   2349267  111.63    1.33    0.00    0.00  112.96    17  python
+2026-12-09T20:12:17Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:12:23     1000   2349267  110.30    1.16    0.00    0.00  111.46     7  python
+2026-12-09T20:12:23Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:12:29     1000   2349267  107.49    0.83    0.00    0.17  108.32    17  python
+2026-12-09T20:12:29Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:12:35     1000   2349267  107.99    0.83    0.00    0.00  108.82    17  python
+2026-12-09T20:12:35Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:12:41     1000   2349267  111.13    1.00    0.00    0.00  112.13    17  python
+2026-12-09T20:12:41Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:12:47     1000   2349267  108.15    0.67    0.00    0.00  108.82    17  python
+2026-12-09T20:12:47Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:12:53     1000   2349267  107.65    0.83    0.00    0.17  108.49     2  python
+2026-12-09T20:12:53Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:12:59     1000   2349267  103.83    1.33    0.00    0.00  105.16    12  python
+2026-12-09T20:12:59Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:13:05     1000   2349267  103.66    1.00    0.00    0.00  104.66    12  python
+2026-12-09T20:13:05Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:13:11     1000   2349267   99.67    0.50    0.00    0.00  100.17     5  python
+2026-12-09T20:13:11Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:13:17     1000   2349267  100.00    0.00    0.00    0.17  100.00     5  python
+2026-12-09T20:13:17Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:13:23     1000   2349267   99.83    0.00    0.00    0.00   99.83     5  python
+2026-12-09T20:13:23Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:13:29     1000   2349267  100.00    0.00    0.00    0.00  100.00     5  python
+2026-12-09T20:13:29Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:13:35     1000   2349267   98.84    0.00    0.00    0.00   98.84     4  python
+2026-12-09T20:13:35Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:13:41     1000   2349267   98.84    0.00    0.00    0.17   98.84     4  python
+2026-12-09T20:13:41Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:13:47     1000   2349267  100.00    0.00    0.00    0.00  100.00     4  python
+2026-12-09T20:13:47Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:13:53     1000   2349267   99.17    0.00    0.00    0.00   99.17     4  python
+2026-12-09T20:13:53Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:13:59     1000   2349267  100.00    0.00    0.00    0.17  100.00     2  python
+2026-12-09T20:13:59Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:14:05     1000   2349267  100.00    0.00    0.00    0.00  100.00     2  python
+2026-12-09T20:14:05Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:14:11     1000   2349267  100.00    0.00    0.00    0.00  100.00     2  python
+2026-12-09T20:14:11Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:14:17     1000   2349267   99.83    0.00    0.00    0.00   99.83     2  python
+2026-12-09T20:14:17Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:14:23     1000   2349267  100.83    0.00    0.00    0.17  100.83     7  python
+2026-12-09T20:14:23Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:14:29     1000   2349267  102.16    0.00    0.00    0.00  102.16    17  python
+2026-12-09T20:14:29Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:14:35     1000   2349267   99.83    0.00    0.00    0.00   99.83     7  python
+2026-12-09T20:14:35Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:14:42     1000   2349267   97.67    0.00    0.00    0.00   97.67     7  python
+2026-12-09T20:14:42Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:14:48     1000   2349267   98.34    0.00    0.00    0.00   98.34    17  python
+2026-12-09T20:14:48Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:14:54     1000   2349267  100.00    0.00    0.00    0.17  100.00     7  python
+2026-12-09T20:14:54Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:15:00     1000   2349267  100.00    0.00    0.00    0.00  100.00     7  python
+2026-12-09T20:15:00Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:15:06     1000   2349267  103.16    0.17    0.00    0.00  103.33    14  python
+2026-12-09T20:15:06Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:15:12     1000   2349267  103.16    0.00    0.00    0.00  103.16    14  python
+2026-12-09T20:15:12Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:15:18     1000   2349267  106.49    0.50    0.00    0.17  106.99    14  python
+2026-12-09T20:15:18Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:15:24     1000   2349267  107.64    0.66    0.00    0.00  108.31     4  python
+2026-12-09T20:15:24Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:15:30     1000   2349267  109.32    0.50    0.00    0.00  109.82     2  python
+2026-12-09T20:15:30Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:15:36     1000   2046981   14.64    0.33    0.00    0.00   14.98     1  chrome
+03:15:36     1000   2349267  107.82    1.33    0.00    0.00  109.15    12  python
+2026-12-09T20:15:36Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:15:42     1000   2349267  111.15    0.67    0.00    0.17  111.81     2  python
+2026-12-09T20:15:42Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:15:48     1000   2349267  106.82    0.67    0.00    0.00  107.49     3  python
+2026-12-09T20:15:48Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:15:54     1000   2349267   99.83    0.00    0.00    0.00   99.83    13  python
+2026-12-09T20:15:54Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:16:00     1000   2349267   99.83    0.00    0.00    0.00   99.83     3  python
+2026-12-09T20:16:00Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:16:06     1000   2349267   99.83    0.00    0.00    0.17   99.83    13  python
+2026-12-09T20:16:06Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:16:12     1000   2349267   99.00    0.00    0.00    0.00   99.00     2  python
+2026-12-09T20:16:12Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:16:18     1000   2349267   98.84    0.00    0.00    0.00   98.84     2  python
+2026-12-09T20:16:18Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:16:24     1000   2349267  100.00    0.00    0.00    0.00  100.00    12  python
+2026-12-09T20:16:24Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:16:30     1000   2349267   98.00    0.00    0.00    0.17   98.00    12  python
+2026-12-09T20:16:30Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:16:36     1000   2349267  100.00    0.00    0.00    0.00  100.00     7  python
+2026-12-09T20:16:36Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:16:42     1000   2349267  100.00    0.00    0.00    0.00  100.00     7  python
+2026-12-09T20:16:42Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:16:48     1000   2349267  100.00    0.00    0.00    0.00  100.00     7  python
+2026-12-09T20:16:48Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:16:54     1000   2349267   99.67    0.00    0.00    0.17   99.67     2  python
+2026-12-09T20:16:54Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:17:00     1000   2349267   99.67    0.00    0.00    0.00   99.67     2  python
+2026-12-09T20:17:00Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:17:07     1000   2349267  100.00    0.00    0.00    0.00  100.00     2  python
+2026-12-09T20:17:07Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:17:13     1000   2349267   96.17    0.00    0.00    0.00   96.17     2  python
+2026-12-09T20:17:13Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:17:19     1000   2349267   99.00    0.00    0.00    0.17   99.00    12  python
+2026-12-09T20:17:19Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:17:25     1000   2349267  100.00    0.00    0.00    0.00  100.00    12  python
+2026-12-09T20:17:25Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:17:31     1000   2349267  100.33    0.00    0.00    0.00  100.33     2  python
+2026-12-09T20:17:31Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:17:37     1000   2349267  106.66    0.33    0.00    0.17  106.99     2  python
+2026-12-09T20:17:37Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:17:43     1000   2349267  106.15    0.33    0.00    0.00  106.48    13  python
+2026-12-09T20:17:43Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:17:49     1000   2349267  109.98    0.50    0.00    0.00  110.48    13  python
+2026-12-09T20:17:49Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:17:55     1000   2349267  106.66    0.33    0.00    0.00  106.99    13  python
+2026-12-09T20:17:55Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:18:01     1000   2349267  111.48    0.83    0.00    0.17  112.31    13  python
+2026-12-09T20:18:01Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:18:07     1000   2349267  110.32    1.00    0.00    0.00  111.31     4  python
+2026-12-09T20:18:07Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:18:13     1000   2349267  112.15    1.00    0.00    0.17  113.14     4  python
+2026-12-09T20:18:13Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:18:19     1000   2349267  105.81    0.50    0.00    0.00  106.31     4  python
+2026-12-09T20:18:19Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:18:25     1000   2349267  102.16    0.17    0.00    0.00  102.33     2  python
+2026-12-09T20:18:25Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:18:31     1000   2349267  100.00    0.00    0.00    0.00  100.00    12  python
+2026-12-09T20:18:31Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:18:37     1000   2349267   98.84    0.00    0.00    0.17   98.84    12  python
+2026-12-09T20:18:37Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:18:43     1000   2349267   99.00    0.00    0.00    0.00   99.00     2  python
+2026-12-09T20:18:43Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:18:49     1000   2349267   99.83    0.00    0.00    0.00   99.83    19  python
+2026-12-09T20:18:49Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:18:55     1000   2349267   99.00    0.00    0.00    0.00   99.00    19  python
+2026-12-09T20:18:55Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:19:01     1000   2349267  100.00    0.00    0.00    0.17  100.00    19  python
+2026-12-09T20:19:01Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:19:07     1000   2349267  100.00    0.00    0.00    0.00  100.00    11  python
+2026-12-09T20:19:07Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:19:13     1000   2349267  100.33    0.17    0.00    0.00  100.50     1  python
+2026-12-09T20:19:13Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:19:19     1000   2349267   98.67    0.00    0.00    0.00   98.67    11  python
+2026-12-09T20:19:19Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:19:25     1000   2349267   97.50    0.00    0.00    0.17   97.50    11  python
+2026-12-09T20:19:25Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:19:31     1000   2349267   99.83    0.00    0.00    0.00   99.83     3  python
+2026-12-09T20:19:32Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:19:38     1000   2349267  100.33    0.00    0.00    0.00  100.33    13  python
+2026-12-09T20:19:38Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:19:44     1000   2349267  106.16    0.17    0.00    0.00  106.32     3  python
+2026-12-09T20:19:44Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:19:50     1000   2349267  106.31    0.66    0.00    0.17  106.98     3  python
+2026-12-09T20:19:50Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:19:56     1000   2349267  105.65    0.66    0.00    0.00  106.31    11  python
+2026-12-09T20:19:56Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:20:02     1000   2349267   99.83    0.00    0.00    0.00   99.83    11  python
+2026-12-09T20:20:02Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:20:08     1000   2349267  100.00    0.00    0.00    0.00  100.00     1  python
+03:20:08     1008   2358331   22.96    0.17    0.00    0.50   23.13     7  python
+2026-12-09T20:20:08Z CPU load sample
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:20:14     1000   2349267   97.18    0.00    0.00    0.17   97.18     1  python
+03:20:14     1008   2358579   52.82    0.83    0.00    0.50   53.65     6  python

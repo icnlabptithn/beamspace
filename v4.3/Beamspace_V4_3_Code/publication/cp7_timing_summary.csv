@@ -1,0 +1,5 @@
+method,matched_cases,expected,feasible,median_seconds,total_calls
+energy,62,62,62,2.4324016730242874,725
+per_ap,62,62,62,0.5099397719895933,266
+logdet,62,62,62,1.9818571005016565,657
+proposed,62,62,62,5.132585837971419,2401

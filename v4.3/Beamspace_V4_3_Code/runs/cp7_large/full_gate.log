@@ -1,0 +1,4 @@
+joint {'F': 100, 'I': 28} closed among feasible: 98 / 100
+shared {'F': 117, 'I': 11} closed among feasible: 24 / 117
+certified exact paired dimension denominator: 22
+audit checked 29672 supports and 118971 F/I pairs
